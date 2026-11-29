@@ -6,7 +6,7 @@ body{font-family:-apple-system,"Noto Sans",sans-serif;margin:0;background:#faf8f
 .wrap{max-width:1100px;margin:0 auto;padding:12px}
 h1{color:#6b1e1e;font-size:1.5em;margin:0 0 4px}
 .sub{color:#666;font-size:.9em;margin-bottom:12px}
-.ctl{display:flex;gap:12px;align-items:center;margin-bottom:12px;padding:10px 12px;background:#fff;border:1px solid #c9b892;border-radius:6px;flex-wrap:wrap;font-size:.9em}
+.ctl{display:flex;gap:12px;align-items:center;margin-bottom:12px;padding:10px 12px;background:#fff;border:1px solid #c9b892;border-radius:6px;flex-wrap:wrap;font-size:.9em;position:sticky;top:0;z-index:5}
 .ctl input[type=search]{flex:1 1 220px;padding:6px 10px;border:1px solid #c9b892;border-radius:4px;font-size:1em}
 .ctl label{display:flex;align-items:center;gap:5px;cursor:pointer}
 .cnt{color:#888;font-size:.85em}
@@ -75,7 +75,8 @@ body.hd-ved .fm:not(.nv) .d{color:#6b1e1e;font-weight:700}body.hd-ved .fm:not(.n
 <div class=ctl id=vctl>
 <label><input type=checkbox id=vd checked> देवनागरी</label>
 <label><input type=checkbox id=vi checked> IAST</label>
-<label><input type=checkbox id=vv> Vedic only</label>
+<label id=vvl><input type=checkbox id=vv> Vedic only</label>
+<span id=vnote style="display:none;color:#888;font-size:.85em">(flat text — Vedic highlighting not available for this entry)</span>
 <button class=help id=help2 title="How to read an entry">?</button></div>
 <h1 class=vh id=vh></h1><div class=vg id=vg></div><div class=vm id=vm></div>
 <div id=vc></div></div></div>
@@ -100,7 +101,7 @@ const cells=[...g.children];
 document.getElementById('stat').textContent=D.filter(x=>x.s=='structured').length+' of '+D.length+' roots in full structured view; all browsable.';
 function open(k){const e=D[k];document.getElementById('vh').innerHTML=`<span class=d>${e.d}</span>√${e.r}${e.ix?'<sup>'+e.ix+'</sup>':''}`;
 document.getElementById('vg').textContent=e.g||'';document.getElementById('vm').textContent='Whitney entry #'+(e.seq+1);
-document.getElementById('vc').innerHTML=e.h;document.getElementById('vw').classList.add('on');document.getElementById('vctl').style.display=e.s=='structured'?'flex':'none';scrollTo(0,0);location.hash=k}
+document.getElementById('vc').innerHTML=e.h;document.getElementById('vw').classList.add('on');document.getElementById('vctl').style.display='flex';const struct=e.s=='structured';document.getElementById('vvl').style.display=struct?'flex':'none';document.getElementById('vnote').style.display=struct?'none':'inline';scrollTo(0,0);location.hash=k}
 function shut(){document.getElementById('vw').classList.remove('on');if(location.hash)history.replaceState(null,'',location.pathname)}
 g.onclick=ev=>{const c=ev.target.closest('.cell');if(c)open(+c.dataset.k)};
 document.getElementById('back').onclick=shut;
