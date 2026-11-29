@@ -3,6 +3,7 @@
 <title>Whitney's Roots — Devanagari Browser</title>
 <style>
 body{font-family:-apple-system,"Noto Sans",sans-serif;margin:0;background:#faf8f3;color:#2a2a2a;line-height:1.55}
+body.locked{overflow:hidden}
 .wrap{max-width:1100px;margin:0 auto;padding:12px}
 h1{color:#6b1e1e;font-size:1.5em;margin:0 0 4px}
 .sub{color:#666;font-size:.9em;margin-bottom:12px}
@@ -101,8 +102,8 @@ const cells=[...g.children];
 document.getElementById('stat').textContent=D.filter(x=>x.s=='structured').length+' of '+D.length+' roots in full structured view; all browsable.';
 function open(k){const e=D[k];document.getElementById('vh').innerHTML=`<span class=d>${e.d}</span>√${e.r}${e.ix?'<sup>'+e.ix+'</sup>':''}`;
 document.getElementById('vg').textContent=e.g||'';document.getElementById('vm').textContent='Whitney entry #'+(e.seq+1);
-document.getElementById('vc').innerHTML=e.h;document.getElementById('vw').classList.add('on');document.getElementById('vctl').style.display='flex';const struct=e.s=='structured';document.getElementById('vvl').style.display=struct?'flex':'none';document.getElementById('vnote').style.display=struct?'none':'inline';scrollTo(0,0);location.hash=k}
-function shut(){document.getElementById('vw').classList.remove('on');if(location.hash)history.replaceState(null,'',location.pathname)}
+document.getElementById('vc').innerHTML=e.h;document.getElementById('vw').classList.add('on');document.body.classList.add('locked');document.getElementById('vctl').style.display='flex';const struct=e.s=='structured';document.getElementById('vvl').style.display=struct?'flex':'none';document.getElementById('vnote').style.display=struct?'none':'inline';document.getElementById('vw').scrollTop=0;location.hash=k}
+function shut(){document.getElementById('vw').classList.remove('on');document.body.classList.remove('locked');if(location.hash)history.replaceState(null,'',location.pathname)}
 g.onclick=ev=>{const c=ev.target.closest('.cell');if(c)open(+c.dataset.k)};
 document.getElementById('back').onclick=shut;
 const cnt=document.getElementById('cnt');
