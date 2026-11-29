@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prithvi-diwanji.github.io/whitney-roots/sitemap.xml
