@@ -5054,8 +5054,17 @@ jumpLinks.forEach(a=>{
   a.addEventListener('click',e=>{
     e.preventDefault();
     const sn=a.getAttribute('data-secnav');
-    if(activeSections.has(sn)) activeSections.delete(sn); else activeSections.add(sn);
+    // tab-like behavior: click the same section again to clear; click a different one to switch to just that one.
+    if(activeSections.has(sn) && activeSections.size===1){
+      activeSections.clear();
+    } else {
+      activeSections.clear();
+      activeSections.add(sn);
+    }
     updateSections();
+    // scroll to the active section's heading
+    const el=document.querySelector('section.sect[data-sec="'+sn+'"]');
+    if(el) el.scrollIntoView({behavior:'auto',block:'start'});
   });
 });
 document.getElementById('jmpreset').addEventListener('click',e=>{e.preventDefault();activeSections.clear();updateSections();});
