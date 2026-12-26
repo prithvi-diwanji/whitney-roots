@@ -5378,6 +5378,9 @@ document.addEventListener('click',e=>{
   // make sure the subcategory is open so the filtered bucket is visible
   sub.classList.remove('collapsed');
   updateBucNarrow(subId);
+  // Scroll to the subcategory heading so after hiding the siblings the heading,
+  // gloss, counts and the kept bucket are all in view together.
+  requestAnimationFrame(()=>scrollToWithStickyOffset(sub));
 });
 document.addEventListener('click',e=>{
   const reset=e.target.closest('[data-buc-reset]');
