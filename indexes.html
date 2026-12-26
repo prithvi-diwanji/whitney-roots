@@ -5398,11 +5398,14 @@ document.addEventListener('click',e=>{
   if(wrap) wrap.classList.toggle('collapsed');
 });
 
-// Intercept any in-page anchor (sub-nav chips, bucket jumps) so it also respects the sticky-nav height.
+// Intercept any in-page anchor so it respects the sticky-nav height. Skip anchors that have
+// their own filter-level handlers (subnav-chip, buchip) because those should NOT scroll.
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="#"]');
   if(!a) return;
-  if(a.hasAttribute('data-secnav')) return;  // top-strip handled above
+  if(a.hasAttribute('data-secnav')) return;   // top-strip handled above
+  if(a.classList.contains('subnav-chip')) return;  // subcategory filter handled above
+  if(a.classList.contains('buchip')) return;        // bucket filter handled above
   const href=a.getAttribute('href');
   if(href==='#' || href.length<2) return;
   const el=document.getElementById(href.slice(1));
