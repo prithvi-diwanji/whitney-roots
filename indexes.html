@@ -5063,9 +5063,16 @@ jumpLinks.forEach(a=>{
       activeSections.add(sn);
     }
     updateSections();
-    // scroll to the active section's heading
-    const el=document.querySelector('section.sect[data-sec="'+sn+'"]');
-    if(el) el.scrollIntoView({behavior:'auto',block:'start'});
+    // defer scroll until after DOM reflow from display:none/display:block changes
+    requestAnimationFrame(()=>{
+      if(activeSections.size===0){
+        // nothing selected (second click on same tab): scroll back to top of index
+        window.scrollTo({top:0,behavior:'auto'});
+      } else {
+        const el=document.querySelector('section.sect[data-sec="'+sn+'"]');
+        if(el) el.scrollIntoView({behavior:'auto',block:'start'});
+      }
+    });
   });
 });
 document.getElementById('jmpreset').addEventListener('click',e=>{e.preventDefault();activeSections.clear();updateSections();});
