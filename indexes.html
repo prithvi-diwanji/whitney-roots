@@ -19,6 +19,7 @@ h1{color:#6b1e1e;font-size:1.5em;margin:0 0 4px}
 .jumps{background:#fff;border:1px solid #c9b892;border-radius:6px;padding:8px 12px;margin-bottom:14px;font-size:.85em;position:sticky;top:0;z-index:5}
 .jumps a{color:#6b1e1e;margin:0 4px;text-decoration:none}
 .jumps a:hover{text-decoration:underline}
+.jskt{color:#998866;font-size:.85em;font-weight:400;margin-left:3px}
 .ctl{display:flex;gap:16px;align-items:center;margin-bottom:12px;padding:8px 12px;background:#fff;border:1px solid #c9b892;border-radius:6px;font-size:.9em;flex-wrap:wrap}
 .ctl label{display:flex;align-items:center;gap:5px;cursor:pointer}
 .sect{margin-bottom:24px}
@@ -26,9 +27,14 @@ h1{color:#6b1e1e;font-size:1.5em;margin:0 0 4px}
 .secskt{color:#998866;font-size:.78em;font-weight:400;margin-left:8px;font-style:normal}
 .subskt{color:#998866;font-size:.85em;font-weight:400;margin-left:6px;font-style:normal}
 .sub{margin:8px 0;background:#fff;border:1px solid #e8dfc9;border-radius:6px;padding:8px 12px}
-.subh{color:#6b1e1e;font-size:1.05em;cursor:pointer;font-weight:500;padding:4px 0}
+.sub>summary{list-style:none}
+.sub>summary::-webkit-details-marker{display:none}
+.sub>summary::marker{content:''}
+.subh{color:#6b1e1e;font-size:1.05em;cursor:pointer;font-weight:500;padding:4px 0 4px 18px;position:relative}
+.subh::before{content:'▸';position:absolute;left:0;top:4px;color:#b08860;font-size:.85em;transition:transform .15s}
+details[open]>.subh::before{content:'▾'}
 .subh:hover{color:#8b2e2e}
-.buc{margin:10px 0 14px;padding-left:10px;border-left:3px solid #e8dfc9}
+.buc{margin:10px 0 14px;padding-left:18px;border-left:3px solid #e8dfc9}
 .buch{color:#444;font-size:.95em;margin:8px 0 6px;font-weight:500}
 .cnt{color:#888;font-size:.85em;font-weight:400}
 .bucknote{background:#fff8e1;border-left:3px solid #d4a017;padding:6px 10px;margin:6px 0;font-size:.85em;color:#555;border-radius:4px}
@@ -65,7 +71,7 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <p>Whitney's own indexes of stems (pp. 211–247 of the book), reproduced in the book's own hierarchy — Section &rarr; Subcategory &rarr; Bucket. Every stem stays where Whitney prints it. Counts in <span class=cnt>[brackets]</span> are Whitney's own.</p>
 <p><span class=lmark>&#x24D8;</span> marks an editorial note where something in Whitney's text doesn't square with his preface rules. Hover or tap to read.</p>
 </div>
-<div class=jumps><a href="#sec-I">I. Present-stems</a> · <a href="#sec-II">II. Perfect-stems</a> · <a href="#sec-III">III. Aorist-stems</a> · <a href="#sec-IV">IV. Future-stems</a> · <a href="#sec-V">V. Secondary conjugation-stems</a> · <a href="#sec-VI">VI. Tertiary (derivative from secondary) conjugation-stems</a> · <a href="#sec-VII">VII. Sundries</a></div>
+<div class=jumps><a href="#sec-I">I. Present-stems <span class=jskt>वर्तमान · लट्</span></a> · <a href="#sec-II">II. Perfect-stems <span class=jskt>परोक्ष · लिट्</span></a> · <a href="#sec-III">III. Aorist-stems <span class=jskt>लुङ्</span></a> · <a href="#sec-IV">IV. Future-stems <span class=jskt>लृट्</span></a> · <a href="#sec-V">V. Secondary conjugation-stems <span class=jskt>सनाद्यन्त</span></a> · <a href="#sec-VI">VI. Tertiary (derivative from secondary) conjugation-stems <span class=jskt>सनाद्यन्त — परे</span></a> · <a href="#sec-VII">VII. Sundries <span class=jskt>प्रकीर्ण</span></a></div>
 <div class=ctl>
 <label><input type=checkbox id=fd checked> देवनागरी</label>
 <label><input type=checkbox id=fi checked> IAST</label>
