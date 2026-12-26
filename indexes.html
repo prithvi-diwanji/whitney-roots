@@ -5071,11 +5071,7 @@ jumpLinks.forEach(a=>{
       }
       const el=document.querySelector('section.sect[data-sec="'+sn+'"]');
       if(!el) return;
-      // compute sticky-nav height dynamically (varies with wrapping on narrow screens)
-      const sticky=document.querySelector('.jumps');
-      const offset=sticky? sticky.getBoundingClientRect().height + 8 : 72;
-      const top=el.getBoundingClientRect().top + window.scrollY - offset;
-      window.scrollTo({top:top,behavior:'auto'});
+      scrollToWithStickyOffset(el);
     });
   });
 });
@@ -5116,6 +5112,14 @@ function applyFilters(){
   b.classList.toggle('hd-deva',!fd.checked);
   b.classList.toggle('hd-iast',!fi.checked);
 }
+function scrollToWithStickyOffset(el){
+  const sticky=document.querySelector('.jumps');
+  // measure rendered sticky nav + a safety cushion so the heading sits clearly below the nav, not behind it
+  const navH=sticky? sticky.getBoundingClientRect().height : 72;
+  const offset=navH + 24;
+  const top=el.getBoundingClientRect().top + window.scrollY - offset;
+  window.scrollTo({top:Math.max(0,top),behavior:'auto'});
+}
 // Intercept any in-page anchor (sub-nav chips, bucket jumps) so it also respects the sticky-nav height.
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="#"]');
@@ -5126,10 +5130,9 @@ document.addEventListener('click',e=>{
   const el=document.getElementById(href.slice(1));
   if(!el) return;
   e.preventDefault();
-  const sticky=document.querySelector('.jumps');
-  const offset=sticky? sticky.getBoundingClientRect().height + 8 : 72;
-  const top=el.getBoundingClientRect().top + window.scrollY - offset;
-  window.scrollTo({top:top,behavior:'auto'});
+  // Ensure the target <details> is open so its content is visible
+  if(el.tagName==='DETAILS' && !el.open) el.open=true;
+  requestAnimationFrame(()=>scrollToWithStickyOffset(el));
 });
 q.addEventListener('input',applyFilters);
 fd.addEventListener('change',applyFilters);
