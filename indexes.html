@@ -25,8 +25,8 @@ h1{color:#6b1e1e;font-size:1.5em;margin:0 0 4px}
 .jskt{color:#998866;font-size:.85em;font-weight:400;margin-left:3px}
 .ctl{display:flex;gap:16px;align-items:center;margin-bottom:12px;padding:8px 12px;background:#fff;border:1px solid #c9b892;border-radius:6px;font-size:.9em;flex-wrap:wrap}
 .ctl label{display:flex;align-items:center;gap:5px;cursor:pointer}
-.sect{margin-bottom:24px;scroll-margin-top:72px}
-details.sub{scroll-margin-top:72px}
+.sect{margin-bottom:24px}
+details.sub{}
 .secth{color:#6b1e1e;font-size:1.3em;margin:20px 0 10px;padding-bottom:4px;border-bottom:2px solid #c9b892}
 .subnav{background:#f5efe0;border:1px solid #e8dfc9;border-radius:6px;padding:8px 12px;margin:8px 0 14px;font-size:.85em;line-height:1.7}
 .subnav a{color:#6b1e1e;text-decoration:none;margin:0 2px}
@@ -5066,12 +5066,16 @@ jumpLinks.forEach(a=>{
     // defer scroll until after DOM reflow from display:none/display:block changes
     requestAnimationFrame(()=>{
       if(activeSections.size===0){
-        // nothing selected (second click on same tab): scroll back to top of index
         window.scrollTo({top:0,behavior:'auto'});
-      } else {
-        const el=document.querySelector('section.sect[data-sec="'+sn+'"]');
-        if(el) el.scrollIntoView({behavior:'auto',block:'start'});
+        return;
       }
+      const el=document.querySelector('section.sect[data-sec="'+sn+'"]');
+      if(!el) return;
+      // compute sticky-nav height dynamically (varies with wrapping on narrow screens)
+      const sticky=document.querySelector('.jumps');
+      const offset=sticky? sticky.getBoundingClientRect().height + 8 : 72;
+      const top=el.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({top:top,behavior:'auto'});
     });
   });
 });
@@ -5112,6 +5116,21 @@ function applyFilters(){
   b.classList.toggle('hd-deva',!fd.checked);
   b.classList.toggle('hd-iast',!fi.checked);
 }
+// Intercept any in-page anchor (sub-nav chips, bucket jumps) so it also respects the sticky-nav height.
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(!a) return;
+  if(a.hasAttribute('data-secnav')) return;  // top-strip handled above
+  const href=a.getAttribute('href');
+  if(href==='#' || href.length<2) return;
+  const el=document.getElementById(href.slice(1));
+  if(!el) return;
+  e.preventDefault();
+  const sticky=document.querySelector('.jumps');
+  const offset=sticky? sticky.getBoundingClientRect().height + 8 : 72;
+  const top=el.getBoundingClientRect().top + window.scrollY - offset;
+  window.scrollTo({top:top,behavior:'auto'});
+});
 q.addEventListener('input',applyFilters);
 fd.addEventListener('change',applyFilters);
 fi.addEventListener('change',applyFilters);
