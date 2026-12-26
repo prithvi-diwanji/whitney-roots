@@ -96,7 +96,6 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class=jumps><a href="#sec-I" data-secnav="I" title="Click to narrow page to this section only">I. Present-stems <span class=jskt>वर्तमान · लट्</span></a> · <a href="#sec-II" data-secnav="II" title="Click to narrow page to this section only">II. Perfect-stems <span class=jskt>परोक्ष · लिट्</span></a> · <a href="#sec-III" data-secnav="III" title="Click to narrow page to this section only">III. Aorist-stems <span class=jskt>लुङ्</span></a> · <a href="#sec-IV" data-secnav="IV" title="Click to narrow page to this section only">IV. Future-stems <span class=jskt>लृट्</span></a> · <a href="#sec-V" data-secnav="V" title="Click to narrow page to this section only">V. Secondary conjugation-stems <span class=jskt>सनाद्यन्त</span></a> · <a href="#sec-VI" data-secnav="VI" title="Click to narrow page to this section only">VI. Tertiary (derivative from secondary) conjugation-stems <span class=jskt>सनाद्यन्त — परे</span></a> · <a href="#sec-VII" data-secnav="VII" title="Click to narrow page to this section only">VII. Sundries <span class=jskt>प्रकीर्ण</span></a> <button id=jmpreset class=reset title="Show all sections" style="visibility:hidden">× show all</button></div>
 <div class=ctl>
 <input type=search id=q placeholder="Search stem (IAST or Devanāgarī)…" style="flex:1 1 220px;padding:6px 10px;border:1px solid #c9b892;border-radius:4px;font-size:.95em">
-<label><input type=checkbox id=fv> Vedic only</label>
 <label><input type=checkbox id=fd checked> देवनागरी</label>
 <label><input type=checkbox id=fi checked> IAST</label>
 <span class=cnt id=matchcnt></span>
@@ -4988,7 +4987,6 @@ The page footer on each stem links to the facsimile of that page in the hosted P
 <script>
 const b=document.body;
 const q=document.getElementById('q');
-const fv=document.getElementById('fv');
 const fd=document.getElementById('fd');
 const fi=document.getElementById('fi');
 const matchcnt=document.getElementById('matchcnt');
@@ -5022,7 +5020,6 @@ document.getElementById('jmpreset').addEventListener('click',e=>{e.preventDefaul
 function normalize(s){ return (s||'').toLowerCase().trim(); }
 function applyFilters(){
   const query=normalize(q.value);
-  const vedicOnly=fv.checked;
   let shown=0;
   const stemNodes=document.querySelectorAll('.stem');
   stemNodes.forEach(st=>{
@@ -5031,7 +5028,6 @@ function applyFilters(){
       const txt=st.getAttribute('data-txt')||'';
       if(txt.indexOf(query)===-1) hide=true;
     }
-    if(vedicOnly && st.classList.contains('nv')) hide=true;
     st.classList.toggle('hide',hide);
     if(!hide) shown++;
   });
@@ -5049,15 +5045,13 @@ function applyFilters(){
     s.classList.toggle('conthide',!anySub);
   });
   const total=stemNodes.length;
-  matchcnt.textContent = (query||vedicOnly) ? (shown+' / '+total) : '';
+  matchcnt.textContent = query ? (shown+' / '+total) : '';
 
   // visibility toggles
   b.classList.toggle('hd-deva',!fd.checked);
   b.classList.toggle('hd-iast',!fi.checked);
-  b.classList.toggle('hd-ved',vedicOnly);
 }
 q.addEventListener('input',applyFilters);
-fv.addEventListener('change',applyFilters);
 fd.addEventListener('change',applyFilters);
 fi.addEventListener('change',applyFilters);
 applyFilters();
