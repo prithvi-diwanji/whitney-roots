@@ -47,6 +47,7 @@ body.hd-ved .fm.nv .d{color:#d3ccc0}body.hd-ved .fm.nv .i{color:#dad4c8}body.hd-
 .note{background:#f5efe0;border-left:3px solid #c9b892;padding:6px 10px;margin-top:8px;font-size:.82em;color:#555;border-radius:4px}
 .pageref{margin-top:16px;padding-top:8px;border-top:1px solid #e8dfc9;font-size:.78em;color:#888;font-style:italic;text-align:right}
 .xref{color:#6b1e1e;background:#f5efe0;border-left:3px solid #c9b892;padding:8px 12px;border-radius:4px;margin-bottom:8px}
+.xrefbanner{background:#fff8e1;border-left:3px solid #d4a017;padding:8px 12px;margin:0 0 12px;font-size:.88em;color:#555;border-radius:4px;line-height:1.5}
 .rawtext{background:#faf6ea;border:1px solid #ecdfbf;border-radius:6px;padding:10px 12px;font-size:.95em;color:#333;line-height:1.7}
 .tier{font-size:.72em;color:#a88;margin-bottom:10px}
 .foot{margin-top:18px;padding:10px 12px;background:#f5efe0;border-left:3px solid #c9b892;border-radius:4px;font-size:.82em;color:#555;line-height:1.55}
@@ -115,9 +116,14 @@ const g=document.getElementById('grid');
 g.innerHTML=D.map((e,k)=>`<div class="cell ${e.s}" data-k=${k}><span class=d>${e.d}</span><span class=i>${e.r}</span>${e.ix?'<span class=ix>'+e.ix+'</span>':''}</div>`).join('');
 const cells=[...g.children];
 document.getElementById('stat').textContent=D.filter(x=>x.s=='structured').length+' of '+D.length+' roots in full structured view; all browsable.';
-function open(k){const e=D[k];document.getElementById('vh').innerHTML=`<span class=d>${e.d}</span>√${e.r}${e.ix?'<sup>'+e.ix+'</sup>':''}`;
+function open(k,opts){opts=opts||{};const e=D[k];document.getElementById('vh').innerHTML=`<span class=d>${e.d}</span>√${e.r}${e.ix?'<sup>'+e.ix+'</sup>':''}`;
 document.getElementById('vg').textContent=e.g||'';document.getElementById('vm').textContent='Whitney entry #'+(e.seq+1);
-document.getElementById('vc').innerHTML=e.h;document.getElementById('vw').classList.add('on');document.body.classList.add('locked');document.getElementById('vctl').style.display='flex';const struct=e.s=='structured';document.getElementById('vvl').style.display=struct?'flex':'none';document.getElementById('vnote').style.display=struct?'none':'inline';document.getElementById('vw').scrollTop=0;location.hash=k}
+let xrefBanner='';
+if(opts.fromRoot){
+  const fr=opts.fromRoot; const fn=opts.fromN?' '+opts.fromN:'';
+  xrefBanner=`<div class=xrefbanner>Whitney's √${fn}${fr} is a cross-reference to √${e.r}${e.ix?' '+e.ix:''} — showing √${e.r}'s entry.</div>`;
+}
+document.getElementById('vc').innerHTML=xrefBanner+e.h;document.getElementById('vw').classList.add('on');document.body.classList.add('locked');document.getElementById('vctl').style.display='flex';const struct=e.s=='structured';document.getElementById('vvl').style.display=struct?'flex':'none';document.getElementById('vnote').style.display=struct?'none':'inline';document.getElementById('vw').scrollTop=0;location.hash=k}
 function shut(){document.getElementById('vw').classList.remove('on');document.body.classList.remove('locked');if(location.hash)history.replaceState(null,'',location.pathname)}
 g.onclick=ev=>{const c=ev.target.closest('.cell');if(c)open(+c.dataset.k)};
 document.getElementById('back').onclick=shut;
@@ -136,12 +142,14 @@ function _rkey(s){s=(s||'').toLowerCase().replace(/ç/g,'ś');s=s.normalize('NFD
   const sp=new URLSearchParams(location.search);
   const rp=sp.get('root'); if(rp){
     const n=sp.get('n');
+    const fromRoot=sp.get('from');
+    const fromN=sp.get('fromn');
+    const opts=fromRoot?{fromRoot:fromRoot,fromN:fromN}:{};
     const key=_rkey(rp);
     for(let k=0;k<D.length;k++){
-      if(_rkey(D[k].r)===key && (!n || String(D[k].ix||'')===String(n))){ open(k); return; }
+      if(_rkey(D[k].r)===key && (!n || String(D[k].ix||'')===String(n))){ open(k,opts); return; }
     }
-    // If no homonym match, fall back to any entry with that rootkey
-    for(let k=0;k<D.length;k++){ if(_rkey(D[k].r)===key){ open(k); return; } }
+    for(let k=0;k<D.length;k++){ if(_rkey(D[k].r)===key){ open(k,opts); return; } }
   }
   if(location.hash){const k=+location.hash.slice(1);if(D[k])open(k)}
 })();
