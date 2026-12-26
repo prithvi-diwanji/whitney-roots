@@ -68,7 +68,7 @@ body.hd-iast .stem .i,body.hd-iast .stem .i{display:none}
 body.hd-ved .stem.nv{opacity:.35}
 body.hd-ved .stem.nv .d{color:#c9bfa6}body.hd-ved .stem.nv .i{color:#bab09a}body.hd-ved .stem.nv .mk{color:#c9bfa6}
 /* Hidden by filter */
-.stem.hide,.buc.hide,details.sub.hide,section.sect.hide,section.sect.conthide,section.sect.secthide{display:none}
+.stem.hide,.buc.hide,.sub.hide,section.sect.hide,section.sect.conthide,section.sect.secthide{display:none}
 /* Active jump-nav section */
 .jumps a.active{background:#f0e8d2;padding:2px 6px;border-radius:4px;font-weight:600}
 .jumps a.current{background:#f8f3e5;padding:2px 6px;border-radius:4px;font-weight:600;box-shadow:inset 0 -2px 0 #c9b892}
@@ -5200,12 +5200,12 @@ function applyFilters(){
     const anyStem=[...b.querySelectorAll('.stem')].some(s=>!s.classList.contains('hide'));
     b.classList.toggle('hide',!anyStem);
   });
-  document.querySelectorAll('details.sub').forEach(d=>{
+  document.querySelectorAll('.sub').forEach(d=>{
     const anyBuc=[...d.querySelectorAll('.buc')].some(b=>!b.classList.contains('hide'));
     d.classList.toggle('hide',!anyBuc);
   });
   document.querySelectorAll('section.sect').forEach(s=>{
-    const anySub=[...s.querySelectorAll('details.sub')].some(d=>!d.classList.contains('hide'));
+    const anySub=[...s.querySelectorAll('.sub')].some(d=>!d.classList.contains('hide'));
     s.classList.toggle('conthide',!anySub);
   });
   const total=stemNodes.length;
