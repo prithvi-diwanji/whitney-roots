@@ -77,6 +77,13 @@ body.hd-ved .stem.nv .d{color:#c9bfa6}body.hd-ved .stem.nv .i{color:#bab09a}body
 /* Active jump-nav section */
 .jumps a.active{background:#f0e8d2;padding:2px 6px;border-radius:4px;font-weight:600}
 .jumps a.current{background:#f8f3e5;padding:2px 6px;border-radius:4px;font-weight:600;box-shadow:inset 0 -2px 0 #c9b892}
+.breadcrumb{position:sticky;top:var(--nav-h,160px);background:#f5efe0;border:1px solid #c9b892;border-top:none;border-radius:0 0 6px 6px;padding:5px 12px;font-size:.82em;color:#555;z-index:4;display:none;line-height:1.4;margin:-10px 0 10px}
+.breadcrumb.show{display:block}
+.breadcrumb a{color:#6b1e1e;text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb .sep{color:#aaa;margin:0 5px}
+.breadcrumb .clear{color:#aaa;margin-left:4px;font-size:.9em;cursor:pointer}
+.breadcrumb .clear:hover{color:#6b1e1e}
 .jumps .reset{margin-left:4px;padding:2px 8px;border-radius:4px;color:#888;cursor:pointer;background:none;border:1px solid #c9b892;font-size:.9em}
 .jumps .reset:hover{color:#6b1e1e}
 .foot{margin-top:24px;padding:10px 12px;background:#f5efe0;border-left:3px solid #c9b892;border-radius:4px;font-size:.82em;color:#555;line-height:1.55}
@@ -109,6 +116,7 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <p><span class=lmark>&#x24D8;</span> marks an editorial note where something in Whitney's text doesn't square with his preface rules. Hover or tap to read.</p>
 </div>
 <div class=jumps><a href="#sec-I" data-secnav="I" title="Click to narrow page to this section only">I. Present-stems <span class=jskt>वर्तमान · लट्</span></a> · <a href="#sec-II" data-secnav="II" title="Click to narrow page to this section only">II. Perfect-stems <span class=jskt>परोक्ष · लिट्</span></a> · <a href="#sec-III" data-secnav="III" title="Click to narrow page to this section only">III. Aorist-stems <span class=jskt>लुङ्</span></a> · <a href="#sec-IV" data-secnav="IV" title="Click to narrow page to this section only">IV. Future-stems <span class=jskt>लृट्</span></a> · <a href="#sec-V" data-secnav="V" title="Click to narrow page to this section only">V. Secondary conjugation-stems <span class=jskt>सनाद्यन्त</span></a> · <a href="#sec-VI" data-secnav="VI" title="Click to narrow page to this section only">VI. Tertiary (derivative from secondary) conjugation-stems <span class=jskt>सनाद्यन्त — परे</span></a> · <a href="#sec-VII" data-secnav="VII" title="Click to narrow page to this section only">VII. Sundries <span class=jskt>प्रकीर्ण</span></a> <button id=jmpreset class=reset title="Show all sections" style="visibility:hidden">× show all</button></div>
+<div id=breadcrumb class=breadcrumb></div>
 <div class=ctl>
 <input type=search id=q placeholder="Search stem (IAST or Devanāgarī)…" style="flex:1 1 220px;padding:6px 10px;border:1px solid #c9b892;border-radius:4px;font-size:.95em">
 <label><input type=checkbox id=fd checked> देवनागरी</label>
@@ -5228,6 +5236,7 @@ function updateSections(){
   });
   jumpLinks.forEach(a=>a.classList.toggle('active',activeSections.has(a.getAttribute('data-secnav'))));
   document.getElementById('jmpreset').style.visibility = any ? 'visible' : 'hidden';
+  if(typeof requestBreadcrumbUpdate==='function') requestBreadcrumbUpdate();
 }
 jumpLinks.forEach(a=>{
   a.addEventListener('click',e=>{
@@ -5319,6 +5328,7 @@ function updateSubNarrow(sn){
   });
   const reset=sec.querySelector('[data-sub-reset]');
   if(reset) reset.style.visibility = activeSid ? 'visible' : 'hidden';
+  if(typeof requestBreadcrumbUpdate==='function') requestBreadcrumbUpdate();
 }
 document.addEventListener('click',e=>{
   const chip=e.target.closest('.subnav-chip');
@@ -5361,6 +5371,7 @@ function updateBucNarrow(subId){
   });
   const reset=sub.querySelector('[data-buc-reset]');
   if(reset) reset.style.visibility = activeBid ? 'visible' : 'hidden';
+  if(typeof requestBreadcrumbUpdate==='function') requestBreadcrumbUpdate();
 }
 document.addEventListener('click',e=>{
   const chip=e.target.closest('.buchip');
@@ -5454,6 +5465,135 @@ document.addEventListener('click',e=>{
   },{passive:true});
   updateScrollspy();
 })();
+
+// Breadcrumb: shows section > subcategory > bucket. Uses filter state when any filter is active,
+// otherwise falls back to scrollspy position. Each segment is clickable to un-filter that level.
+function textContent(el){ return el ? el.textContent.replace(/\s+/g,' ').trim() : ''; }
+function findSubInView(){
+  const sticky=document.querySelector('.jumps');
+  const bc=document.getElementById('breadcrumb');
+  const bcH=bc && bc.classList.contains('show') ? bc.getBoundingClientRect().height : 0;
+  const navH=sticky? sticky.getBoundingClientRect().height : 60;
+  const probe=navH + bcH + 20;
+  let best=null;
+  document.querySelectorAll('.sub').forEach(s=>{
+    if(s.classList.contains('subhide')||s.classList.contains('hide')) return;
+    const r=s.getBoundingClientRect();
+    if(r.top <= probe && r.bottom > probe) best=s;
+  });
+  return best;
+}
+function findBucInView(){
+  const sticky=document.querySelector('.jumps');
+  const bc=document.getElementById('breadcrumb');
+  const bcH=bc && bc.classList.contains('show') ? bc.getBoundingClientRect().height : 0;
+  const navH=sticky? sticky.getBoundingClientRect().height : 60;
+  const probe=navH + bcH + 20;
+  let best=null;
+  document.querySelectorAll('.buc').forEach(b=>{
+    if(b.classList.contains('buchide')||b.classList.contains('hide')) return;
+    const r=b.getBoundingClientRect();
+    if(r.top <= probe && r.bottom > probe) best=b;
+  });
+  return best;
+}
+function updateBreadcrumb(){
+  const bc=document.getElementById('breadcrumb');
+  if(!bc) return;
+  const parts=[];
+  let sec=null, sub=null, buc=null;
+  // Section: filter > scrollspy
+  if(activeSections.size>0){
+    const sn=[...activeSections][0];
+    sec=document.querySelector('section.sect[data-sec="'+sn+'"]');
+  } else {
+    sec=(function(){
+      const sticky=document.querySelector('.jumps');
+      const probeBc=document.getElementById('breadcrumb');
+      const bcH=probeBc && probeBc.classList.contains('show') ? probeBc.getBoundingClientRect().height : 0;
+      const navH=sticky? sticky.getBoundingClientRect().height : 60;
+      const probe=navH + bcH + 20;
+      let best=null;
+      sectNodes.forEach(s=>{
+        if(s.classList.contains('secthide')||s.classList.contains('conthide')) return;
+        const r=s.getBoundingClientRect();
+        if(r.top <= probe && r.bottom > probe) best=s;
+      });
+      return best;
+    })();
+  }
+  if(sec){
+    const secName=textContent(sec.querySelector('.secth'));
+    parts.push({label:secName, href:'#'+sec.id, type:'sec'});
+    // Subcategory: filter > scrollspy inside the section
+    const sn=sec.getAttribute('data-sec');
+    const activeSid=activeSubBySection[sn];
+    if(activeSid){
+      sub=document.getElementById(activeSid);
+    } else {
+      sub=findSubInView();
+      // ensure sub is inside the active section
+      if(sub && !sec.contains(sub)) sub=null;
+    }
+    if(sub){
+      const subName=textContent(sub.querySelector('.subh'));
+      parts.push({label:subName, href:'#'+sub.id, type:'sub', sn:sn});
+      // Bucket: filter > scrollspy inside the sub
+      const activeBid=activeBucBySub[sub.id];
+      if(activeBid){
+        buc=document.getElementById(activeBid);
+      } else {
+        buc=findBucInView();
+        if(buc && !sub.contains(buc)) buc=null;
+      }
+      if(buc){
+        const bucName=textContent(buc.querySelector('.buch'));
+        parts.push({label:bucName, href:'#'+buc.id, type:'buc', subId:sub.id});
+      }
+    }
+  }
+  if(parts.length===0){
+    bc.classList.remove('show');
+    bc.innerHTML='';
+    return;
+  }
+  const html=parts.map((p,i)=>{
+    const sep=i>0 ? '<span class=sep>›</span>' : '';
+    return sep + '<a href="'+p.href+'" data-bc-type="'+p.type+'"'+
+           (p.sn ? ' data-bc-sn="'+p.sn+'"' : '')+
+           (p.subId ? ' data-bc-sub="'+p.subId+'"' : '')+
+           '>'+p.label+'</a>';
+  }).join('');
+  bc.innerHTML=html;
+  bc.classList.add('show');
+}
+// Breadcrumb link clicks: when a user clicks a breadcrumb segment, clear filters at and below that level
+document.addEventListener('click',e=>{
+  const a=e.target.closest('#breadcrumb a');
+  if(!a) return;
+  e.preventDefault();
+  const type=a.getAttribute('data-bc-type');
+  if(type==='sec'){
+    // scroll to section; don't change filters
+    const el=document.getElementById(a.getAttribute('href').slice(1));
+    if(el) scrollToWithStickyOffset(el);
+  } else if(type==='sub'){
+    const el=document.getElementById(a.getAttribute('href').slice(1));
+    if(el) scrollToWithStickyOffset(el);
+  } else if(type==='buc'){
+    const el=document.getElementById(a.getAttribute('href').slice(1));
+    if(el) scrollToWithStickyOffset(el);
+  }
+});
+// Rebuild breadcrumb whenever the view changes
+let bcTick=false;
+function requestBreadcrumbUpdate(){
+  if(bcTick) return;
+  bcTick=true;
+  requestAnimationFrame(()=>{updateBreadcrumb(); bcTick=false;});
+}
+window.addEventListener('scroll',requestBreadcrumbUpdate,{passive:true});
+requestBreadcrumbUpdate();
 q.addEventListener('input',applyFilters);
 fd.addEventListener('change',applyFilters);
 fi.addEventListener('change',applyFilters);
