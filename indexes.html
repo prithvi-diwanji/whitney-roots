@@ -5309,7 +5309,17 @@ window.addEventListener('resize',updateNavH);
 updateNavH();
 function scrollToWithStickyOffset(el){
   const navH=updateNavH();
-  const offset=navH + 24;
+  // If the target is INSIDE a section's content (not the section itself), the section's sub-nav
+  // is sticky at the top too — add its height to the offset so the target lands below both stickies.
+  let subnavH=0;
+  const sec=el.closest('section.sect');
+  if(sec && el!==sec){
+    const subnav=sec.querySelector('.subnav');
+    if(subnav && el!==subnav && !subnav.contains(el)){
+      subnavH=subnav.getBoundingClientRect().height;
+    }
+  }
+  const offset=navH + subnavH + 16;
   const top=el.getBoundingClientRect().top + window.scrollY - offset;
   window.scrollTo({top:Math.max(0,top),behavior:'auto'});
 }
