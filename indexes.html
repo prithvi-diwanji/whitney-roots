@@ -35,7 +35,7 @@ h1{color:#6b1e1e;font-size:1.5em;margin:0 0 4px}
 .secskt{color:#998866;font-size:.78em;font-weight:400;margin-left:8px;font-style:normal}
 .subskt{color:#998866;font-size:.85em;font-weight:400;margin-left:6px;font-style:normal}
 .sub{margin:8px 0;background:#fff;border:1px solid #e8dfc9;border-radius:6px;padding:8px 12px;scroll-margin-top:0}
-.sub-head{position:sticky;top:var(--nav-h,160px);background:#fff;z-index:3;padding-top:4px;margin:-4px -12px 0 -12px;padding-left:12px;padding-right:12px;border-radius:6px 6px 0 0}
+.sub-head{}
 .subh{color:#6b1e1e;font-size:1.05em;cursor:pointer;font-weight:500;padding:4px 0;user-select:none}
 .subh:hover{color:#8b2e2e}
 .subh .caret{display:inline-block;color:#b08860;font-size:.85em;width:14px;text-align:center;transition:transform .15s}
@@ -5296,14 +5296,7 @@ window.addEventListener('resize',updateNavH);
 updateNavH();
 function scrollToWithStickyOffset(el){
   const navH=updateNavH();
-  // measure rendered sticky nav + the sticky sub-head height for the target's subcategory
-  let extra=24;
-  const parentSub=el.closest('.sub');
-  if(parentSub){
-    const head=parentSub.querySelector('.sub-head');
-    if(head && head!==el) extra += head.getBoundingClientRect().height;
-  }
-  const offset=navH + extra;
+  const offset=navH + 24;
   const top=el.getBoundingClientRect().top + window.scrollY - offset;
   window.scrollTo({top:Math.max(0,top),behavior:'auto'});
 }
