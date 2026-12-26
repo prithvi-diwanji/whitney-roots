@@ -129,7 +129,22 @@ let n=0;cells.forEach((c,k)=>{const ok=!s||D[k].q.includes(s);c.style.display=ok
 document.getElementById('q').oninput=filt;['fd','fi'].forEach(i=>document.getElementById(i).onchange=filt);
 document.getElementById('vv').onchange=e=>document.body.classList.toggle('hd-ved',e.target.checked);
 ['vd','vi'].forEach(i=>document.getElementById(i).onchange=e=>{const w=i=='vd'?'hd-deva':'hd-iast';document.body.classList.toggle(w,!e.target.checked)});
-filt();if(location.hash){const k=+location.hash.slice(1);if(D[k])open(k)}
+filt();
+// If opened with ?root=X [&n=N], find and open that root.
+function _rkey(s){s=(s||'').toLowerCase().replace(/ç/g,'ś');s=s.normalize('NFD').replace(/\p{M}/gu,'');return s.replace(/[^a-z]/g,'');}
+(function(){
+  const sp=new URLSearchParams(location.search);
+  const rp=sp.get('root'); if(rp){
+    const n=sp.get('n');
+    const key=_rkey(rp);
+    for(let k=0;k<D.length;k++){
+      if(_rkey(D[k].r)===key && (!n || String(D[k].ix||'')===String(n))){ open(k); return; }
+    }
+    // If no homonym match, fall back to any entry with that rootkey
+    for(let k=0;k<D.length;k++){ if(_rkey(D[k].r)===key){ open(k); return; } }
+  }
+  if(location.hash){const k=+location.hash.slice(1);if(D[k])open(k)}
+})();
 const modal=document.getElementById('modal');
 function hhelp(){modal.classList.add('on')}
 document.getElementById('help1').onclick=hhelp;
