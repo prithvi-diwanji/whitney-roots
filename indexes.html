@@ -26,7 +26,6 @@ h1{color:#6b1e1e;font-size:1.5em;margin:0 0 4px}
 .ctl{display:flex;gap:16px;align-items:center;margin-bottom:12px;padding:8px 12px;background:#fff;border:1px solid #c9b892;border-radius:6px;font-size:.9em;flex-wrap:wrap}
 .ctl label{display:flex;align-items:center;gap:5px;cursor:pointer}
 .sect{margin-bottom:24px}
-details.sub{}
 .secth{color:#6b1e1e;font-size:1.3em;margin:20px 0 10px;padding-bottom:4px;border-bottom:2px solid #c9b892}
 .subnav{background:#f5efe0;border:1px solid #e8dfc9;border-radius:6px;padding:8px 12px;margin:8px 0 14px;font-size:.85em;line-height:1.7}
 .subnav a{color:#6b1e1e;text-decoration:none;margin:0 2px}
@@ -35,14 +34,12 @@ details.sub{}
 .seclegend code{background:#f3ede0;padding:0 4px;border-radius:3px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.95em}
 .secskt{color:#998866;font-size:.78em;font-weight:400;margin-left:8px;font-style:normal}
 .subskt{color:#998866;font-size:.85em;font-weight:400;margin-left:6px;font-style:normal}
-.sub{margin:8px 0;background:#fff;border:1px solid #e8dfc9;border-radius:6px;padding:8px 12px}
-.sub>summary{list-style:none}
-.sub>summary::-webkit-details-marker{display:none}
-.sub>summary::marker{content:''}
-.subh{color:#6b1e1e;font-size:1.05em;cursor:pointer;font-weight:500;padding:4px 0 4px 18px;position:relative}
-.subh::before{content:'▸';position:absolute;left:0;top:4px;color:#b08860;font-size:.85em;transition:transform .15s}
-details[open]>.subh::before{content:'▾'}
+.sub{margin:8px 0;background:#fff;border:1px solid #e8dfc9;border-radius:6px;padding:8px 12px;scroll-margin-top:0}
+.subh{color:#6b1e1e;font-size:1.05em;cursor:pointer;font-weight:500;padding:4px 0;user-select:none}
 .subh:hover{color:#8b2e2e}
+.subh .caret{display:inline-block;color:#b08860;font-size:.85em;width:14px;text-align:center;transition:transform .15s}
+.sub.collapsed .subh .caret{transform:rotate(-90deg)}
+.sub.collapsed .sub-content{display:none}
 .subgloss{color:#776655;font-size:.82em;font-style:italic;margin:2px 0 6px 18px;line-height:1.45}
 .buccounts{margin:4px 0 8px 18px;font-size:.84em;color:#555}
 .buccounts .buchip{color:#6b1e1e;text-decoration:none;padding:1px 2px}
@@ -116,10 +113,11 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <section class=sect id="sec-I" data-sec="I">
 <h2 class=secth>I. Present-stems <span class=secskt>वर्तमान · लट्</span></h2>
 <div class=subnav><a href="#sub-I-1">1. root-class</a> · <a href="#sub-I-2">2. reduplicating-class</a> · <a href="#sub-I-3">3. nasal-class</a> · <a href="#sub-I-4">4. nu-class</a> · <a href="#sub-I-5">5. u-class</a> · <a href="#sub-I-6">6. nā-class</a> · <a href="#sub-I-7">7. a-(unaccented)-class</a> · <a href="#sub-I-8">8. á-(accented)-class</a> · <a href="#sub-I-9">9. ya-class</a></div>
-<details class=sub id="sub-I-1" open>
-<summary class=subh>1. root-class <span class=cnt>[143]</span></summary>
+<div class=sub id="sub-I-1">
+<div class=subh data-toggle="sub-I-1-content"><span class=caret>▾</span> 1. root-class <span class=cnt>[143]</span></div>
 <div class=subgloss>Present stem is the bare root, no vikaraṇa. = गण २ · अदादि.</div>
 <div class=buccounts><a href="#sub-I-1-buc-1" class=buchip><b>A</b>: 80 Earlier</a> · <a href="#sub-I-1-buc-2" class=buchip><b>B</b>: 49 Both</a> · <a href="#sub-I-1-buc-3" class=buchip><b>C</b>: 14 Later</a></div>
+<div class=sub-content id="sub-I-1-content">
 <div class=buc id="sub-I-1-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[80]</span></h4>
 <div class=stems>
@@ -278,11 +276,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="çuc सुच्"><span class=d>सुच्</span><span class=i>çuc</span> <span class=mk>E.</span> <a class=pg href="whitney-roots-1885.pdf#page=227" target="_blank" rel="noopener" title="Open page 227 in Whitney 1885">p.227</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-I-2" open>
-<summary class=subh>2. reduplicating-class <span class=cnt>[49]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-I-2">
+<div class=subh data-toggle="sub-I-2-content"><span class=caret>▾</span> 2. reduplicating-class <span class=cnt>[49]</span></div>
 <div class=subgloss>Present stem = reduplicated root. = गण ३ · जुहोत्यादि.</div>
 <div class=buccounts><a href="#sub-I-2-buc-1" class=buchip><b>A</b>: 33 Earlier</a> · <a href="#sub-I-2-buc-2" class=buchip><b>B</b>: 16 Both</a></div>
+<div class=sub-content id="sub-I-2-content">
 <div class=buc id="sub-I-2-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[33]</span></h4>
 <div class=stems>
@@ -342,11 +342,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="jihrī जिह्री"><span class=d>जिह्री</span><span class=i>jihrī</span> <span class=mk>B. .+</span> <a class=pg href="whitney-roots-1885.pdf#page=228" target="_blank" rel="noopener" title="Open page 228 in Whitney 1885">p.228</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-I-3" open>
-<summary class=subh>3. nasal-class <span class=cnt>[29]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-I-3">
+<div class=subh data-toggle="sub-I-3-content"><span class=caret>▾</span> 3. nasal-class <span class=cnt>[29]</span></div>
 <div class=subgloss>Nasal (न/ण) infixed before the root-final consonant. = गण ७ · रुधादि.</div>
 <div class=buccounts><a href="#sub-I-3-buc-1" class=buchip><b>A</b>: 16 Earlier</a> · <a href="#sub-I-3-buc-2" class=buchip><b>B</b>: 13 Both</a></div>
+<div class=sub-content id="sub-I-3-content">
 <div class=buc id="sub-I-3-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[16]</span></h4>
 <div class=stems>
@@ -386,11 +388,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="hinas हिनस्"><span class=d>हिनस्</span><span class=i>hinas</span> <a class=pg href="whitney-roots-1885.pdf#page=228" target="_blank" rel="noopener" title="Open page 228 in Whitney 1885">p.228</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-I-4" open>
-<summary class=subh>4. nu-class <span class=cnt>[50]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-I-4">
+<div class=subh data-toggle="sub-I-4-content"><span class=caret>▾</span> 4. nu-class <span class=cnt>[50]</span></div>
 <div class=subgloss>Root + नु / नो. = गण ५ · स्वादि.</div>
 <div class=buccounts><a href="#sub-I-4-buc-1" class=buchip><b>A</b>: 24 Earlier</a> · <a href="#sub-I-4-buc-2" class=buchip><b>B</b>: 22 Both</a> · <a href="#sub-I-4-buc-3" class=buchip><b>C</b>: 4 Later</a></div>
+<div class=sub-content id="sub-I-4-content">
 <div class=buc id="sub-I-4-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[24]</span></h4>
 <div class=stems>
@@ -456,10 +460,12 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="pṛṇu पृणु"><span class=hom>2</span><span class=d>पृणु</span><span class=i>pṛṇu</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=228" target="_blank" rel="noopener" title="Open page 228 in Whitney 1885">p.228</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-I-5" open>
-<summary class=subh>5. u-class <span class=cnt>[8]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-I-5">
+<div class=subh data-toggle="sub-I-5-content"><span class=caret>▾</span> 5. u-class <span class=cnt>[8]</span></div>
 <div class=subgloss>Root + उ / ओ. = गण ८ · तनादि.</div>
+<div class=sub-content id="sub-I-5-content">
 <div class=buc id="sub-I-5-buc-1">
 <h4 class=buch>A. Earlier and later language</h4>
 <div class=stems>
@@ -473,11 +479,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="hanu हनु"><span class=d>हनु</span><span class=i>hanu</span> <span class=mk>S.</span> <a class=pg href="whitney-roots-1885.pdf#page=229" target="_blank" rel="noopener" title="Open page 229 in Whitney 1885">p.229</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-I-6" open>
-<summary class=subh>6. nā-class <span class=cnt>[53]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-I-6">
+<div class=subh data-toggle="sub-I-6-content"><span class=caret>▾</span> 6. nā-class <span class=cnt>[53]</span></div>
 <div class=subgloss>Root + ना / नी (strong / weak). = गण ९ · क्र्यादि.</div>
 <div class=buccounts><a href="#sub-I-6-buc-1" class=buchip><b>A</b>: 31 Earlier</a> · <a href="#sub-I-6-buc-2" class=buchip><b>B</b>: 17 Both</a> · <a href="#sub-I-6-buc-3" class=buchip><b>C</b>: 5 Later</a></div>
+<div class=sub-content id="sub-I-6-content">
 <div class=buc id="sub-I-6-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[31]</span></h4>
 <div class=stems>
@@ -546,11 +554,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="puṣṇā पुष्णा"><span class=d>पुष्णा</span><span class=i>puṣṇā</span> <a class=pg href="whitney-roots-1885.pdf#page=229" target="_blank" rel="noopener" title="Open page 229 in Whitney 1885">p.229</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-I-7" open>
-<summary class=subh>7. a-(unaccented)-class <span class=cnt>[529]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-I-7">
+<div class=subh data-toggle="sub-I-7-content"><span class=caret>▾</span> 7. a-(unaccented)-class <span class=cnt>[529]</span></div>
 <div class=subgloss>Root + unaccented अ, with guṇa. = गण १ · भ्वादि.</div>
 <div class=buccounts><a href="#sub-I-7-buc-1" class=buchip><b>A</b>: 175 Earlier</a> · <a href="#sub-I-7-buc-2" class=buchip><b>B</b>: 212 Both</a> · <a href="#sub-I-7-buc-3" class=buchip><b>C</b>: 142 Later</a></div>
+<div class=sub-content id="sub-I-7-content">
 <div class=buc id="sub-I-7-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[175]</span></h4>
 <div class=stems>
@@ -1095,11 +1105,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="hlāda ह्लाद"><span class=d>ह्लाद</span><span class=i>hlāda</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=232" target="_blank" rel="noopener" title="Open page 232 in Whitney 1885">p.232</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-I-8" open>
-<summary class=subh>8. á-(accented)-class <span class=cnt>[142]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-I-8">
+<div class=subh data-toggle="sub-I-8-content"><span class=caret>▾</span> 8. á-(accented)-class <span class=cnt>[142]</span></div>
 <div class=subgloss>Root + accented á, no guṇa. = गण ६ · तुदादि.</div>
 <div class=buccounts><a href="#sub-I-8-buc-1" class=buchip><b>A</b>: 72 Earlier</a> · <a href="#sub-I-8-buc-2" class=buchip><b>B</b>: 53 Both</a> · <a href="#sub-I-8-buc-3" class=buchip><b>C</b>: 17 Later</a></div>
+<div class=sub-content id="sub-I-8-content">
 <div class=buc id="sub-I-8-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[72]</span></h4>
 <div class=stems>
@@ -1257,11 +1269,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="ghna घ्न"><span class=d>घ्न</span><span class=i>ghna</span> <a class=pg href="whitney-roots-1885.pdf#page=233" target="_blank" rel="noopener" title="Open page 233 in Whitney 1885">p.233</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-I-9" open>
-<summary class=subh>9. ya-class <span class=cnt>[133]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-I-9">
+<div class=subh data-toggle="sub-I-9-content"><span class=caret>▾</span> 9. ya-class <span class=cnt>[133]</span></div>
 <div class=subgloss>Root + य. Active गण ४ · दिवादि, plus the passive कर्मणि · यक्.</div>
 <div class=buccounts><a href="#sub-I-9-buc-1" class=buchip><b>A</b>: 41 Earlier</a> · <a href="#sub-I-9-buc-2" class=buchip><b>B</b>: 64 Both</a> · <a href="#sub-I-9-buc-3" class=buchip><b>C</b>: 28 Later</a></div>
+<div class=sub-content id="sub-I-9-content">
 <div class=buc id="sub-I-9-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[41]</span></h4>
 <div class=stems>
@@ -1410,13 +1424,15 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="svidya स्विद्य"><span class=d>स्विद्य</span><span class=i>svidya</span> <a class=pg href="whitney-roots-1885.pdf#page=234" target="_blank" rel="noopener" title="Open page 234 in Whitney 1885">p.234</a></div>
 </div>
 </div>
-</details>
+</div>
+</div>
 </section>
 <section class=sect id="sec-II" data-sec="II">
 <h2 class=secth>II. Perfect-stems <span class=secskt>परोक्ष · लिट्</span></h2>
-<details class=sub id="sub-II-1" open>
-<summary class=subh>0. -</summary>
+<div class=sub id="sub-II-1">
+<div class=subh data-toggle="sub-II-1-content"><span class=caret>▾</span> 0. -</div>
 <div class=buccounts><a href="#sub-II-1-buc-1" class=buchip><b>A</b>: 168 Earlier</a> · <a href="#sub-II-1-buc-2" class=buchip><b>B</b>: 191 Both</a> · <a href="#sub-II-1-buc-3" class=buchip><b>C</b>: 114 Later</a></div>
+<div class=sub-content id="sub-II-1-content">
 <div class=buc id="sub-II-1-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[169]</span></h4>
 <div class=bucknote><b>Editor&rsquo;s note:</b> Bucket-level note: Whitney's declared count for Perfect-stems bucket A is 169, but 168 stems are printed under it. The missing stem is 'sasā S.' (on p-237, col 4), which Whitney prints under bucket C though its S. marker makes it an earlier-language stem that his preface rules place in bucket A. See sasā's llm_note for details. Preserved as printed.</div>
@@ -1907,16 +1923,18 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="jihrī जिह्री"><span class=d>जिह्री</span><span class=i>jihrī</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=237" target="_blank" rel="noopener" title="Open page 237 in Whitney 1885">p.237</a></div>
 </div>
 </div>
-</details>
+</div>
+</div>
 </section>
 <section class=sect id="sec-III" data-sec="III">
 <h2 class=secth>III. Aorist-stems <span class=secskt>लुङ्</span></h2>
 <div class=seclegend><b>Note:</b> Several stems in this section carry Whitney's lowercase qualifier <code>p.</code> after the stem. Whitney's preface does not explain what <code>p.</code> stands for; it is preserved verbatim.</div>
 <div class=subnav><a href="#sub-III-1">1. root-aorist</a> · <a href="#sub-III-2">2. a-aorist</a> · <a href="#sub-III-3">3. reduplicated aorist</a> · <a href="#sub-III-4">4. s-aorist</a> · <a href="#sub-III-5">5. iṣ-aorist</a> · <a href="#sub-III-6">6. siṣ-aorist</a> · <a href="#sub-III-7">7. sa-aorist</a></div>
-<details class=sub id="sub-III-1" open>
-<summary class=subh>1. root-aorist <span class=cnt>[140]</span></summary>
+<div class=sub id="sub-III-1">
+<div class=subh data-toggle="sub-III-1-content"><span class=caret>▾</span> 1. root-aorist <span class=cnt>[140]</span></div>
 <div class=subgloss>Aorist on the bare root, no suffix.</div>
 <div class=buccounts><a href="#sub-III-1-buc-1" class=buchip><b>A</b>: 112 Earlier</a> · <a href="#sub-III-1-buc-2" class=buchip><b>B</b>: 18 Both</a> · <a href="#sub-III-1-buc-3" class=buchip><b>C</b>: 10 Later</a></div>
+<div class=sub-content id="sub-III-1-content">
 <div class=buc id="sub-III-1-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[112]</span></h4>
 <div class=stems>
@@ -2072,11 +2090,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="spṛç स्पृस्"><span class=d>स्पृस्</span><span class=i>spṛç</span> <span class=mk>E.</span> <span class=wn>p.</span> <a class=pg href="whitney-roots-1885.pdf#page=238" target="_blank" rel="noopener" title="Open page 238 in Whitney 1885">p.238</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-III-2" open>
-<summary class=subh>2. a-aorist <span class=cnt>[86]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-III-2">
+<div class=subh data-toggle="sub-III-2-content"><span class=caret>▾</span> 2. a-aorist <span class=cnt>[86]</span></div>
 <div class=subgloss>Stem = root + अ.</div>
 <div class=buccounts><a href="#sub-III-2-buc-1" class=buchip><b>A</b>: 61 Earlier</a> · <a href="#sub-III-2-buc-2" class=buchip><b>B</b>: 18 Both</a> · <a href="#sub-III-2-buc-3" class=buchip><b>C</b>: 7 Later</a></div>
+<div class=sub-content id="sub-III-2-content">
 <div class=buc id="sub-III-2-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[61]</span></h4>
 <div class=stems>
@@ -2178,11 +2198,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="hṛṣa हृष"><span class=d>हृष</span><span class=i>hṛṣa</span> <span class=mk>E.</span> <a class=pg href="whitney-roots-1885.pdf#page=239" target="_blank" rel="noopener" title="Open page 239 in Whitney 1885">p.239</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-III-3" open>
-<summary class=subh>3. reduplicated aorist <span class=cnt>[154]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-III-3">
+<div class=subh data-toggle="sub-III-3-content"><span class=caret>▾</span> 3. reduplicated aorist <span class=cnt>[154]</span></div>
 <div class=subgloss>Reduplicated root + अ. Mostly causative-flavoured.</div>
 <div class=buccounts><a href="#sub-III-3-buc-1" class=buchip><b>A</b>: 101 Earlier</a> · <a href="#sub-III-3-buc-2" class=buchip><b>B</b>: 17 Both</a> · <a href="#sub-III-3-buc-3" class=buchip><b>C</b>: 30 Later</a> · <a href="#sub-III-3-buc-4" class=buchip><b>C</b>: 6 Later <span class=appmark>(appendix)</span></a></div>
+<div class=sub-content id="sub-III-3-content">
 <div class=buc id="sub-III-3-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[101]</span></h4>
 <div class=stems>
@@ -2357,11 +2379,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="tiṣṭhipa तिष्ठिप"><span class=d>तिष्ठिप</span><span class=i>tiṣṭhipa</span> <span class=mk>V. B.</span> <a class=pg href="whitney-roots-1885.pdf#page=240" target="_blank" rel="noopener" title="Open page 240 in Whitney 1885">p.240</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-III-4" open>
-<summary class=subh>4. s-aorist <span class=cnt>[145]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-III-4">
+<div class=subh data-toggle="sub-III-4-content"><span class=caret>▾</span> 4. s-aorist <span class=cnt>[145]</span></div>
 <div class=subgloss>Stem = root + स्. अनिट् aorist.</div>
 <div class=buccounts><a href="#sub-III-4-buc-1" class=buchip><b>B</b>: 37 Both</a> · <a href="#sub-III-4-buc-2" class=buchip><b>C</b>: 9 Later</a> · <a href="#sub-III-4-buc-3" class=buchip><b>A</b>: 99 Earlier</a></div>
+<div class=sub-content id="sub-III-4-content">
 <div class=buc id="sub-III-4-buc-1">
 <h4 class=buch>B. Earlier and later language <span class=cnt>[37]</span></h4>
 <div class=stems>
@@ -2522,11 +2546,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="hvārṣ ह्वार्ष्"><span class=d>ह्वार्ष्</span><span class=i>hvārṣ</span> <span class=mk>B.</span> <a class=pg href="whitney-roots-1885.pdf#page=240" target="_blank" rel="noopener" title="Open page 240 in Whitney 1885">p.240</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-III-5" open>
-<summary class=subh>5. iṣ-aorist <span class=cnt>[174]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-III-5">
+<div class=subh data-toggle="sub-III-5-content"><span class=caret>▾</span> 5. iṣ-aorist <span class=cnt>[174]</span></div>
 <div class=subgloss>Stem = root + इष्. सेट् aorist.</div>
 <div class=buccounts><a href="#sub-III-5-buc-1" class=buchip><b>A</b>: 123 Earlier</a> · <a href="#sub-III-5-buc-2" class=buchip><b>B</b>: 21 Both</a> · <a href="#sub-III-5-buc-3" class=buchip><b>C</b>: 16 Later</a> · <a href="#sub-III-5-buc-4" class=buchip><b>C</b>: 14 Later <span class=appmark>(appendix)</span></a></div>
+<div class=sub-content id="sub-III-5-content">
 <div class=buc id="sub-III-5-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[123]</span></h4>
 <div class=stems>
@@ -2721,10 +2747,12 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="hlādayiṣ ह्लादयिष्"><span class=d>ह्लादयिष्</span><span class=i>hlādayiṣ</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=242" target="_blank" rel="noopener" title="Open page 242 in Whitney 1885">p.242</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-III-6" open>
-<summary class=subh>6. siṣ-aorist <span class=cnt>[19]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-III-6">
+<div class=subh data-toggle="sub-III-6-content"><span class=caret>▾</span> 6. siṣ-aorist <span class=cnt>[19]</span></div>
 <div class=subgloss>Stem = root + इष्. सेट् aorist.</div>
+<div class=sub-content id="sub-III-6-content">
 <div class=buc id="sub-III-6-buc-1">
 <h4 class=buch>A. -</h4>
 <div class=stems>
@@ -2749,10 +2777,12 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="mlāsiṣ म्लासिष्"><span class=d>म्लासिष्</span><span class=i>mlāsiṣ</span> <span class=mk>B.</span> <span class=wn>doubtful</span> <a class=pg href="whitney-roots-1885.pdf#page=242" target="_blank" rel="noopener" title="Open page 242 in Whitney 1885">p.242</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-III-7" open>
-<summary class=subh>7. sa-aorist <span class=cnt>[19]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-III-7">
+<div class=subh data-toggle="sub-III-7-content"><span class=caret>▾</span> 7. sa-aorist <span class=cnt>[19]</span></div>
 <div class=subgloss>Stem = root + अ.</div>
+<div class=sub-content id="sub-III-7-content">
 <div class=buc id="sub-III-7-buc-1">
 <h4 class=buch>A. -</h4>
 <div class=stems>
@@ -2777,15 +2807,17 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="vikṣa विक्ष"><span class=d>विक्ष</span><span class=i>vikṣa</span> <span class=mk>B. C.</span> <a class=pg href="whitney-roots-1885.pdf#page=242" target="_blank" rel="noopener" title="Open page 242 in Whitney 1885">p.242</a></div>
 </div>
 </div>
-</details>
+</div>
+</div>
 </section>
 <section class=sect id="sec-IV" data-sec="IV">
 <h2 class=secth>IV. Future-stems <span class=secskt>लृट्</span></h2>
 <div class=subnav><a href="#sub-IV-1">1. 1a. Sibilant Future without i</a> · <a href="#sub-IV-2">2. 1b. Sibilant Future with i</a> · <a href="#sub-IV-3">3. 2. Periphrastic Future</a></div>
-<details class=sub id="sub-IV-1" open>
-<summary class=subh>1. 1a. Sibilant Future without i <span class=cnt>[131]</span></summary>
+<div class=sub id="sub-IV-1">
+<div class=subh data-toggle="sub-IV-1-content"><span class=caret>▾</span> 1. 1a. Sibilant Future without i <span class=cnt>[131]</span></div>
 <div class=subgloss>अनिट् future: root + स्य. लृट्.</div>
 <div class=buccounts><a href="#sub-IV-1-buc-1" class=buchip><b>A</b>: 46 Earlier</a> · <a href="#sub-IV-1-buc-2" class=buchip><b>B</b>: 59 Both</a> · <a href="#sub-IV-1-buc-3" class=buchip><b>C</b>: 26 Later</a></div>
+<div class=sub-content id="sub-IV-1-content">
 <div class=buc id="sub-IV-1-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[46]</span></h4>
 <div class=stems>
@@ -2932,11 +2964,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="heṣya हेष्य"><span class=d>हेष्य</span><span class=i>heṣya</span> <span class=mk>E. .+</span> <a class=pg href="whitney-roots-1885.pdf#page=243" target="_blank" rel="noopener" title="Open page 243 in Whitney 1885">p.243</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-IV-2" open>
-<summary class=subh>2. 1b. Sibilant Future with i <span class=cnt>[158]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-IV-2">
+<div class=subh data-toggle="sub-IV-2-content"><span class=caret>▾</span> 2. 1b. Sibilant Future with i <span class=cnt>[158]</span></div>
 <div class=subgloss>सेट् future: root + इष्य. लृट्.</div>
 <div class=buccounts><a href="#sub-IV-2-buc-1" class=buchip><b>A</b>: 44 Earlier</a> · <a href="#sub-IV-2-buc-2" class=buchip><b>B</b>: 43 Both</a> · <a href="#sub-IV-2-buc-3" class=buchip><b>C</b>: 71 Later</a></div>
+<div class=sub-content id="sub-IV-2-content">
 <div class=buc id="sub-IV-2-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[44]</span></h4>
 <div class=stems>
@@ -3110,11 +3144,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="jahiṣya जहिष्य"><span class=d>जहिष्य</span><span class=i>jahiṣya</span> <a class=pg href="whitney-roots-1885.pdf#page=245" target="_blank" rel="noopener" title="Open page 245 in Whitney 1885">p.245</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-IV-3" open>
-<summary class=subh>3. 2. Periphrastic Future <span class=cnt>[58]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-IV-3">
+<div class=subh data-toggle="sub-IV-3-content"><span class=caret>▾</span> 3. 2. Periphrastic Future <span class=cnt>[58]</span></div>
 <div class=subgloss>Compound future: root-derived agent noun + copula. लुट्.</div>
 <div class=buccounts><a href="#sub-IV-3-buc-1" class=buchip><b>A</b>: 18 Earlier</a> · <a href="#sub-IV-3-buc-2" class=buchip><b>B</b>: 10 Both</a> · <a href="#sub-IV-3-buc-3" class=buchip><b>C</b>: 30 Later</a></div>
+<div class=sub-content id="sub-IV-3-content">
 <div class=buc id="sub-IV-3-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[18]</span></h4>
 <div class=stems>
@@ -3188,15 +3224,17 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="hantā हन्ता"><span class=d>हन्ता</span><span class=i>hantā</span> <span class=mk>E.</span> <a class=pg href="whitney-roots-1885.pdf#page=245" target="_blank" rel="noopener" title="Open page 245 in Whitney 1885">p.245</a></div>
 </div>
 </div>
-</details>
+</div>
+</div>
 </section>
 <section class=sect id="sec-V" data-sec="V">
 <h2 class=secth>V. Secondary conjugation-stems <span class=secskt>सनाद्यन्त</span></h2>
 <div class=subnav><a href="#sub-V-1">1. Passive Stems</a> · <a href="#sub-V-2">2. Intensive Stems</a> · <a href="#sub-V-3">3. a. Stems without i</a> · <a href="#sub-V-4">3. b. Stems with i</a> · <a href="#sub-V-5">4. Causative Stems</a></div>
-<details class=sub id="sub-V-1" open>
-<summary class=subh>1. Passive Stems <span class=subskt>कर्मणि · यक्</span> <span class=cnt>[259]</span></summary>
+<div class=sub id="sub-V-1">
+<div class=subh data-toggle="sub-V-1-content"><span class=caret>▾</span> 1. Passive Stems <span class=subskt>कर्मणि · यक्</span> <span class=cnt>[259]</span></div>
 <div class=subgloss>Root + य, आत्मनेपद. कर्मणि · यक्.</div>
 <div class=buccounts><a href="#sub-V-1-buc-1" class=buchip><b>A</b>: 37 Earlier</a> · <a href="#sub-V-1-buc-2" class=buchip><b>B</b>: 105 Both</a> · <a href="#sub-V-1-buc-3" class=buchip><b>C</b>: 117 Later</a></div>
+<div class=sub-content id="sub-V-1-content">
 <div class=buc id="sub-V-1-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[37]</span></h4>
 <div class=stems>
@@ -3471,11 +3509,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="hīya हीय"><span class=hom>2</span><span class=d>हीय</span><span class=i>hīya</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=247" target="_blank" rel="noopener" title="Open page 247 in Whitney 1885">p.247</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-V-2" open>
-<summary class=subh>2. Intensive Stems <span class=subskt>यङन्त</span> <span class=cnt>[167]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-V-2">
+<div class=subh data-toggle="sub-V-2-content"><span class=caret>▾</span> 2. Intensive Stems <span class=subskt>यङन्त</span> <span class=cnt>[167]</span></div>
 <div class=subgloss>Reduplication expressing repetition / intensity. यङन्त.</div>
 <div class=buccounts><a href="#sub-V-2-buc-1" class=buchip><b>A</b>: 105 Earlier</a> · <a href="#sub-V-2-buc-2" class=buchip><b>B</b>: 21 Both</a> · <a href="#sub-V-2-buc-3" class=buchip><b>C</b>: 41 Later</a></div>
+<div class=sub-content id="sub-V-2-content">
 <div class=buc id="sub-V-2-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[105]</span></h4>
 <div class=stems>
@@ -3658,11 +3698,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="jehrīya जेह्रीय"><span class=d>जेह्रीय</span><span class=i>jehrīya</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=248" target="_blank" rel="noopener" title="Open page 248 in Whitney 1885">p.248</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-V-3" open>
-<summary class=subh>3. a. Stems without i <span class=subskt>सन्नन्त — इट्-रहित</span> <span class=cnt>[122]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-V-3">
+<div class=subh data-toggle="sub-V-3-content"><span class=caret>▾</span> 3. a. Stems without i <span class=subskt>सन्नन्त — इट्-रहित</span> <span class=cnt>[122]</span></div>
 <div class=subgloss>Desideratives, अनिट् stems. सन्नन्त.</div>
 <div class=buccounts><a href="#sub-V-3-buc-1" class=buchip><b>A</b>: 48 Earlier</a> · <a href="#sub-V-3-buc-2" class=buchip><b>B</b>: 44 Both</a> · <a href="#sub-V-3-buc-3" class=buchip><b>C</b>: 30 Later</a></div>
+<div class=sub-content id="sub-V-3-content">
 <div class=buc id="sub-V-3-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[48]</span></h4>
 <div class=stems>
@@ -3800,11 +3842,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="jihāsa जिहास"><span class=d>जिहास</span><span class=i>jihāsa</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=249" target="_blank" rel="noopener" title="Open page 249 in Whitney 1885">p.249</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-V-4" open>
-<summary class=subh>3. b. Stems with i <span class=subskt>सन्नन्त — इट्-सहित</span> <span class=cnt>[40]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-V-4">
+<div class=subh data-toggle="sub-V-4-content"><span class=caret>▾</span> 3. b. Stems with i <span class=subskt>सन्नन्त — इट्-सहित</span> <span class=cnt>[40]</span></div>
 <div class=subgloss>Desideratives, सेट् stems. सन्नन्त.</div>
 <div class=buccounts><a href="#sub-V-4-buc-1" class=buchip><b>A</b>: 12 Earlier</a> · <a href="#sub-V-4-buc-2" class=buchip><b>B</b>: 5 Both</a> · <a href="#sub-V-4-buc-3" class=buchip><b>C</b>: 23 Later</a></div>
+<div class=sub-content id="sub-V-4-content">
 <div class=buc id="sub-V-4-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[12]</span></h4>
 <div class=stems>
@@ -3860,11 +3904,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="çiçramiṣa सिस्रमिष"><span class=d>सिस्रमिष</span><span class=i>çiçramiṣa</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=249" target="_blank" rel="noopener" title="Open page 249 in Whitney 1885">p.249</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-V-5" open>
-<summary class=subh>4. Causative Stems <span class=subskt>णिच् · णिजन्त</span> <span class=cnt>[565]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-V-5">
+<div class=subh data-toggle="sub-V-5-content"><span class=caret>▾</span> 4. Causative Stems <span class=subskt>णिच् · णिजन्त</span> <span class=cnt>[565]</span></div>
 <div class=subgloss>"Causes to …": root + अय. णिच् · णिजन्त.</div>
 <div class=buccounts><a href="#sub-V-5-buc-1" class=buchip><b>A</b>: 100 Earlier</a> · <a href="#sub-V-5-buc-2" class=buchip><b>B</b>: 231 Both</a> · <a href="#sub-V-5-buc-3" class=buchip><b>C</b>: 190 Later</a> · <a href="#sub-V-5-buc-4" class=buchip><b>C</b>: 33 Later <span class=appmark>(appendix)</span></a> · <a href="#sub-V-5-buc-5" class=buchip><b>C</b>: 11 Later <span class=appmark>(appendix)</span></a></div>
+<div class=sub-content id="sub-V-5-content">
 <div class=buc id="sub-V-5-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[100]</span></h4>
 <div class=stems>
@@ -4455,14 +4501,16 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="jīvāpaya जीवापय"><span class=d>जीवापय</span><span class=i>jīvāpaya</span> <a class=pg href="whitney-roots-1885.pdf#page=253" target="_blank" rel="noopener" title="Open page 253 in Whitney 1885">p.253</a></div>
 </div>
 </div>
-</details>
+</div>
+</div>
 </section>
 <section class=sect id="sec-VI" data-sec="VI">
 <h2 class=secth>VI. Tertiary (derivative from secondary) conjugation-stems <span class=secskt>सनाद्यन्त — परे</span></h2>
 <div class=subnav><a href="#sub-VI-1">1. 1a. Passives from Desideratives</a> · <a href="#sub-VI-2">2. 1b. Passives from Causatives</a> · <a href="#sub-VI-3">3. 2. Desideratives from Causatives</a> · <a href="#sub-VI-4">4. 3a. Causatives from Intensives</a> · <a href="#sub-VI-5">5. 3b. Causatives from Desideratives</a></div>
-<details class=sub id="sub-VI-1" open>
-<summary class=subh>1. 1a. Passives from Desideratives <span class=cnt>[11]</span></summary>
+<div class=sub id="sub-VI-1">
+<div class=subh data-toggle="sub-VI-1-content"><span class=caret>▾</span> 1. 1a. Passives from Desideratives <span class=cnt>[11]</span></div>
 <div class=subgloss>Passive built on a desiderative stem.</div>
+<div class=sub-content id="sub-VI-1-content">
 <div class=buc id="sub-VI-1-buc-1">
 <h4 class=buch>A. -</h4>
 <div class=stems>
@@ -4479,11 +4527,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="jihīrṣya जिहीर्ष्य"><span class=d>जिहीर्ष्य</span><span class=i>jihīrṣya</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=253" target="_blank" rel="noopener" title="Open page 253 in Whitney 1885">p.253</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-VI-2" open>
-<summary class=subh>2. 1b. Passives from Causatives <span class=cnt>[147]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-VI-2">
+<div class=subh data-toggle="sub-VI-2-content"><span class=caret>▾</span> 2. 1b. Passives from Causatives <span class=cnt>[147]</span></div>
 <div class=subgloss>Passive built on a causative stem.</div>
 <div class=buccounts><a href="#sub-VI-2-buc-1" class=buchip><b>A</b>: 9 Earlier</a> · <a href="#sub-VI-2-buc-2" class=buchip><b>B</b>: 28 Both</a> · <a href="#sub-VI-2-buc-3" class=buchip><b>C</b>: 110 Later</a></div>
+<div class=sub-content id="sub-VI-2-content">
 <div class=buc id="sub-VI-2-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[9]</span></h4>
 <div class=stems>
@@ -4646,11 +4696,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="hārya हार्य"><span class=d>हार्य</span><span class=i>hārya</span> <a class=pg href="whitney-roots-1885.pdf#page=254" target="_blank" rel="noopener" title="Open page 254 in Whitney 1885">p.254</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-VI-3" open>
-<summary class=subh>3. 2. Desideratives from Causatives <span class=cnt>[38]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-VI-3">
+<div class=subh data-toggle="sub-VI-3-content"><span class=caret>▾</span> 3. 2. Desideratives from Causatives <span class=cnt>[38]</span></div>
 <div class=subgloss>Desiderative built on a causative stem.</div>
 <div class=buccounts><a href="#sub-VI-3-buc-1" class=buchip><b>A</b>: 12 Earlier</a> · <a href="#sub-VI-3-buc-2" class=buchip><b>B</b>: 5 Both</a> · <a href="#sub-VI-3-buc-3" class=buchip><b>C</b>: 21 Later</a></div>
+<div class=sub-content id="sub-VI-3-content">
 <div class=buc id="sub-VI-3-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[12]</span></h4>
 <div class=stems>
@@ -4704,10 +4756,12 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="sismāpayiṣa सिस्मापयिष"><span class=d>सिस्मापयिष</span><span class=i>sismāpayiṣa</span> <span class=mk>E.</span> <a class=pg href="whitney-roots-1885.pdf#page=254" target="_blank" rel="noopener" title="Open page 254 in Whitney 1885">p.254</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-VI-4" open>
-<summary class=subh>4. 3a. Causatives from Intensives</summary>
+</div>
+</div>
+<div class=sub id="sub-VI-4">
+<div class=subh data-toggle="sub-VI-4-content"><span class=caret>▾</span> 4. 3a. Causatives from Intensives</div>
 <div class=subgloss>Causative built on an intensive stem.</div>
+<div class=sub-content id="sub-VI-4-content">
 <div class=buc id="sub-VI-4-buc-1">
 <h4 class=buch>A. -</h4>
 <div class=stems>
@@ -4717,10 +4771,12 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="varīvarjaya वरीवर्जय"><span class=d>वरीवर्जय</span><span class=i>varīvarjaya</span> <span class=mk>V.</span> <a class=pg href="whitney-roots-1885.pdf#page=255" target="_blank" rel="noopener" title="Open page 255 in Whitney 1885">p.255</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-VI-5" open>
-<summary class=subh>5. 3b. Causatives from Desideratives</summary>
+</div>
+</div>
+<div class=sub id="sub-VI-5">
+<div class=subh data-toggle="sub-VI-5-content"><span class=caret>▾</span> 5. 3b. Causatives from Desideratives</div>
 <div class=subgloss>Causative built on a desiderative stem.</div>
+<div class=sub-content id="sub-VI-5-content">
 <div class=buc id="sub-VI-5-buc-1">
 <h4 class=buch>A. -</h4>
 <div class=stems>
@@ -4728,15 +4784,17 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="çikṣaya सिक्षय"><span class=d>सिक्षय</span><span class=i>çikṣaya</span> <span class=mk>E. .+</span> <a class=pg href="whitney-roots-1885.pdf#page=255" target="_blank" rel="noopener" title="Open page 255 in Whitney 1885">p.255</a></div>
 </div>
 </div>
-</details>
+</div>
+</div>
 </section>
 <section class=sect id="sec-VII" data-sec="VII">
 <h2 class=secth>VII. Sundries <span class=secskt>प्रकीर्ण</span></h2>
 <div class=subnav><a href="#sub-VII-1">1. Passive Aorists (third persons singular)</a> · <a href="#sub-VII-2">2. 2a. Active Stems</a> · <a href="#sub-VII-3">3. 2b. Middle Stems</a> · <a href="#sub-VII-4">4. Periphrastic Perfects (primary conjugation)</a> · <a href="#sub-VII-5">5. Vedic Sibilant Presents (first persons singular)</a></div>
-<details class=sub id="sub-VII-1" open>
-<summary class=subh>1. Passive Aorists (third persons singular) <span class=cnt>[92]</span></summary>
+<div class=sub id="sub-VII-1">
+<div class=subh data-toggle="sub-VII-1-content"><span class=caret>▾</span> 1. Passive Aorists (third persons singular) <span class=cnt>[92]</span></div>
 <div class=subgloss>3rd-person-singular passive aorist (the classical -i / ri-aorist).</div>
 <div class=buccounts><a href="#sub-VII-1-buc-1" class=buchip><b>A</b>: 47 Earlier</a> · <a href="#sub-VII-1-buc-2" class=buchip><b>B</b>: 12 Both</a> · <a href="#sub-VII-1-buc-3" class=buchip><b>C</b>: 33 Later</a></div>
+<div class=sub-content id="sub-VII-1-content">
 <div class=buc id="sub-VII-1-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[47]</span></h4>
 <div class=stems>
@@ -4844,11 +4902,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="ahāri अहारि"><span class=d>अहारि</span><span class=i>ahāri</span> <span class=mk>C.</span> <a class=pg href="whitney-roots-1885.pdf#page=255" target="_blank" rel="noopener" title="Open page 255 in Whitney 1885">p.255</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-VII-2" open>
-<summary class=subh>2. 2a. Active Stems <span class=cnt>[63]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-VII-2">
+<div class=subh data-toggle="sub-VII-2-content"><span class=caret>▾</span> 2. 2a. Active Stems <span class=cnt>[63]</span></div>
 <div class=subgloss>Aorist Optatives, active. आशीर्लिङ्.</div>
 <div class=buccounts><a href="#sub-VII-2-buc-1" class=buchip><b>A</b>: 48 Earlier</a> · <a href="#sub-VII-2-buc-2" class=buchip><b>B</b>: 5 Both</a> · <a href="#sub-VII-2-buc-3" class=buchip><b>C</b>: 10 Later</a></div>
+<div class=sub-content id="sub-VII-2-content">
 <div class=buc id="sub-VII-2-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[48]</span></h4>
 <div class=stems>
@@ -4927,11 +4987,13 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="spṛçyā स्पृस्या"><span class=d>स्पृस्या</span><span class=i>spṛçyā</span> <span class=mk>E.</span> <a class=pg href="whitney-roots-1885.pdf#page=256" target="_blank" rel="noopener" title="Open page 256 in Whitney 1885">p.256</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-VII-3" open>
-<summary class=subh>3. 2b. Middle Stems <span class=cnt>[55]</span></summary>
+</div>
+</div>
+<div class=sub id="sub-VII-3">
+<div class=subh data-toggle="sub-VII-3-content"><span class=caret>▾</span> 3. 2b. Middle Stems <span class=cnt>[55]</span></div>
 <div class=subgloss>Aorist Optatives, middle. आशीर्लिङ्.</div>
 <div class=buccounts><a href="#sub-VII-3-buc-1" class=buchip><b>A</b>: 54 Earlier</a> · <a href="#sub-VII-3-buc-2" class=buchip><b>B</b>: 1 Both</a> · <a href="#sub-VII-3-buc-3" class=buchip><b>B</b>: 8 Both <span class=appmark>(appendix)</span></a></div>
+<div class=sub-content id="sub-VII-3-content">
 <div class=buc id="sub-VII-3-buc-1">
 <h4 class=buch>A. Earlier language <span class=cnt>[54]</span></h4>
 <div class=stems>
@@ -5010,10 +5072,12 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="jeṣ जेष्"><span class=d>जेष्</span><span class=i>jeṣ</span> <span class=mk>V. B. S.</span> <span class=wn>from √ji</span> <a class=pg href="whitney-roots-1885.pdf#page=257" target="_blank" rel="noopener" title="Open page 257 in Whitney 1885">p.257</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-VII-4" open>
-<summary class=subh>4. Periphrastic Perfects (primary conjugation)</summary>
+</div>
+</div>
+<div class=sub id="sub-VII-4">
+<div class=subh data-toggle="sub-VII-4-content"><span class=caret>▾</span> 4. Periphrastic Perfects (primary conjugation)</div>
 <div class=subgloss>Perfect built with an auxiliary (कृ, भू, अस्). Periphrastic लिट्.</div>
+<div class=sub-content id="sub-VII-4-content">
 <div class=buc id="sub-VII-4-buc-1">
 <h4 class=buch>A. -</h4>
 <div class=stems>
@@ -5039,10 +5103,12 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem nv" data-txt="hvayām as, kṛ ह्वयामस्कृ kṛ"><span class=d>ह्वयामस्कृ</span><span class=i>hvayām as, kṛ</span>, <span class=d>कृ</span><span class=i>kṛ</span> <span class=mk>E.</span> <a class=pg href="whitney-roots-1885.pdf#page=257" target="_blank" rel="noopener" title="Open page 257 in Whitney 1885">p.257</a></div>
 </div>
 </div>
-</details>
-<details class=sub id="sub-VII-5" open>
-<summary class=subh>5. Vedic Sibilant Presents (first persons singular)</summary>
+</div>
+</div>
+<div class=sub id="sub-VII-5">
+<div class=subh data-toggle="sub-VII-5-content"><span class=caret>▾</span> 5. Vedic Sibilant Presents (first persons singular)</div>
 <div class=subgloss>Vedic 1st-person-singular -sa presents. A rare archaic formation.</div>
+<div class=sub-content id="sub-VII-5-content">
 <div class=buc id="sub-VII-5-buc-1">
 <h4 class=buch>A. -</h4>
 <div class=stems>
@@ -5058,7 +5124,8 @@ h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
 <div class="stem" data-txt="hiṣe हिषे"><span class=d>हिषे</span><span class=i>hiṣe</span> <a class=pg href="whitney-roots-1885.pdf#page=257" target="_blank" rel="noopener" title="Open page 257 in Whitney 1885">p.257</a></div>
 </div>
 </div>
-</details>
+</div>
+</div>
 </section>
 <div class=foot>
 <b>Source:</b> W. D. Whitney, <i>The Roots, Verb-Forms and Primary Derivatives of the Sanskrit Language</i> (Leipzig: Breitkopf &amp; Härtel, 1885), pp. 211–247 — Appendix "Indexes".
@@ -5156,6 +5223,16 @@ function scrollToWithStickyOffset(el){
   const top=el.getBoundingClientRect().top + window.scrollY - offset;
   window.scrollTo({top:Math.max(0,top),behavior:'auto'});
 }
+// Subcategory collapse/expand: clicking .subh toggles .collapsed on its parent .sub
+document.addEventListener('click',e=>{
+  const h=e.target.closest('.subh');
+  if(!h) return;
+  // ignore clicks on anchor elements inside the heading
+  if(e.target.closest('a')) return;
+  const wrap=h.closest('.sub');
+  if(wrap) wrap.classList.toggle('collapsed');
+});
+
 // Intercept any in-page anchor (sub-nav chips, bucket jumps) so it also respects the sticky-nav height.
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="#"]');
@@ -5166,8 +5243,12 @@ document.addEventListener('click',e=>{
   const el=document.getElementById(href.slice(1));
   if(!el) return;
   e.preventDefault();
-  // Ensure the target <details> is open so its content is visible
+  // Ensure the target is expanded so its content is visible
   if(el.tagName==='DETAILS' && !el.open) el.open=true;
+  if(el.classList.contains('sub') && el.classList.contains('collapsed')) el.classList.remove('collapsed');
+  // Also expand the subcategory a bucket belongs to, so the bucket is visible after the scroll
+  const parentSub=el.closest('.sub');
+  if(parentSub && parentSub !== el && parentSub.classList.contains('collapsed')) parentSub.classList.remove('collapsed');
   requestAnimationFrame(()=>scrollToWithStickyOffset(el));
 });
 
