@@ -111,6 +111,9 @@ Vedic forms stay normal; non-Vedic are **subtly faded** (no bold, no scale chang
 - Scrollspy highlights the current section in the top strip.
 - Collapsible subcategories; heading + gloss + counts stay visible when collapsed.
 - Search box filters by substring (IAST + Devanāgarī).
+- **Vedic-only filter** (added 2026-12-28). Fades the 793 non-Vedic stems to 35 % opacity; 3,503 Vedic stems stay full-strength.
+  - **Value**: lets a Vedic reader triage Whitney's indexes by period at a glance. Whitney lumps RV / AV / Brāhmaṇa / classical / epic together; the filter makes period visible without hiding anything, so a classical form is still there if it matters.
+  - **Soft filter** by design: fade, not hide. Makes gap-spotting easy (if a whole bucket fades, the category is largely post-Vedic) while remaining honest about the full attestation.
 - 68 LLM editorial notes flag Whitney's own inconsistencies.
 - Sanskrit labels on all section and subcategory headings.
 
