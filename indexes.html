@@ -90,9 +90,12 @@ body.hd-ved .stem.nv .d{color:#c9bfa6}body.hd-ved .stem.nv .i{color:#bab09a}body
 .jumps .reset:hover{color:#6b1e1e}
 .foot{margin-top:24px;padding:10px 12px;background:#f5efe0;border-left:3px solid #c9b892;border-radius:4px;font-size:.82em;color:#555;line-height:1.55}
 .foot b{color:#6b1e1e}
-h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 8px}
+h1.pagetitle{color:#6b1e1e;font-size:1.3em;margin:4px 0 2px}
+.pagehint{color:#888;font-size:.78em;font-style:italic;margin:0 0 10px}
 .tabbar{display:flex;gap:4px;margin:12px 0 10px;border-bottom:2px solid #c9b892}
-.tab{background:none;border:none;border-bottom:3px solid transparent;color:#888;font-size:1em;padding:8px 14px;cursor:pointer;margin-bottom:-2px;font-weight:500}
+.tab{background:none;border:none;border-bottom:3px solid transparent;color:#888;font-size:1em;padding:8px 6px 4px;cursor:pointer;margin-bottom:-2px;font-weight:500;display:flex;flex-direction:column;align-items:flex-start;line-height:1.1;text-align:left}
+.tab .hint{color:#aaa;font-size:.7em;font-style:italic;font-weight:400;margin-top:2px}
+.tab.active .hint{color:#b08860}
 .tab:hover{color:#6b1e1e}
 .tab.active{color:#6b1e1e;border-bottom-color:#6b1e1e}
 .tabpane{display:none}
@@ -130,6 +133,7 @@ body.hd-iast-r .root-entry .i,body.hd-iast-r .root-entry .xref-root .i{display:n
 <a href="apparatus.html">Apparatus</a>
 </div>
 <h1 class=pagetitle>Indexes</h1>
+<div class=pagehint>reverse views of the book</div>
 <div class=intro>
 <p><b>What this is.</b> Whitney's own appendix, pp. 211–247 of the book. The main part of the book lists every form root-by-root. These indexes do the opposite — they list every stem Whitney recorded, grouped by <i>what kind of stem it is</i>:</p>
 <ul class=introlist>
@@ -145,8 +149,8 @@ body.hd-iast-r .root-entry .i,body.hd-iast-r .root-entry .xref-root .i{display:n
 <p><span class=lmark>&#x24D8;</span> marks an editorial note where something in Whitney's text doesn't square with his preface rules. Hover or tap to read.</p>
 </div>
 <div class=tabbar>
-<button class="tab active" data-tab="stems">Stem indexes</button>
-<button class="tab" data-tab="roots">Index of roots</button>
+<button class="tab active" data-tab="stems"><span>Stem indexes</span><span class=hint>attested stems</span></button>
+<button class="tab" data-tab="roots"><span>Index of roots</span><span class=hint>all roots, alphabetical</span></button>
 </div>
 <div id=tab-stems class="tabpane active">
 <div class=jumps><a href="#sec-I" data-secnav="I" title="Click to narrow page to this section only">I. Present-stems <span class=jskt>वर्तमान · लट्</span></a> · <a href="#sec-II" data-secnav="II" title="Click to narrow page to this section only">II. Perfect-stems <span class=jskt>परोक्ष · लिट्</span></a> · <a href="#sec-III" data-secnav="III" title="Click to narrow page to this section only">III. Aorist-stems <span class=jskt>लुङ्</span></a> · <a href="#sec-IV" data-secnav="IV" title="Click to narrow page to this section only">IV. Future-stems <span class=jskt>लृट्</span></a> · <a href="#sec-V" data-secnav="V" title="Click to narrow page to this section only">V. Secondary conjugation-stems <span class=jskt>सनाद्यन्त</span></a> · <a href="#sec-VI" data-secnav="VI" title="Click to narrow page to this section only">VI. Tertiary (derivative from secondary) conjugation-stems <span class=jskt>सनाद्यन्त — परे</span></a> · <a href="#sec-VII" data-secnav="VII" title="Click to narrow page to this section only">VII. Sundries <span class=jskt>प्रकीर्ण</span></a> <button id=jmpreset class=reset title="Show all sections" style="visibility:hidden">× show all</button></div>
