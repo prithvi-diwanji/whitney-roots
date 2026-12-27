@@ -6679,9 +6679,16 @@ applyFilters();
 document.querySelectorAll('.tab').forEach(tabBtn=>{
   tabBtn.addEventListener('click',e=>{
     const tgt=tabBtn.getAttribute('data-tab');
+    // No-op if already on this tab
+    if(tabBtn.classList.contains('active')) return;
     document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.getAttribute('data-tab')===tgt));
     document.querySelectorAll('.tabpane').forEach(p=>p.classList.toggle('active',p.id==='tab-'+tgt));
-    window.scrollTo({top:0,behavior:'auto'});
+    // Scroll to the tab-bar so the user sees the tabs and the start of the new pane
+    const bar=document.querySelector('.tabbar');
+    if(bar){
+      const y=bar.getBoundingClientRect().top + window.scrollY - 8;
+      if(window.scrollY > y) window.scrollTo({top:y,behavior:'auto'});
+    }
   });
 });
 
