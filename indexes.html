@@ -157,6 +157,7 @@ body.hd-iast-r .root-entry .i,body.hd-iast-r .root-entry .xref-root .i{display:n
 <input type=search id=q placeholder="Search stem (IAST or Devanāgarī)…" style="flex:1 1 220px;padding:6px 10px;border:1px solid #c9b892;border-radius:4px;font-size:.95em">
 <label><input type=checkbox id=fd checked> देवनागरी</label>
 <label><input type=checkbox id=fi checked> IAST</label>
+<label title="Fade non-Vedic stems"><input type=checkbox id=fv> Vedic only</label>
 <span class=cnt id=matchcnt></span>
 </div>
 <section class=sect id="sec-I" data-sec="I">
@@ -6285,6 +6286,7 @@ const b=document.body;
 const q=document.getElementById('q');
 const fd=document.getElementById('fd');
 const fi=document.getElementById('fi');
+const fv=document.getElementById('fv');
 const matchcnt=document.getElementById('matchcnt');
 
 // Section narrowing: click a jump-nav link to toggle that section's visibility.
@@ -6363,6 +6365,7 @@ function applyFilters(){
   // visibility toggles
   b.classList.toggle('hd-deva',!fd.checked);
   b.classList.toggle('hd-iast',!fi.checked);
+  b.classList.toggle('hd-ved', fv.checked);
 }
 function updateNavH(){
   const sticky=document.querySelector('.jumps');
@@ -6672,6 +6675,7 @@ requestBreadcrumbUpdate();
 q.addEventListener('input',applyFilters);
 fd.addEventListener('change',applyFilters);
 fi.addEventListener('change',applyFilters);
+fv.addEventListener('change',applyFilters);
 applyFilters();
 
 // Tab switcher — Stem indexes vs Index of roots
