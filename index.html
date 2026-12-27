@@ -154,7 +154,7 @@ function _rkey(s){s=(s||'').toLowerCase().replace(/ç/g,'ś');s=s.normalize('NFD
     const n=sp.get('n');
     const fromRoot=sp.get('from');
     const fromN=sp.get('fromn');
-    const opts=fromRoot?{fromRoot:fromRoot,fromN:fromN}:{};
+    const opts=fromRoot?{fromRoot:fromRoot,fromN:fromN,noPush:true}:{noPush:true};
     const key=_rkey(rp);
     for(let k=0;k<D.length;k++){
       if(_rkey(D[k].r)===key && (!n || String(D[k].ix||'')===String(n))){ open(k,opts); return; }
