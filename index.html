@@ -123,8 +123,18 @@ if(opts.fromRoot){
   const fr=opts.fromRoot; const fn=opts.fromN?' '+opts.fromN:'';
   xrefBanner=`<div class=xrefbanner>Whitney's √${fn}${fr} is a cross-reference to √${e.r}${e.ix?' '+e.ix:''} — showing √${e.r}'s entry.</div>`;
 }
-document.getElementById('vc').innerHTML=xrefBanner+e.h;document.getElementById('vw').classList.add('on');document.body.classList.add('locked');document.getElementById('vctl').style.display='flex';const struct=e.s=='structured';document.getElementById('vvl').style.display=struct?'flex':'none';document.getElementById('vnote').style.display=struct?'none':'inline';document.getElementById('vw').scrollTop=0;location.hash=k}
-function shut(){document.getElementById('vw').classList.remove('on');document.body.classList.remove('locked');if(location.hash)history.replaceState(null,'',location.pathname)}
+document.getElementById('vc').innerHTML=xrefBanner+e.h;document.getElementById('vw').classList.add('on');document.body.classList.add('locked');document.getElementById('vctl').style.display='flex';const struct=e.s=='structured';document.getElementById('vvl').style.display=struct?'flex':'none';document.getElementById('vnote').style.display=struct?'none':'inline';document.getElementById('vw').scrollTop=0;
+// Push a history entry so the Android back button closes this overlay instead of leaving the site.
+if(!opts.noPush){history.pushState({view:'entry',k:k},'','#'+k);}}
+function shut(){if(document.getElementById('vw').classList.contains('on')){document.getElementById('vw').classList.remove('on');document.body.classList.remove('locked');}}
+// Close overlay/modal on browser back; don't leave the site until the grid itself is the top of history.
+window.addEventListener('popstate',function(ev){
+  const st=ev.state;
+  const m=document.getElementById('modal');
+  if(st && st.view==='entry'){ if(D[st.k]) open(st.k,{noPush:true}); if(m) m.classList.remove('on'); }
+  else if(st && st.view==='modal'){ /* modal is the top; nothing to do */ }
+  else { shut(); if(m) m.classList.remove('on'); }
+});
 g.onclick=ev=>{const c=ev.target.closest('.cell');if(c)open(+c.dataset.k)};
 document.getElementById('back').onclick=shut;
 const cnt=document.getElementById('cnt');
@@ -151,13 +161,14 @@ function _rkey(s){s=(s||'').toLowerCase().replace(/ç/g,'ś');s=s.normalize('NFD
     }
     for(let k=0;k<D.length;k++){ if(_rkey(D[k].r)===key){ open(k,opts); return; } }
   }
-  if(location.hash){const k=+location.hash.slice(1);if(D[k])open(k)}
+  if(location.hash){const k=+location.hash.slice(1);if(D[k])open(k,{noPush:true})}
 })();
 const modal=document.getElementById('modal');
-function hhelp(){modal.classList.add('on')}
+function hhelp(){modal.classList.add('on');history.pushState({view:'modal'},'','');}
+function hshut(){if(modal.classList.contains('on'))modal.classList.remove('on');}
 document.getElementById('help1').onclick=hhelp;
 document.getElementById('help2').onclick=hhelp;
-document.getElementById('mx').onclick=()=>modal.classList.remove('on');
-modal.onclick=e=>{if(e.target==modal)modal.classList.remove('on')};
-addEventListener('keydown',e=>{if(e.key=='Escape'){if(modal.classList.contains('on'))modal.classList.remove('on');else shut()}});
+document.getElementById('mx').onclick=()=>{hshut();history.back();};
+modal.onclick=e=>{if(e.target==modal){hshut();history.back();}};
+addEventListener('keydown',e=>{if(e.key=='Escape'){if(modal.classList.contains('on')){hshut();history.back();} else if(document.getElementById('vw').classList.contains('on')){history.back();}}});
 </script></body></html>
