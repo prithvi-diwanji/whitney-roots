@@ -1,0 +1,654 @@
+{
+  "stems": [
+    {
+      "deva": "ऋणध्",
+      "iast": "ṛṇadh",
+      "marker": "V.",
+      "page": 228,
+      "parent_root": "radh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "radh"
+    },
+    {
+      "deva": "पृणच्",
+      "iast": "pṛṇac",
+      "marker": "V. B.",
+      "page": 228,
+      "parent_root": "p%E1%B9%9Bc",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "pṛc"
+    },
+    {
+      "deva": "इनध्",
+      "iast": "inadh",
+      "marker": "",
+      "page": 228,
+      "parent_root": "idh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "idh"
+    },
+    {
+      "deva": "भनज्",
+      "iast": "bhanaj",
+      "marker": "",
+      "page": 228,
+      "parent_root": "bhaj",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "bhaj"
+    },
+    {
+      "deva": "वृणज्",
+      "iast": "vṛṇaj",
+      "marker": "",
+      "page": 228,
+      "parent_root": "vraj",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "vraj"
+    },
+    {
+      "deva": "सिणष्",
+      "iast": "çiṇaṣ",
+      "marker": "B. .+",
+      "page": 228,
+      "parent_root": "%C5%9Bi%E1%B9%A3",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "śiṣ"
+    },
+    {
+      "deva": "ऋध्नु",
+      "iast": "ṛdhnu",
+      "marker": "",
+      "page": 228,
+      "parent_root": "radh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "radh"
+    },
+    {
+      "deva": "तृप्णुनु",
+      "iast": "tṛpṇu, -nu",
+      "marker": "V. B. C.",
+      "page": 228,
+      "parent_root": "trap",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "trap"
+    },
+    {
+      "deva": "कुरु",
+      "iast": "kuru",
+      "marker": "V. .+",
+      "page": 229,
+      "parent_root": "kru",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "kru"
+    },
+    {
+      "deva": "गृह्णा",
+      "iast": "gṛhṇā",
+      "marker": "",
+      "page": 229,
+      "parent_root": "grah",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "grah"
+    },
+    {
+      "deva": "दृङ्ह",
+      "iast": "dṛṅha",
+      "marker": "V. B.",
+      "page": 230,
+      "parent_root": "d%E1%B9%9Bh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "dṛh"
+    },
+    {
+      "deva": "पथ",
+      "iast": "patha",
+      "marker": "S.",
+      "page": 230,
+      "parent_root": "pa%E1%B9%ADh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "paṭh"
+    },
+    {
+      "deva": "पृञ्च",
+      "iast": "pṛñca",
+      "marker": "V.",
+      "page": 230,
+      "parent_root": "p%E1%B9%9Bc",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "pṛc"
+    },
+    {
+      "deva": "मङ्ह",
+      "iast": "maṅha",
+      "marker": "V. B.",
+      "page": 230,
+      "parent_root": "mah",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "mah"
+    },
+    {
+      "deva": "मेघ",
+      "iast": "megha",
+      "marker": "V.",
+      "page": 230,
+      "parent_root": "migh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "migh"
+    },
+    {
+      "deva": "रङ्ह",
+      "iast": "raṅha",
+      "marker": "V.",
+      "page": 230,
+      "parent_root": "rah",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "rah"
+    },
+    {
+      "deva": "स्रेष",
+      "iast": "çreṣa",
+      "marker": "V.",
+      "page": 230,
+      "parent_root": "%C5%9Bri%E1%B9%A3",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "śriṣ"
+    },
+    {
+      "deva": "स्रेध",
+      "iast": "sredha",
+      "marker": "V.",
+      "page": 230,
+      "parent_root": "sridh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "sridh"
+    },
+    {
+      "deva": "गृह्ण",
+      "iast": "gṛhṇa",
+      "marker": "B. .+",
+      "page": 230,
+      "parent_root": "grah",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "grah"
+    },
+    {
+      "deva": "जर",
+      "iast": "1 jara",
+      "marker": "",
+      "page": 231,
+      "parent_root": "j%E1%B9%9B",
+      "parent_hom": "1",
+      "linked": true,
+      "current_parent_root": "jṛ"
+    },
+    {
+      "deva": "ध्र",
+      "iast": "dhăra",
+      "marker": "S. E.",
+      "page": 231,
+      "parent_root": "dh%E1%B9%9B",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "dhṛ"
+    },
+    {
+      "deva": "म्लोच",
+      "iast": "mloca",
+      "marker": "B. .+",
+      "page": 231,
+      "parent_root": "mluc",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "mluc"
+    },
+    {
+      "deva": "सङ्स",
+      "iast": "çaṅsa",
+      "marker": "",
+      "page": 231,
+      "parent_root": "%C5%9Bas",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "śas"
+    },
+    {
+      "deva": "सप",
+      "iast": "çapa",
+      "marker": "",
+      "page": 231,
+      "parent_root": "sap",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "sap"
+    },
+    {
+      "deva": "स्सोत",
+      "iast": "ççota",
+      "marker": "",
+      "page": 231,
+      "parent_root": "%C3%A7cut",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "ścut"
+    },
+    {
+      "deva": "स्रङ्स",
+      "iast": "sraṅsa",
+      "marker": "B. .+",
+      "page": 231,
+      "parent_root": "srans",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "srans"
+    },
+    {
+      "deva": "तर्प",
+      "iast": "tarpa",
+      "marker": "E.",
+      "page": 232,
+      "parent_root": "trap",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "trap"
+    },
+    {
+      "deva": "दङ्स",
+      "iast": "daṅça",
+      "marker": "C.",
+      "page": 232,
+      "parent_root": "das",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "das"
+    },
+    {
+      "deva": "मर्द",
+      "iast": "marda",
+      "marker": "",
+      "page": 232,
+      "parent_root": "mrad",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "mrad"
+    },
+    {
+      "deva": "वेज",
+      "iast": "veja",
+      "marker": "E.",
+      "page": 232,
+      "parent_root": "v%C4%ABj",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "vīj"
+    },
+    {
+      "deva": "वृङ्ह",
+      "iast": "vṛṅha",
+      "marker": "",
+      "page": 232,
+      "parent_root": "v%E1%B9%9Bh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "vṛh"
+    },
+    {
+      "deva": "ऋण्व",
+      "iast": "ṛṇva",
+      "marker": "V.",
+      "page": 232,
+      "parent_root": "ra%E1%B9%87v",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "raṇv"
+    },
+    {
+      "deva": "ऋद",
+      "iast": "ṛda",
+      "marker": "V.",
+      "page": 232,
+      "parent_root": "rad",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "rad"
+    },
+    {
+      "deva": "दृङ्ह",
+      "iast": "dṛṅha",
+      "marker": "V.",
+      "page": 232,
+      "parent_root": "d%E1%B9%9Bh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "dṛh"
+    },
+    {
+      "deva": "पिञ्स",
+      "iast": "piñça",
+      "marker": "V. B.",
+      "page": 232,
+      "parent_root": "pi%C5%9B",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "piś"
+    },
+    {
+      "deva": "उस",
+      "iast": "uça",
+      "marker": "V.",
+      "page": 233,
+      "parent_root": "u%E1%B9%A3",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "uṣ"
+    },
+    {
+      "deva": "सिङ्ष",
+      "iast": "çiṅṣa",
+      "marker": "B. S.",
+      "page": 233,
+      "parent_root": "%C5%9Bi%E1%B9%A3",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "śiṣ"
+    },
+    {
+      "deva": "पिङ्ष",
+      "iast": "piṅṣa",
+      "marker": "V. E.",
+      "page": 233,
+      "parent_root": "pi%E1%B9%A3",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "piṣ"
+    },
+    {
+      "deva": "क्षीय",
+      "iast": "kṣīya",
+      "marker": "V. B.",
+      "page": 233,
+      "parent_root": "k%E1%B9%A3%C4%81",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "kṣā"
+    },
+    {
+      "deva": "जीय",
+      "iast": "jīya",
+      "marker": "V. B.",
+      "page": 233,
+      "parent_root": "j%C4%81",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "jā"
+    },
+    {
+      "deva": "दाम्य",
+      "iast": "dāmya",
+      "marker": "B.",
+      "page": 233,
+      "parent_root": "%E1%B8%8Dam",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "ḍam"
+    },
+    {
+      "deva": "ऋध्य",
+      "iast": "ṛdhya",
+      "marker": "",
+      "page": 234,
+      "parent_root": "radh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "radh"
+    },
+    {
+      "deva": "जीर्य",
+      "iast": "jīrya",
+      "marker": "",
+      "page": 234,
+      "parent_root": "j%E1%B9%9B",
+      "parent_hom": "1",
+      "linked": true,
+      "current_parent_root": "jṛ"
+    },
+    {
+      "deva": "लीय",
+      "iast": "līya",
+      "marker": "",
+      "page": 234,
+      "parent_root": "la",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "la"
+    },
+    {
+      "deva": "आन्",
+      "iast": "ān",
+      "marker": "V.",
+      "page": 234,
+      "parent_root": "in",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "in"
+    },
+    {
+      "deva": "आनृह्",
+      "iast": "ānṛh",
+      "marker": "V. B.",
+      "page": 234,
+      "parent_root": "rah",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "rah"
+    },
+    {
+      "deva": "ऊद्",
+      "iast": "ūd",
+      "marker": "V.",
+      "page": 234,
+      "parent_root": "ad",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "ad"
+    },
+    {
+      "deva": "आनृध्",
+      "iast": "ānṛdh",
+      "marker": "V. B.",
+      "page": 234,
+      "parent_root": "iradh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "iradh"
+    },
+    {
+      "deva": "जगृभ्",
+      "iast": "jagṛbh",
+      "marker": "",
+      "page": 234,
+      "parent_root": "rabh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "rabh"
+    },
+    {
+      "deva": "चच्छन्द्",
+      "iast": "cachand",
+      "marker": "V.",
+      "page": 234,
+      "parent_root": "chad",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "chad"
+    },
+    {
+      "deva": "जिजिन्व्",
+      "iast": "jijinv",
+      "marker": "V.",
+      "page": 234,
+      "parent_root": "ij%C4%ABv",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "ijīv"
+    },
+    {
+      "deva": "ततृह्",
+      "iast": "tatṛh",
+      "marker": "V.",
+      "page": 235,
+      "parent_root": "rah",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "rah"
+    },
+    {
+      "deva": "द्दृह्",
+      "iast": "dădṛh",
+      "marker": "V.",
+      "page": 235,
+      "parent_root": "rah",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "rah"
+    },
+    {
+      "deva": "बबृह्",
+      "iast": "babṛh",
+      "marker": "V.",
+      "page": 235,
+      "parent_root": "rah",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "rah"
+    },
+    {
+      "deva": "मिमृक्ष्",
+      "iast": "mimṛkṣ",
+      "marker": "V.",
+      "page": 235,
+      "parent_root": "rak%E1%B9%A3",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "rakṣ"
+    },
+    {
+      "deva": "ममृद्",
+      "iast": "mamṛd",
+      "marker": "V.",
+      "page": 235,
+      "parent_root": "mrad",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "mrad"
+    },
+    {
+      "deva": "ऊद्",
+      "iast": "ūd",
+      "marker": "V. B.",
+      "page": 235,
+      "parent_root": "ad",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "ad"
+    },
+    {
+      "deva": "ऊव्",
+      "iast": "ūv",
+      "marker": "V.",
+      "page": 235,
+      "parent_root": "av",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "av"
+    },
+    {
+      "deva": "व्वृज्",
+      "iast": "văvṛj",
+      "marker": "V.",
+      "page": 235,
+      "parent_root": "vraj",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "vraj"
+    },
+    {
+      "deva": "सेप्",
+      "iast": "sep",
+      "marker": "V.",
+      "page": 235,
+      "parent_root": "%C5%9Bip",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "śip"
+    },
+    {
+      "deva": "ईय्",
+      "iast": "īy",
+      "marker": "",
+      "page": 235,
+      "parent_root": "ay",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "ay"
+    },
+    {
+      "deva": "च्क्ल्प्",
+      "iast": "căklp",
+      "marker": "V. C.",
+      "page": 235,
+      "parent_root": "k%E1%B8%B7p",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "kḷp"
+    },
+    {
+      "deva": "ज्गृध्",
+      "iast": "jăgṛdh",
+      "marker": "",
+      "page": 235,
+      "parent_root": "radh",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "radh"
+    },
+    {
+      "deva": "जगृह्",
+      "iast": "jagṛh",
+      "marker": "",
+      "page": 235,
+      "parent_root": "grah",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "grah"
+    },
+    {
+      "deva": "ततृद्",
+      "iast": "tatṛd",
+      "marker": "V. C.",
+      "page": 236,
+      "parent_root": "rad",
+      "parent_hom": null,
+      "linked": true,
+      "current_parent_root": "rad"
+    }
+  ]
+}
