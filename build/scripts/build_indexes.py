@@ -704,6 +704,7 @@ body.hd-iast-r .root-entry .i,body.hd-iast-r .root-entry .xref-root .i{display:n
 <button class="tab" data-tab="roots"><span>Index of roots</span><span class=hint>all roots, alphabetical</span></button>
 </div>
 <div id=tab-stems class="tabpane active">
+<div class=stemslinks-note style="background:#fff8e1;border-left:3px solid #d4a017;padding:7px 12px;margin:0 0 12px;font-size:.85em;color:#555;border-radius:4px;line-height:1.5"><b style="color:#6b1e1e">Note on stem &rarr; root links.</b> Each stem is auto-matched to its parent root using LLM morphological inference. Most are reliable; a small number are best-guesses. If a link opens a root that doesn\'t make sense for the stem, treat it as unverified and check the main entry.</div>
 <div class=jumps>''' + jumplist + '''</div>
 <div class=ctl>
 <input type=search id=q placeholder="Search stem (IAST or Devanāgarī)…" style="flex:1 1 220px;padding:6px 10px;border:1px solid #c9b892;border-radius:4px;font-size:.95em">
