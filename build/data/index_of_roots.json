@@ -1,0 +1,5077 @@
+[
+  {
+    "anchor": "root-ka",
+    "deva": "का",
+    "iast": "kā"
+  },
+  {
+    "anchor": "root-kha",
+    "deva": "खा",
+    "iast": "khā"
+  },
+  {
+    "anchor": "root-ga-1",
+    "deva": "गा",
+    "iast": "gā"
+  },
+  {
+    "anchor": "root-ga-2",
+    "deva": "गा",
+    "iast": "gā"
+  },
+  {
+    "anchor": "root-cha",
+    "deva": "छा",
+    "iast": "chā"
+  },
+  {
+    "anchor": "root-ja",
+    "deva": "जा",
+    "iast": "jā"
+  },
+  {
+    "anchor": "root-jna",
+    "deva": "ज्ञा",
+    "iast": "jñā"
+  },
+  {
+    "anchor": "root-ta",
+    "deva": "ता",
+    "iast": "tā"
+  },
+  {
+    "anchor": "root-sta",
+    "deva": "स्ता",
+    "iast": "stā"
+  },
+  {
+    "anchor": "root-stha",
+    "deva": "स्था",
+    "iast": "sthā"
+  },
+  {
+    "anchor": "root-da-1",
+    "deva": "दा",
+    "iast": "dā"
+  },
+  {
+    "anchor": "root-da-2",
+    "deva": "दा",
+    "iast": "dā"
+  },
+  {
+    "anchor": "root-da-3",
+    "deva": "दा",
+    "iast": "dā"
+  },
+  {
+    "anchor": "root-da-4",
+    "deva": "दा",
+    "iast": "dā"
+  },
+  {
+    "anchor": "root-dha-1",
+    "deva": "धा",
+    "iast": "dhā"
+  },
+  {
+    "anchor": "root-dha-2",
+    "deva": "धा",
+    "iast": "dhā"
+  },
+  {
+    "anchor": "root-mna",
+    "deva": "म्ना",
+    "iast": "mnā"
+  },
+  {
+    "anchor": "root-sna",
+    "deva": "स्ना",
+    "iast": "snā"
+  },
+  {
+    "anchor": "root-pa-1",
+    "deva": "पा",
+    "iast": "pā"
+  },
+  {
+    "anchor": "root-pa-2",
+    "deva": "पा",
+    "iast": "pā"
+  },
+  {
+    "anchor": "root-spha",
+    "deva": "स्फा",
+    "iast": "sphā"
+  },
+  {
+    "anchor": "root-bha",
+    "deva": "भा",
+    "iast": "bhā"
+  },
+  {
+    "anchor": "root-ma-1",
+    "deva": "मा",
+    "iast": "mā"
+  },
+  {
+    "anchor": "root-ma-2",
+    "deva": "मा",
+    "iast": "mā"
+  },
+  {
+    "anchor": "root-ma-3",
+    "deva": "मा",
+    "iast": "mā"
+  },
+  {
+    "anchor": "root-dhma",
+    "deva": "ध्मा",
+    "iast": "dhmā"
+  },
+  {
+    "anchor": "root-ksma",
+    "deva": "क्ष्मा",
+    "iast": "kṣmā"
+  },
+  {
+    "anchor": "root-ya",
+    "deva": "या",
+    "iast": "yā"
+  },
+  {
+    "anchor": "root-khya",
+    "deva": "ख्या",
+    "iast": "khyā"
+  },
+  {
+    "anchor": "root-jya",
+    "deva": "ज्या",
+    "iast": "jyā"
+  },
+  {
+    "anchor": "root-stya",
+    "deva": "स्त्या",
+    "iast": "styā"
+  },
+  {
+    "anchor": "root-dhya",
+    "deva": "ध्या",
+    "iast": "dhyā"
+  },
+  {
+    "anchor": "root-pya",
+    "deva": "प्या",
+    "iast": "pyā"
+  },
+  {
+    "anchor": "root-vya",
+    "deva": "व्या",
+    "iast": "vyā"
+  },
+  {
+    "anchor": "root-sya",
+    "deva": "स्या",
+    "iast": "çyā"
+  },
+  {
+    "anchor": "root-ra-1",
+    "deva": "रा",
+    "iast": "rā"
+  },
+  {
+    "anchor": "root-ra-2",
+    "deva": "रा",
+    "iast": "rā"
+  },
+  {
+    "anchor": "root-ghra",
+    "deva": "घ्रा",
+    "iast": "ghrā"
+  },
+  {
+    "anchor": "root-tra",
+    "deva": "त्रा",
+    "iast": "trā"
+  },
+  {
+    "anchor": "root-dra-1",
+    "deva": "द्रा",
+    "iast": "drā"
+  },
+  {
+    "anchor": "root-dra-2",
+    "deva": "द्रा",
+    "iast": "drā"
+  },
+  {
+    "anchor": "root-daridra",
+    "deva": "दरिद्रा",
+    "iast": "daridrā"
+  },
+  {
+    "anchor": "root-pra",
+    "deva": "प्रा",
+    "iast": "prā"
+  },
+  {
+    "anchor": "root-sra",
+    "deva": "स्रा",
+    "iast": "çrā"
+  },
+  {
+    "anchor": "root-la",
+    "deva": "ला",
+    "iast": "lā"
+  },
+  {
+    "anchor": "root-gla",
+    "deva": "ग्ला",
+    "iast": "glā"
+  },
+  {
+    "anchor": "root-mla",
+    "deva": "म्ला",
+    "iast": "mlā"
+  },
+  {
+    "anchor": "root-sla",
+    "deva": "स्ला",
+    "iast": "çlā"
+  },
+  {
+    "anchor": "root-va-1",
+    "deva": "वा",
+    "iast": "vā"
+  },
+  {
+    "anchor": "root-va-2",
+    "deva": "वा",
+    "iast": "vā"
+  },
+  {
+    "anchor": "root-va-3",
+    "deva": "वा",
+    "iast": "vā"
+  },
+  {
+    "anchor": "root-sva",
+    "deva": "स्वा",
+    "iast": "çvā"
+  },
+  {
+    "anchor": "root-hva",
+    "deva": "ह्वा",
+    "iast": "hvā"
+  },
+  {
+    "anchor": "root-ca",
+    "deva": "चा",
+    "iast": "cā"
+  },
+  {
+    "anchor": "root-ksa",
+    "deva": "क्षा",
+    "iast": "kṣā"
+  },
+  {
+    "anchor": "root-sa-1",
+    "deva": "सा",
+    "iast": "sā"
+  },
+  {
+    "anchor": "root-sa-2",
+    "deva": "सा",
+    "iast": "sā"
+  },
+  {
+    "anchor": "root-psa",
+    "deva": "प्सा",
+    "iast": "psā"
+  },
+  {
+    "anchor": "root-ha-1",
+    "deva": "हा",
+    "iast": "hā"
+  },
+  {
+    "anchor": "root-ha-2",
+    "deva": "हा",
+    "iast": "hā"
+  },
+  {
+    "anchor": "root-i-1",
+    "deva": "इ",
+    "iast": "i"
+  },
+  {
+    "anchor": "root-i-2",
+    "deva": "इ",
+    "iast": "i"
+  },
+  {
+    "anchor": "root-ci-1",
+    "deva": "चि",
+    "iast": "ci"
+  },
+  {
+    "anchor": "root-ci-2",
+    "deva": "चि",
+    "iast": "ci"
+  },
+  {
+    "anchor": "root-ji-1",
+    "deva": "जि",
+    "iast": "ji"
+  },
+  {
+    "anchor": "root-ji-2",
+    "deva": "जि",
+    "iast": "ji"
+  },
+  {
+    "anchor": "root-ti",
+    "deva": "ति",
+    "iast": "ti"
+  },
+  {
+    "anchor": "root-di",
+    "deva": "दि",
+    "iast": "di"
+  },
+  {
+    "anchor": "root-dhi",
+    "deva": "धि",
+    "iast": "dhi"
+  },
+  {
+    "anchor": "root-pi",
+    "deva": "पि",
+    "iast": "pi"
+  },
+  {
+    "anchor": "root-mi-1",
+    "deva": "मि",
+    "iast": "mi"
+  },
+  {
+    "anchor": "root-mi-2",
+    "deva": "मि",
+    "iast": "mi"
+  },
+  {
+    "anchor": "root-smi",
+    "deva": "स्मि",
+    "iast": "smi"
+  },
+  {
+    "anchor": "root-ri",
+    "deva": "रि",
+    "iast": "ri"
+  },
+  {
+    "anchor": "root-jri",
+    "deva": "ज्रि",
+    "iast": "jri"
+  },
+  {
+    "anchor": "root-sri",
+    "deva": "स्रि",
+    "iast": "çri"
+  },
+  {
+    "anchor": "root-vi",
+    "deva": "वि",
+    "iast": "vi"
+  },
+  {
+    "anchor": "root-svi",
+    "deva": "स्वि",
+    "iast": "çvi"
+  },
+  {
+    "anchor": "root-si",
+    "deva": "सि",
+    "iast": "çi"
+  },
+  {
+    "anchor": "root-ksi-1",
+    "deva": "क्षि",
+    "iast": "kṣi"
+  },
+  {
+    "anchor": "root-ksi-2",
+    "deva": "क्षि",
+    "iast": "kṣi"
+  },
+  {
+    "anchor": "root-si",
+    "deva": "सि",
+    "iast": "si"
+  },
+  {
+    "anchor": "root-hi",
+    "deva": "हि",
+    "iast": "hi"
+  },
+  {
+    "anchor": "root-i",
+    "deva": "ई",
+    "iast": "ī"
+  },
+  {
+    "anchor": "root-ji",
+    "deva": "जी",
+    "iast": "jī"
+  },
+  {
+    "anchor": "root-di",
+    "deva": "डी",
+    "iast": "ḍī"
+  },
+  {
+    "anchor": "root-sti",
+    "deva": "स्ती",
+    "iast": "stī"
+  },
+  {
+    "anchor": "root-di-1",
+    "deva": "दी",
+    "iast": "dī"
+  },
+  {
+    "anchor": "root-di-2",
+    "deva": "दी",
+    "iast": "dī"
+  },
+  {
+    "anchor": "root-didi",
+    "deva": "दीदी",
+    "iast": "dīdī"
+  },
+  {
+    "anchor": "root-dhi",
+    "deva": "धी",
+    "iast": "dhī"
+  },
+  {
+    "anchor": "root-didhi",
+    "deva": "दीधी",
+    "iast": "dīdhī"
+  },
+  {
+    "anchor": "root-ni",
+    "deva": "नी",
+    "iast": "nī"
+  },
+  {
+    "anchor": "root-pi-1",
+    "deva": "पी",
+    "iast": "pī"
+  },
+  {
+    "anchor": "root-pi-2",
+    "deva": "पी",
+    "iast": "pī"
+  },
+  {
+    "anchor": "root-bhi",
+    "deva": "भी",
+    "iast": "bhī"
+  },
+  {
+    "anchor": "root-mi",
+    "deva": "मी",
+    "iast": "mī"
+  },
+  {
+    "anchor": "root-ri",
+    "deva": "री",
+    "iast": "rī"
+  },
+  {
+    "anchor": "root-kri",
+    "deva": "क्री",
+    "iast": "krī"
+  },
+  {
+    "anchor": "root-pri",
+    "deva": "प्री",
+    "iast": "prī"
+  },
+  {
+    "anchor": "root-bhri",
+    "deva": "भ्री",
+    "iast": "bhrī"
+  },
+  {
+    "anchor": "root-sri-1",
+    "deva": "स्री",
+    "iast": "çrī"
+  },
+  {
+    "anchor": "root-sri-2",
+    "deva": "स्री",
+    "iast": "çrī"
+  },
+  {
+    "anchor": "root-hri",
+    "deva": "ह्री",
+    "iast": "hrī"
+  },
+  {
+    "anchor": "root-li-1",
+    "deva": "ली",
+    "iast": "lī"
+  },
+  {
+    "anchor": "root-li-2",
+    "deva": "ली",
+    "iast": "lī"
+  },
+  {
+    "anchor": "root-pli",
+    "deva": "प्ली",
+    "iast": "plī"
+  },
+  {
+    "anchor": "root-bli",
+    "deva": "ब्ली",
+    "iast": "blī"
+  },
+  {
+    "anchor": "root-vli",
+    "deva": "व्ली",
+    "iast": "vlī"
+  },
+  {
+    "anchor": "root-vi-1",
+    "deva": "वी",
+    "iast": "vī"
+  },
+  {
+    "anchor": "root-vi-2",
+    "deva": "वी",
+    "iast": "vī"
+  },
+  {
+    "anchor": "root-si-1",
+    "deva": "सी",
+    "iast": "çī"
+  },
+  {
+    "anchor": "root-si-2",
+    "deva": "सी",
+    "iast": "çī"
+  },
+  {
+    "anchor": "root-si-3",
+    "deva": "सी",
+    "iast": "çī"
+  },
+  {
+    "anchor": "root-ksi",
+    "deva": "क्षी",
+    "iast": "kṣī"
+  },
+  {
+    "anchor": "root-si",
+    "deva": "सी",
+    "iast": "sī"
+  },
+  {
+    "anchor": "root-u-1",
+    "deva": "उ",
+    "iast": "u"
+  },
+  {
+    "anchor": "root-u-2",
+    "deva": "उ",
+    "iast": "u"
+  },
+  {
+    "anchor": "root-ku",
+    "deva": "कु",
+    "iast": "ku"
+  },
+  {
+    "anchor": "root-sku",
+    "deva": "स्कु",
+    "iast": "sku"
+  },
+  {
+    "anchor": "root-gu",
+    "deva": "गु",
+    "iast": "gu"
+  },
+  {
+    "anchor": "root-urnu",
+    "deva": "ऊर्णु",
+    "iast": "ūrṇu"
+  },
+  {
+    "anchor": "root-ksnu",
+    "deva": "क्ष्णु",
+    "iast": "kṣṇu"
+  },
+  {
+    "anchor": "root-tu",
+    "deva": "तु",
+    "iast": "tu"
+  },
+  {
+    "anchor": "root-stu-1",
+    "deva": "स्तु",
+    "iast": "stu"
+  },
+  {
+    "anchor": "root-stu-2",
+    "deva": "स्तु",
+    "iast": "stu"
+  },
+  {
+    "anchor": "root-du",
+    "deva": "दु",
+    "iast": "du"
+  },
+  {
+    "anchor": "root-dhu",
+    "deva": "धु",
+    "iast": "dhu"
+  },
+  {
+    "anchor": "root-nu-1",
+    "deva": "नु",
+    "iast": "nu"
+  },
+  {
+    "anchor": "root-nu-2",
+    "deva": "नु",
+    "iast": "nu"
+  },
+  {
+    "anchor": "root-snu",
+    "deva": "स्नु",
+    "iast": "snu"
+  },
+  {
+    "anchor": "root-hnu",
+    "deva": "ह्नु",
+    "iast": "hnu"
+  },
+  {
+    "anchor": "root-yu-1",
+    "deva": "यु",
+    "iast": "yu"
+  },
+  {
+    "anchor": "root-yu-2",
+    "deva": "यु",
+    "iast": "yu"
+  },
+  {
+    "anchor": "root-cyu",
+    "deva": "च्यु",
+    "iast": "cyu"
+  },
+  {
+    "anchor": "root-dyu",
+    "deva": "द्यु",
+    "iast": "dyu"
+  },
+  {
+    "anchor": "root-ru-1",
+    "deva": "रु",
+    "iast": "ru"
+  },
+  {
+    "anchor": "root-ru-2",
+    "deva": "रु",
+    "iast": "ru"
+  },
+  {
+    "anchor": "root-kru",
+    "deva": "क्रु",
+    "iast": "kru"
+  },
+  {
+    "anchor": "root-dru",
+    "deva": "द्रु",
+    "iast": "dru"
+  },
+  {
+    "anchor": "root-dhru",
+    "deva": "ध्रु",
+    "iast": "dhru"
+  },
+  {
+    "anchor": "root-pru",
+    "deva": "प्रु",
+    "iast": "pru"
+  },
+  {
+    "anchor": "root-sru-1",
+    "deva": "स्रु",
+    "iast": "çru"
+  },
+  {
+    "anchor": "root-sru-2",
+    "deva": "स्रु",
+    "iast": "çru"
+  },
+  {
+    "anchor": "root-sru",
+    "deva": "स्रु",
+    "iast": "sru"
+  },
+  {
+    "anchor": "root-hru",
+    "deva": "ह्रु",
+    "iast": "hru"
+  },
+  {
+    "anchor": "root-plu",
+    "deva": "प्लु",
+    "iast": "plu"
+  },
+  {
+    "anchor": "root-ksu",
+    "deva": "क्षु",
+    "iast": "kṣu"
+  },
+  {
+    "anchor": "root-su",
+    "deva": "सु",
+    "iast": "su"
+  },
+  {
+    "anchor": "root-hu",
+    "deva": "हु",
+    "iast": "hu"
+  },
+  {
+    "anchor": "root-ku",
+    "deva": "कू",
+    "iast": "kū"
+  },
+  {
+    "anchor": "root-ju",
+    "deva": "जू",
+    "iast": "jū"
+  },
+  {
+    "anchor": "root-du-1",
+    "deva": "दू",
+    "iast": "dū"
+  },
+  {
+    "anchor": "root-du-2",
+    "deva": "दू",
+    "iast": "dū"
+  },
+  {
+    "anchor": "root-dhu",
+    "deva": "धू",
+    "iast": "dhū"
+  },
+  {
+    "anchor": "root-nu",
+    "deva": "नू",
+    "iast": "nū"
+  },
+  {
+    "anchor": "root-knu",
+    "deva": "क्नू",
+    "iast": "knū"
+  },
+  {
+    "anchor": "root-pu",
+    "deva": "पू",
+    "iast": "pū"
+  },
+  {
+    "anchor": "root-bhu",
+    "deva": "भू",
+    "iast": "bhū"
+  },
+  {
+    "anchor": "root-mu",
+    "deva": "मू",
+    "iast": "mū"
+  },
+  {
+    "anchor": "root-syu",
+    "deva": "स्यू",
+    "iast": "syū"
+  },
+  {
+    "anchor": "root-dru",
+    "deva": "द्रू",
+    "iast": "drū"
+  },
+  {
+    "anchor": "root-bru",
+    "deva": "ब्रू",
+    "iast": "brū"
+  },
+  {
+    "anchor": "root-lu",
+    "deva": "लू",
+    "iast": "lū"
+  },
+  {
+    "anchor": "root-su",
+    "deva": "सू",
+    "iast": "çū"
+  },
+  {
+    "anchor": "root-su",
+    "deva": "सू",
+    "iast": "sū"
+  },
+  {
+    "anchor": "root-hu",
+    "deva": "हू",
+    "iast": "hū"
+  },
+  {
+    "anchor": "root-r",
+    "deva": "ऋ",
+    "iast": "ṛ"
+  },
+  {
+    "anchor": "root-kr-1",
+    "deva": "कृ",
+    "iast": "kṛ"
+  },
+  {
+    "anchor": "root-kr-2",
+    "deva": "कृ",
+    "iast": "kṛ"
+  },
+  {
+    "anchor": "root-kr-3",
+    "deva": "कृ",
+    "iast": "kṛ"
+  },
+  {
+    "anchor": "root-skr",
+    "deva": "स्कृ",
+    "iast": "skṛ"
+  },
+  {
+    "anchor": "root-gr-1",
+    "deva": "गृ",
+    "iast": "gṛ"
+  },
+  {
+    "anchor": "root-gr-2",
+    "deva": "गृ",
+    "iast": "gṛ"
+  },
+  {
+    "anchor": "root-gr-3",
+    "deva": "गृ",
+    "iast": "gṛ"
+  },
+  {
+    "anchor": "root-jagr",
+    "deva": "जागृ",
+    "iast": "jāgṛ"
+  },
+  {
+    "anchor": "root-ghr",
+    "deva": "घृ",
+    "iast": "ghṛ"
+  },
+  {
+    "anchor": "root-jr-1",
+    "deva": "जृ",
+    "iast": "jṛ"
+  },
+  {
+    "anchor": "root-jr-2",
+    "deva": "जृ",
+    "iast": "jṛ"
+  },
+  {
+    "anchor": "root-tr",
+    "deva": "तृ",
+    "iast": "tṛ"
+  },
+  {
+    "anchor": "root-str",
+    "deva": "स्तृ",
+    "iast": "stṛ"
+  },
+  {
+    "anchor": "root-dr-1",
+    "deva": "दृ",
+    "iast": "dṛ"
+  },
+  {
+    "anchor": "root-dr-2",
+    "deva": "दृ",
+    "iast": "dṛ"
+  },
+  {
+    "anchor": "root-dhr",
+    "deva": "धृ",
+    "iast": "dhṛ"
+  },
+  {
+    "anchor": "root-nr",
+    "deva": "नृ",
+    "iast": "nṛ"
+  },
+  {
+    "anchor": "root-pr-1",
+    "deva": "पृ",
+    "iast": "pṛ"
+  },
+  {
+    "anchor": "root-pr-2",
+    "deva": "पृ",
+    "iast": "pṛ"
+  },
+  {
+    "anchor": "root-pr-3",
+    "deva": "पृ",
+    "iast": "pṛ"
+  },
+  {
+    "anchor": "root-spr",
+    "deva": "स्पृ",
+    "iast": "spṛ"
+  },
+  {
+    "anchor": "root-sphr",
+    "deva": "स्फृ",
+    "iast": "sphṛ"
+  },
+  {
+    "anchor": "root-bhr",
+    "deva": "भृ",
+    "iast": "bhṛ"
+  },
+  {
+    "anchor": "root-mr-1",
+    "deva": "मृ",
+    "iast": "mṛ"
+  },
+  {
+    "anchor": "root-mr-2",
+    "deva": "मृ",
+    "iast": "mṛ"
+  },
+  {
+    "anchor": "root-smr",
+    "deva": "स्मृ",
+    "iast": "smṛ"
+  },
+  {
+    "anchor": "root-vr-1",
+    "deva": "वृ",
+    "iast": "vṛ"
+  },
+  {
+    "anchor": "root-vr-2",
+    "deva": "वृ",
+    "iast": "vṛ"
+  },
+  {
+    "anchor": "root-dhvr",
+    "deva": "ध्वृ",
+    "iast": "dhvṛ"
+  },
+  {
+    "anchor": "root-hvr",
+    "deva": "ह्वृ",
+    "iast": "hvṛ"
+  },
+  {
+    "anchor": "root-sr-1",
+    "deva": "सृ",
+    "iast": "çṛ"
+  },
+  {
+    "anchor": "root-sr-2",
+    "deva": "सृ",
+    "iast": "çṛ"
+  },
+  {
+    "anchor": "root-sr-3",
+    "deva": "सृ",
+    "iast": "çṛ"
+  },
+  {
+    "anchor": "root-sr",
+    "deva": "सृ",
+    "iast": "sṛ"
+  },
+  {
+    "anchor": "root-hr-1",
+    "deva": "हृ",
+    "iast": "hṛ"
+  },
+  {
+    "anchor": "root-hr-2",
+    "deva": "हृ",
+    "iast": "hṛ"
+  },
+  {
+    "anchor": "root-cak",
+    "deva": "चक्",
+    "iast": "cak"
+  },
+  {
+    "anchor": "root-tak",
+    "deva": "तक्",
+    "iast": "tak"
+  },
+  {
+    "anchor": "root-vak",
+    "deva": "वक्",
+    "iast": "vak"
+  },
+  {
+    "anchor": "root-sak",
+    "deva": "सक्",
+    "iast": "çak"
+  },
+  {
+    "anchor": "root-tik",
+    "deva": "टीक्",
+    "iast": "ṭīk"
+  },
+  {
+    "anchor": "root-srk",
+    "deva": "सृक्",
+    "iast": "sṛk"
+  },
+  {
+    "anchor": "root-lok",
+    "deva": "लोक्",
+    "iast": "lok"
+  },
+  {
+    "anchor": "root-dhauk",
+    "deva": "ढौक्",
+    "iast": "ḍhauk"
+  },
+  {
+    "anchor": "root-phakk",
+    "deva": "फक्क्",
+    "iast": "phakk"
+  },
+  {
+    "anchor": "root-hikk",
+    "deva": "हिक्क्",
+    "iast": "hikk"
+  },
+  {
+    "anchor": "root-tank",
+    "deva": "टङ्क्",
+    "iast": "ṭaṅk"
+  },
+  {
+    "anchor": "root-cank",
+    "deva": "चङ्क्",
+    "iast": "caṅk"
+  },
+  {
+    "anchor": "root-tark",
+    "deva": "तर्क्",
+    "iast": "tark"
+  },
+  {
+    "anchor": "root-rikh",
+    "deva": "रिख्",
+    "iast": "rikh"
+  },
+  {
+    "anchor": "root-likh",
+    "deva": "लिख्",
+    "iast": "likh"
+  },
+  {
+    "anchor": "root-rinkh",
+    "deva": "रिङ्ख्",
+    "iast": "riṅkh"
+  },
+  {
+    "anchor": "root-inkh",
+    "deva": "ईङ्ख्",
+    "iast": "īṅkh"
+  },
+  {
+    "anchor": "root-sthag",
+    "deva": "स्थग्",
+    "iast": "sthag"
+  },
+  {
+    "anchor": "root-lag",
+    "deva": "लग्",
+    "iast": "lag"
+  },
+  {
+    "anchor": "root-vlag",
+    "deva": "व्लग्",
+    "iast": "vlag"
+  },
+  {
+    "anchor": "root-ang",
+    "deva": "अङ्ग्",
+    "iast": "aṅg"
+  },
+  {
+    "anchor": "root-rang",
+    "deva": "रङ्ग्",
+    "iast": "raṅg"
+  },
+  {
+    "anchor": "root-vlang",
+    "deva": "व्लङ्ग्",
+    "iast": "vlaṅg"
+  },
+  {
+    "anchor": "root-tvang",
+    "deva": "त्वङ्ग्",
+    "iast": "tvaṅg"
+  },
+  {
+    "anchor": "root-ing",
+    "deva": "इङ्ग्",
+    "iast": "iṅg"
+  },
+  {
+    "anchor": "root-ring",
+    "deva": "रिङ्ग्",
+    "iast": "riṅg"
+  },
+  {
+    "anchor": "root-marg",
+    "deva": "मार्ग्",
+    "iast": "mārg"
+  },
+  {
+    "anchor": "root-valg",
+    "deva": "वल्ग्",
+    "iast": "valg"
+  },
+  {
+    "anchor": "root-jagh",
+    "deva": "जघ्",
+    "iast": "jagh"
+  },
+  {
+    "anchor": "root-dagh",
+    "deva": "दघ्",
+    "iast": "dagh"
+  },
+  {
+    "anchor": "root-sagh",
+    "deva": "सघ्",
+    "iast": "sagh"
+  },
+  {
+    "anchor": "root-slagh",
+    "deva": "स्लाघ्",
+    "iast": "çlāgh"
+  },
+  {
+    "anchor": "root-stigh",
+    "deva": "स्तिघ्",
+    "iast": "stigh"
+  },
+  {
+    "anchor": "root-migh",
+    "deva": "मिघ्",
+    "iast": "migh"
+  },
+  {
+    "anchor": "root-langh",
+    "deva": "लङ्घ्",
+    "iast": "laṅgh"
+  },
+  {
+    "anchor": "root-singh",
+    "deva": "सिङ्घ्",
+    "iast": "çiṅgh"
+  },
+  {
+    "anchor": "root-ac",
+    "deva": "अच्",
+    "iast": "ac"
+  },
+  {
+    "anchor": "root-khac",
+    "deva": "खच्",
+    "iast": "khac"
+  },
+  {
+    "anchor": "root-tac",
+    "deva": "तच्",
+    "iast": "tac"
+  },
+  {
+    "anchor": "root-pac",
+    "deva": "पच्",
+    "iast": "pac"
+  },
+  {
+    "anchor": "root-vyac",
+    "deva": "व्यच्",
+    "iast": "vyac"
+  },
+  {
+    "anchor": "root-rac",
+    "deva": "रच्",
+    "iast": "rac"
+  },
+  {
+    "anchor": "root-vac",
+    "deva": "वच्",
+    "iast": "vac"
+  },
+  {
+    "anchor": "root-tvac",
+    "deva": "त्वच्",
+    "iast": "tvac"
+  },
+  {
+    "anchor": "root-sac",
+    "deva": "सच्",
+    "iast": "sac"
+  },
+  {
+    "anchor": "root-yac",
+    "deva": "याच्",
+    "iast": "yāc"
+  },
+  {
+    "anchor": "root-ric",
+    "deva": "रिच्",
+    "iast": "ric"
+  },
+  {
+    "anchor": "root-vic-1",
+    "deva": "विच्",
+    "iast": "vic"
+  },
+  {
+    "anchor": "root-vic-2",
+    "deva": "विच्",
+    "iast": "vic"
+  },
+  {
+    "anchor": "root-sic",
+    "deva": "सिच्",
+    "iast": "sic"
+  },
+  {
+    "anchor": "root-uc",
+    "deva": "उच्",
+    "iast": "uc"
+  },
+  {
+    "anchor": "root-kuc",
+    "deva": "कुच्",
+    "iast": "kuc"
+  },
+  {
+    "anchor": "root-tuc",
+    "deva": "तुच्",
+    "iast": "tuc"
+  },
+  {
+    "anchor": "root-muc",
+    "deva": "मुच्",
+    "iast": "muc"
+  },
+  {
+    "anchor": "root-ruc",
+    "deva": "रुच्",
+    "iast": "ruc"
+  },
+  {
+    "anchor": "root-mruc",
+    "deva": "म्रुच्",
+    "iast": "mruc"
+  },
+  {
+    "anchor": "root-mluc",
+    "deva": "म्लुच्",
+    "iast": "mluc"
+  },
+  {
+    "anchor": "root-suc",
+    "deva": "सुच्",
+    "iast": "çuc"
+  },
+  {
+    "anchor": "root-rc",
+    "deva": "ऋच्",
+    "iast": "ṛc"
+  },
+  {
+    "anchor": "root-prc",
+    "deva": "पृच्",
+    "iast": "pṛc"
+  },
+  {
+    "anchor": "root-mrc",
+    "deva": "मृच्",
+    "iast": "mṛc"
+  },
+  {
+    "anchor": "root-loc",
+    "deva": "लोच्",
+    "iast": "loc"
+  },
+  {
+    "anchor": "root-anc",
+    "deva": "अञ्च्",
+    "iast": "añc"
+  },
+  {
+    "anchor": "root-canc",
+    "deva": "चञ्च्",
+    "iast": "cañc"
+  },
+  {
+    "anchor": "root-tanc",
+    "deva": "तञ्च्",
+    "iast": "tañc"
+  },
+  {
+    "anchor": "root-manc",
+    "deva": "मञ्च्",
+    "iast": "mañc"
+  },
+  {
+    "anchor": "root-smanc",
+    "deva": "स्मञ्च्",
+    "iast": "çmañc"
+  },
+  {
+    "anchor": "root-vanc",
+    "deva": "वञ्च्",
+    "iast": "vañc"
+  },
+  {
+    "anchor": "root-svanc",
+    "deva": "स्वञ्च्",
+    "iast": "çvañc"
+  },
+  {
+    "anchor": "root-kunc",
+    "deva": "कुञ्च्",
+    "iast": "kuñc"
+  },
+  {
+    "anchor": "root-lunc",
+    "deva": "लुञ्च्",
+    "iast": "luñc"
+  },
+  {
+    "anchor": "root-arc",
+    "deva": "अर्च्",
+    "iast": "arc"
+  },
+  {
+    "anchor": "root-carc",
+    "deva": "चर्च्",
+    "iast": "carc"
+  },
+  {
+    "anchor": "root-vrasc",
+    "deva": "व्रस्च्",
+    "iast": "vraçc"
+  },
+  {
+    "anchor": "root-sasc",
+    "deva": "सस्च्",
+    "iast": "saçc"
+  },
+  {
+    "anchor": "root-gach",
+    "deva": "गच्छ्",
+    "iast": "gach"
+  },
+  {
+    "anchor": "root-yach",
+    "deva": "यच्छ्",
+    "iast": "yach"
+  },
+  {
+    "anchor": "root-prach",
+    "deva": "प्रच्छ्",
+    "iast": "prach"
+  },
+  {
+    "anchor": "root-ich",
+    "deva": "इच्छ्",
+    "iast": "ich"
+  },
+  {
+    "anchor": "root-uch",
+    "deva": "उच्छ्",
+    "iast": "uch"
+  },
+  {
+    "anchor": "root-yuch",
+    "deva": "युच्छ्",
+    "iast": "yuch"
+  },
+  {
+    "anchor": "root-rch",
+    "deva": "ऋछ्",
+    "iast": "ṛch"
+  },
+  {
+    "anchor": "root-mrch",
+    "deva": "मृछ्",
+    "iast": "mṛch"
+  },
+  {
+    "anchor": "root-mlech",
+    "deva": "म्लेछ्",
+    "iast": "mlech"
+  },
+  {
+    "anchor": "root-ranch",
+    "deva": "रञ्छ्",
+    "iast": "rañch"
+  },
+  {
+    "anchor": "root-anch",
+    "deva": "आञ्छ्",
+    "iast": "āñch"
+  },
+  {
+    "anchor": "root-lanch",
+    "deva": "लाञ्छ्",
+    "iast": "lāñch"
+  },
+  {
+    "anchor": "root-vanch",
+    "deva": "वाञ्छ्",
+    "iast": "vāñch"
+  },
+  {
+    "anchor": "root-unch",
+    "deva": "उञ्छ्",
+    "iast": "uñch"
+  },
+  {
+    "anchor": "root-murch",
+    "deva": "मूर्छ्",
+    "iast": "mūrch"
+  },
+  {
+    "anchor": "root-hurch",
+    "deva": "हूर्छ्",
+    "iast": "hūrch"
+  },
+  {
+    "anchor": "root-aj",
+    "deva": "अज्",
+    "iast": "aj"
+  },
+  {
+    "anchor": "root-paj",
+    "deva": "पज्",
+    "iast": "paj"
+  },
+  {
+    "anchor": "root-bhaj",
+    "deva": "भज्",
+    "iast": "bhaj"
+  },
+  {
+    "anchor": "root-yaj",
+    "deva": "यज्",
+    "iast": "yaj"
+  },
+  {
+    "anchor": "root-tyaj",
+    "deva": "त्यज्",
+    "iast": "tyaj"
+  },
+  {
+    "anchor": "root-vyaj",
+    "deva": "व्यज्",
+    "iast": "vyaj"
+  },
+  {
+    "anchor": "root-raj-1",
+    "deva": "रज्",
+    "iast": "raj"
+  },
+  {
+    "anchor": "root-raj-2",
+    "deva": "रज्",
+    "iast": "raj"
+  },
+  {
+    "anchor": "root-bhuraj",
+    "deva": "भुरज्",
+    "iast": "bhuraj"
+  },
+  {
+    "anchor": "root-dhraj",
+    "deva": "ध्रज्",
+    "iast": "dhraj"
+  },
+  {
+    "anchor": "root-vraj",
+    "deva": "व्रज्",
+    "iast": "vraj"
+  },
+  {
+    "anchor": "root-vaj",
+    "deva": "वज्",
+    "iast": "vaj"
+  },
+  {
+    "anchor": "root-svaj",
+    "deva": "स्वज्",
+    "iast": "svaj"
+  },
+  {
+    "anchor": "root-bhisaj",
+    "deva": "भिषज्",
+    "iast": "bhiṣaj"
+  },
+  {
+    "anchor": "root-saj",
+    "deva": "सज्",
+    "iast": "saj"
+  },
+  {
+    "anchor": "root-raj",
+    "deva": "राज्",
+    "iast": "rāj"
+  },
+  {
+    "anchor": "root-dhraj",
+    "deva": "ध्राज्",
+    "iast": "dhrāj"
+  },
+  {
+    "anchor": "root-bhraj",
+    "deva": "भ्राज्",
+    "iast": "bhrāj"
+  },
+  {
+    "anchor": "root-tij",
+    "deva": "तिज्",
+    "iast": "tij"
+  },
+  {
+    "anchor": "root-nij",
+    "deva": "निज्",
+    "iast": "nij"
+  },
+  {
+    "anchor": "root-vij",
+    "deva": "विज्",
+    "iast": "vij"
+  },
+  {
+    "anchor": "root-ij",
+    "deva": "ईज्",
+    "iast": "īj"
+  },
+  {
+    "anchor": "root-vij",
+    "deva": "वीज्",
+    "iast": "vīj"
+  },
+  {
+    "anchor": "root-tuj",
+    "deva": "तुज्",
+    "iast": "tuj"
+  },
+  {
+    "anchor": "root-bhuj-1",
+    "deva": "भुज्",
+    "iast": "bhuj"
+  },
+  {
+    "anchor": "root-bhuj-2",
+    "deva": "भुज्",
+    "iast": "bhuj"
+  },
+  {
+    "anchor": "root-yuj",
+    "deva": "युज्",
+    "iast": "yuj"
+  },
+  {
+    "anchor": "root-ruj",
+    "deva": "रुज्",
+    "iast": "ruj"
+  },
+  {
+    "anchor": "root-suj",
+    "deva": "सुज्",
+    "iast": "çuj"
+  },
+  {
+    "anchor": "root-kuj",
+    "deva": "कूज्",
+    "iast": "kūj"
+  },
+  {
+    "anchor": "root-puj",
+    "deva": "पूज्",
+    "iast": "pūj"
+  },
+  {
+    "anchor": "root-rj-1",
+    "deva": "ऋज्",
+    "iast": "ṛj"
+  },
+  {
+    "anchor": "root-rj-2",
+    "deva": "ऋज्",
+    "iast": "ṛj"
+  },
+  {
+    "anchor": "root-mrj",
+    "deva": "मृज्",
+    "iast": "mṛj"
+  },
+  {
+    "anchor": "root-vrj",
+    "deva": "वृज्",
+    "iast": "vṛj"
+  },
+  {
+    "anchor": "root-srj",
+    "deva": "सृज्",
+    "iast": "sṛj"
+  },
+  {
+    "anchor": "root-ej",
+    "deva": "एज्",
+    "iast": "ej"
+  },
+  {
+    "anchor": "root-rej",
+    "deva": "रेज्",
+    "iast": "rej"
+  },
+  {
+    "anchor": "root-majj",
+    "deva": "मज्ज्",
+    "iast": "majj"
+  },
+  {
+    "anchor": "root-lajj",
+    "deva": "लज्ज्",
+    "iast": "lajj"
+  },
+  {
+    "anchor": "root-bhrjj",
+    "deva": "भृज्ज्",
+    "iast": "bhṛjj"
+  },
+  {
+    "anchor": "root-anj",
+    "deva": "अञ्ज्",
+    "iast": "añj"
+  },
+  {
+    "anchor": "root-khanj",
+    "deva": "खञ्ज्",
+    "iast": "khañj"
+  },
+  {
+    "anchor": "root-janj",
+    "deva": "जञ्ज्",
+    "iast": "jañj"
+  },
+  {
+    "anchor": "root-bhanj",
+    "deva": "भञ्ज्",
+    "iast": "bhañj"
+  },
+  {
+    "anchor": "root-ranj",
+    "deva": "रञ्ज्",
+    "iast": "rañj"
+  },
+  {
+    "anchor": "root-svanj",
+    "deva": "स्वञ्ज्",
+    "iast": "svañj"
+  },
+  {
+    "anchor": "root-sanj",
+    "deva": "सञ्ज्",
+    "iast": "sañj"
+  },
+  {
+    "anchor": "root-cinj",
+    "deva": "चिञ्ज्",
+    "iast": "ciñj"
+  },
+  {
+    "anchor": "root-kunj",
+    "deva": "कुञ्ज्",
+    "iast": "kuñj"
+  },
+  {
+    "anchor": "root-gunj",
+    "deva": "गुञ्ज्",
+    "iast": "guñj"
+  },
+  {
+    "anchor": "root-rnj",
+    "deva": "ऋञ्ज्",
+    "iast": "ṛñj"
+  },
+  {
+    "anchor": "root-ubj",
+    "deva": "उब्ज्",
+    "iast": "ubj"
+  },
+  {
+    "anchor": "root-arj",
+    "deva": "अर्ज्",
+    "iast": "arj"
+  },
+  {
+    "anchor": "root-kharj",
+    "deva": "खर्ज्",
+    "iast": "kharj"
+  },
+  {
+    "anchor": "root-garj",
+    "deva": "गर्ज्",
+    "iast": "garj"
+  },
+  {
+    "anchor": "root-tarj",
+    "deva": "तर्ज्",
+    "iast": "tarj"
+  },
+  {
+    "anchor": "root-sarj",
+    "deva": "सर्ज्",
+    "iast": "sarj"
+  },
+  {
+    "anchor": "root-sphurj",
+    "deva": "स्फूर्ज्",
+    "iast": "sphūrj"
+  },
+  {
+    "anchor": "root-jajh",
+    "deva": "जझ्",
+    "iast": "jajh"
+  },
+  {
+    "anchor": "root-ujh",
+    "deva": "उझ्",
+    "iast": "ujh"
+  },
+  {
+    "anchor": "root-at",
+    "deva": "अट्",
+    "iast": "aṭ"
+  },
+  {
+    "anchor": "root-ghat",
+    "deva": "घट्",
+    "iast": "ghaṭ"
+  },
+  {
+    "anchor": "root-cat",
+    "deva": "चट्",
+    "iast": "caṭ"
+  },
+  {
+    "anchor": "root-jhat",
+    "deva": "झट्",
+    "iast": "jhaṭ"
+  },
+  {
+    "anchor": "root-tat",
+    "deva": "तट्",
+    "iast": "taṭ"
+  },
+  {
+    "anchor": "root-nat",
+    "deva": "नट्",
+    "iast": "naṭ"
+  },
+  {
+    "anchor": "root-pat",
+    "deva": "पट्",
+    "iast": "paṭ"
+  },
+  {
+    "anchor": "root-sphat",
+    "deva": "स्फट्",
+    "iast": "sphaṭ"
+  },
+  {
+    "anchor": "root-bhat",
+    "deva": "भट्",
+    "iast": "bhaṭ"
+  },
+  {
+    "anchor": "root-rat",
+    "deva": "रट्",
+    "iast": "raṭ"
+  },
+  {
+    "anchor": "root-it",
+    "deva": "इट्",
+    "iast": "iṭ"
+  },
+  {
+    "anchor": "root-ghut",
+    "deva": "घुट्",
+    "iast": "ghuṭ"
+  },
+  {
+    "anchor": "root-chut",
+    "deva": "छुट्",
+    "iast": "chuṭ"
+  },
+  {
+    "anchor": "root-put",
+    "deva": "पुट्",
+    "iast": "puṭ"
+  },
+  {
+    "anchor": "root-sphut",
+    "deva": "स्फुट्",
+    "iast": "sphuṭ"
+  },
+  {
+    "anchor": "root-mut",
+    "deva": "मुट्",
+    "iast": "muṭ"
+  },
+  {
+    "anchor": "root-trut",
+    "deva": "त्रुट्",
+    "iast": "truṭ"
+  },
+  {
+    "anchor": "root-ghatt",
+    "deva": "घट्ट्",
+    "iast": "ghaṭṭ"
+  },
+  {
+    "anchor": "root-kutt",
+    "deva": "कुट्ट्",
+    "iast": "kuṭṭ"
+  },
+  {
+    "anchor": "root-mant",
+    "deva": "मण्ट्",
+    "iast": "maṇṭ"
+  },
+  {
+    "anchor": "root-vant",
+    "deva": "वण्ट्",
+    "iast": "vaṇṭ"
+  },
+  {
+    "anchor": "root-vist",
+    "deva": "विष्ट्",
+    "iast": "viṣṭ"
+  },
+  {
+    "anchor": "root-cest",
+    "deva": "चेष्ट्",
+    "iast": "ceṣṭ"
+  },
+  {
+    "anchor": "root-vest",
+    "deva": "वेष्ट्",
+    "iast": "veṣṭ"
+  },
+  {
+    "anchor": "root-path",
+    "deva": "पठ्",
+    "iast": "paṭh"
+  },
+  {
+    "anchor": "root-ruth",
+    "deva": "रुठ्",
+    "iast": "ruṭh"
+  },
+  {
+    "anchor": "root-luth-1",
+    "deva": "लुठ्",
+    "iast": "luṭh"
+  },
+  {
+    "anchor": "root-luth-2",
+    "deva": "लुठ्",
+    "iast": "luṭh"
+  },
+  {
+    "anchor": "root-heth",
+    "deva": "हेठ्",
+    "iast": "heṭh"
+  },
+  {
+    "anchor": "root-anth",
+    "deva": "अण्ठ्",
+    "iast": "aṇṭh"
+  },
+  {
+    "anchor": "root-kunth",
+    "deva": "कुण्ठ्",
+    "iast": "kuṇṭh"
+  },
+  {
+    "anchor": "root-gunth",
+    "deva": "गुण्ठ्",
+    "iast": "guṇṭh"
+  },
+  {
+    "anchor": "root-lunth",
+    "deva": "लुण्ठ्",
+    "iast": "luṇṭh"
+  },
+  {
+    "anchor": "root-tad",
+    "deva": "तड्",
+    "iast": "taḍ"
+  },
+  {
+    "anchor": "root-lad",
+    "deva": "लड्",
+    "iast": "laḍ"
+  },
+  {
+    "anchor": "root-drad",
+    "deva": "द्राड्",
+    "iast": "drāḍ"
+  },
+  {
+    "anchor": "root-id",
+    "deva": "इड्",
+    "iast": "iḍ"
+  },
+  {
+    "anchor": "root-ksvid",
+    "deva": "क्ष्विड्",
+    "iast": "kṣviḍ"
+  },
+  {
+    "anchor": "root-id",
+    "deva": "ईड्",
+    "iast": "īḍ"
+  },
+  {
+    "anchor": "root-nid",
+    "deva": "नीड्",
+    "iast": "nīḍ"
+  },
+  {
+    "anchor": "root-pid",
+    "deva": "पीड्",
+    "iast": "pīḍ"
+  },
+  {
+    "anchor": "root-krid",
+    "deva": "क्रीड्",
+    "iast": "krīḍ"
+  },
+  {
+    "anchor": "root-vrid",
+    "deva": "व्रीड्",
+    "iast": "vrīḍ"
+  },
+  {
+    "anchor": "root-vid",
+    "deva": "वीड्",
+    "iast": "vīḍ"
+  },
+  {
+    "anchor": "root-hid",
+    "deva": "हीड्",
+    "iast": "hīḍ"
+  },
+  {
+    "anchor": "root-chud",
+    "deva": "छुड्",
+    "iast": "chuḍ"
+  },
+  {
+    "anchor": "root-vrud",
+    "deva": "व्रुड्",
+    "iast": "vruḍ"
+  },
+  {
+    "anchor": "root-lud",
+    "deva": "लुड्",
+    "iast": "luḍ"
+  },
+  {
+    "anchor": "root-kud",
+    "deva": "कूड्",
+    "iast": "kūḍ"
+  },
+  {
+    "anchor": "root-krud",
+    "deva": "क्रूड्",
+    "iast": "krūḍ"
+  },
+  {
+    "anchor": "root-mrd",
+    "deva": "मृड्",
+    "iast": "mṛḍ"
+  },
+  {
+    "anchor": "root-red",
+    "deva": "रेद्",
+    "iast": "red"
+  },
+  {
+    "anchor": "root-mred",
+    "deva": "म्रेद्",
+    "iast": "mred"
+  },
+  {
+    "anchor": "root-mand",
+    "deva": "मण्ड्",
+    "iast": "maṇḍ"
+  },
+  {
+    "anchor": "root-hind",
+    "deva": "हिण्ड्",
+    "iast": "hiṇḍ"
+  },
+  {
+    "anchor": "root-jhan",
+    "deva": "झण्",
+    "iast": "jhaṇ"
+  },
+  {
+    "anchor": "root-pan",
+    "deva": "पण्",
+    "iast": "paṇ"
+  },
+  {
+    "anchor": "root-phan",
+    "deva": "फण्",
+    "iast": "phaṇ"
+  },
+  {
+    "anchor": "root-bhan",
+    "deva": "भण्",
+    "iast": "bhaṇ"
+  },
+  {
+    "anchor": "root-man",
+    "deva": "मण्",
+    "iast": "maṇ"
+  },
+  {
+    "anchor": "root-kvan",
+    "deva": "क्वण्",
+    "iast": "kvaṇ"
+  },
+  {
+    "anchor": "root-kun",
+    "deva": "कूण्",
+    "iast": "kūṇ"
+  },
+  {
+    "anchor": "root-prn",
+    "deva": "पृण्",
+    "iast": "pṛṇ"
+  },
+  {
+    "anchor": "root-mrn",
+    "deva": "मृण्",
+    "iast": "mṛṇ"
+  },
+  {
+    "anchor": "root-ghurn",
+    "deva": "घूर्ण्",
+    "iast": "ghūrṇ"
+  },
+  {
+    "anchor": "root-at",
+    "deva": "अत्",
+    "iast": "at"
+  },
+  {
+    "anchor": "root-cat",
+    "deva": "चत्",
+    "iast": "cat"
+  },
+  {
+    "anchor": "root-pat-1",
+    "deva": "पत्",
+    "iast": "pat"
+  },
+  {
+    "anchor": "root-pat-2",
+    "deva": "पत्",
+    "iast": "pat"
+  },
+  {
+    "anchor": "root-yat",
+    "deva": "यत्",
+    "iast": "yat"
+  },
+  {
+    "anchor": "root-vat",
+    "deva": "वत्",
+    "iast": "vat"
+  },
+  {
+    "anchor": "root-cat",
+    "deva": "चत्",
+    "iast": "cat"
+  },
+  {
+    "anchor": "root-cit",
+    "deva": "चित्",
+    "iast": "cit"
+  },
+  {
+    "anchor": "root-mrit",
+    "deva": "म्रित्",
+    "iast": "mrit"
+  },
+  {
+    "anchor": "root-mlit",
+    "deva": "म्लित्",
+    "iast": "mlit"
+  },
+  {
+    "anchor": "root-svit",
+    "deva": "स्वित्",
+    "iast": "çvit"
+  },
+  {
+    "anchor": "root-scut",
+    "deva": "स्चुत्",
+    "iast": "çcut"
+  },
+  {
+    "anchor": "root-cyut",
+    "deva": "च्युत्",
+    "iast": "cyut"
+  },
+  {
+    "anchor": "root-jyut",
+    "deva": "ज्युत्",
+    "iast": "jyut"
+  },
+  {
+    "anchor": "root-dyut",
+    "deva": "द्युत्",
+    "iast": "dyut"
+  },
+  {
+    "anchor": "root-rt",
+    "deva": "ऋत्",
+    "iast": "ṛt"
+  },
+  {
+    "anchor": "root-krt-1",
+    "deva": "कृत्",
+    "iast": "kṛt"
+  },
+  {
+    "anchor": "root-krt-2",
+    "deva": "कृत्",
+    "iast": "kṛt"
+  },
+  {
+    "anchor": "root-crt",
+    "deva": "चृत्",
+    "iast": "cṛt"
+  },
+  {
+    "anchor": "root-nrt",
+    "deva": "नृत्",
+    "iast": "nṛt"
+  },
+  {
+    "anchor": "root-prt",
+    "deva": "पृत्",
+    "iast": "pṛt"
+  },
+  {
+    "anchor": "root-vrt",
+    "deva": "वृत्",
+    "iast": "vṛt"
+  },
+  {
+    "anchor": "root-cint",
+    "deva": "चिन्त्",
+    "iast": "cint"
+  },
+  {
+    "anchor": "root-art",
+    "deva": "अर्त्",
+    "iast": "art"
+  },
+  {
+    "anchor": "root-snath",
+    "deva": "स्नथ्",
+    "iast": "çnath"
+  },
+  {
+    "anchor": "root-path",
+    "deva": "पथ्",
+    "iast": "path"
+  },
+  {
+    "anchor": "root-math",
+    "deva": "मथ्",
+    "iast": "math"
+  },
+  {
+    "anchor": "root-vyath",
+    "deva": "व्यथ्",
+    "iast": "vyath"
+  },
+  {
+    "anchor": "root-krath",
+    "deva": "क्रथ्",
+    "iast": "krath"
+  },
+  {
+    "anchor": "root-grath",
+    "deva": "ग्रथ्",
+    "iast": "grath"
+  },
+  {
+    "anchor": "root-prath",
+    "deva": "प्रथ्",
+    "iast": "prath"
+  },
+  {
+    "anchor": "root-srath",
+    "deva": "स्रथ्",
+    "iast": "çrath"
+  },
+  {
+    "anchor": "root-klath",
+    "deva": "क्लथ्",
+    "iast": "klath"
+  },
+  {
+    "anchor": "root-slath",
+    "deva": "स्लथ्",
+    "iast": "çlath"
+  },
+  {
+    "anchor": "root-kvath",
+    "deva": "क्वथ्",
+    "iast": "kvath"
+  },
+  {
+    "anchor": "root-nath",
+    "deva": "नाथ्",
+    "iast": "nāth"
+  },
+  {
+    "anchor": "root-mith",
+    "deva": "मिथ्",
+    "iast": "mith"
+  },
+  {
+    "anchor": "root-kuth",
+    "deva": "कुथ्",
+    "iast": "kuth"
+  },
+  {
+    "anchor": "root-puth",
+    "deva": "पुथ्",
+    "iast": "puth"
+  },
+  {
+    "anchor": "root-pruth",
+    "deva": "प्रुथ्",
+    "iast": "pruth"
+  },
+  {
+    "anchor": "root-katth",
+    "deva": "कत्थ्",
+    "iast": "katth"
+  },
+  {
+    "anchor": "root-manth",
+    "deva": "मन्थ्",
+    "iast": "manth"
+  },
+  {
+    "anchor": "root-granth",
+    "deva": "ग्रन्थ्",
+    "iast": "granth"
+  },
+  {
+    "anchor": "root-ad",
+    "deva": "अद्",
+    "iast": "ad"
+  },
+  {
+    "anchor": "root-kad",
+    "deva": "कद्",
+    "iast": "kad"
+  },
+  {
+    "anchor": "root-khad",
+    "deva": "खद्",
+    "iast": "khad"
+  },
+  {
+    "anchor": "root-gad",
+    "deva": "गद्",
+    "iast": "gad"
+  },
+  {
+    "anchor": "root-chad-1",
+    "deva": "छद्",
+    "iast": "chad"
+  },
+  {
+    "anchor": "root-chad-2",
+    "deva": "छद्",
+    "iast": "chad"
+  },
+  {
+    "anchor": "root-dad",
+    "deva": "दद्",
+    "iast": "dad"
+  },
+  {
+    "anchor": "root-nad",
+    "deva": "नद्",
+    "iast": "nad"
+  },
+  {
+    "anchor": "root-pad",
+    "deva": "पद्",
+    "iast": "pad"
+  },
+  {
+    "anchor": "root-mad",
+    "deva": "मद्",
+    "iast": "mad"
+  },
+  {
+    "anchor": "root-syad",
+    "deva": "स्यद्",
+    "iast": "syad"
+  },
+  {
+    "anchor": "root-rad",
+    "deva": "रद्",
+    "iast": "rad"
+  },
+  {
+    "anchor": "root-mrad",
+    "deva": "म्रद्",
+    "iast": "mrad"
+  },
+  {
+    "anchor": "root-vrad",
+    "deva": "व्रद्",
+    "iast": "vrad"
+  },
+  {
+    "anchor": "root-vad",
+    "deva": "वद्",
+    "iast": "vad"
+  },
+  {
+    "anchor": "root-svad",
+    "deva": "स्वद्",
+    "iast": "svad"
+  },
+  {
+    "anchor": "root-sad-1",
+    "deva": "सद्",
+    "iast": "çad"
+  },
+  {
+    "anchor": "root-sad-2",
+    "deva": "सद्",
+    "iast": "çad"
+  },
+  {
+    "anchor": "root-ksad",
+    "deva": "क्षद्",
+    "iast": "kṣad"
+  },
+  {
+    "anchor": "root-sad",
+    "deva": "सद्",
+    "iast": "sad"
+  },
+  {
+    "anchor": "root-had",
+    "deva": "हद्",
+    "iast": "had"
+  },
+  {
+    "anchor": "root-khad",
+    "deva": "खाद्",
+    "iast": "khād"
+  },
+  {
+    "anchor": "root-yad",
+    "deva": "याद्",
+    "iast": "yād"
+  },
+  {
+    "anchor": "root-hrad",
+    "deva": "ह्राद्",
+    "iast": "hrād"
+  },
+  {
+    "anchor": "root-hlad",
+    "deva": "ह्लाद्",
+    "iast": "hlād"
+  },
+  {
+    "anchor": "root-svad",
+    "deva": "स्वाद्",
+    "iast": "svād"
+  },
+  {
+    "anchor": "root-khid",
+    "deva": "खिद्",
+    "iast": "khid"
+  },
+  {
+    "anchor": "root-chid",
+    "deva": "छिद्",
+    "iast": "chid"
+  },
+  {
+    "anchor": "root-nid",
+    "deva": "निद्",
+    "iast": "nid"
+  },
+  {
+    "anchor": "root-bhid",
+    "deva": "भिद्",
+    "iast": "bhid"
+  },
+  {
+    "anchor": "root-mid",
+    "deva": "मिद्",
+    "iast": "mid"
+  },
+  {
+    "anchor": "root-klid",
+    "deva": "क्लिद्",
+    "iast": "klid"
+  },
+  {
+    "anchor": "root-vid-1",
+    "deva": "विद्",
+    "iast": "vid"
+  },
+  {
+    "anchor": "root-vid-2",
+    "deva": "विद्",
+    "iast": "vid"
+  },
+  {
+    "anchor": "root-ksvid",
+    "deva": "क्ष्विद्",
+    "iast": "kṣvid"
+  },
+  {
+    "anchor": "root-svid",
+    "deva": "स्विद्",
+    "iast": "svid"
+  },
+  {
+    "anchor": "root-ud",
+    "deva": "उद्",
+    "iast": "ud"
+  },
+  {
+    "anchor": "root-khud",
+    "deva": "खुद्",
+    "iast": "khud"
+  },
+  {
+    "anchor": "root-cud",
+    "deva": "चुद्",
+    "iast": "cud"
+  },
+  {
+    "anchor": "root-tud",
+    "deva": "तुद्",
+    "iast": "tud"
+  },
+  {
+    "anchor": "root-nud",
+    "deva": "नुद्",
+    "iast": "nud"
+  },
+  {
+    "anchor": "root-mud",
+    "deva": "मुद्",
+    "iast": "mud"
+  },
+  {
+    "anchor": "root-rud",
+    "deva": "रुद्",
+    "iast": "rud"
+  },
+  {
+    "anchor": "root-ksud",
+    "deva": "क्षुद्",
+    "iast": "kṣud"
+  },
+  {
+    "anchor": "root-sud",
+    "deva": "सूद्",
+    "iast": "sūd"
+  },
+  {
+    "anchor": "root-rd",
+    "deva": "ऋद्",
+    "iast": "ṛd"
+  },
+  {
+    "anchor": "root-chrd",
+    "deva": "छृद्",
+    "iast": "chṛd"
+  },
+  {
+    "anchor": "root-trd",
+    "deva": "तृद्",
+    "iast": "tṛd"
+  },
+  {
+    "anchor": "root-mrd",
+    "deva": "मृद्",
+    "iast": "mṛd"
+  },
+  {
+    "anchor": "root-ned",
+    "deva": "नेद्",
+    "iast": "ned"
+  },
+  {
+    "anchor": "root-med",
+    "deva": "मेद्",
+    "iast": "med"
+  },
+  {
+    "anchor": "root-skand",
+    "deva": "स्कन्द्",
+    "iast": "skand"
+  },
+  {
+    "anchor": "root-cand",
+    "deva": "चन्द्",
+    "iast": "cand"
+  },
+  {
+    "anchor": "root-scand",
+    "deva": "स्चन्द्",
+    "iast": "çcand"
+  },
+  {
+    "anchor": "root-chand",
+    "deva": "छन्द्",
+    "iast": "chand"
+  },
+  {
+    "anchor": "root-tand",
+    "deva": "तन्द्",
+    "iast": "tand"
+  },
+  {
+    "anchor": "root-nand",
+    "deva": "नन्द्",
+    "iast": "nand"
+  },
+  {
+    "anchor": "root-spand",
+    "deva": "स्पन्द्",
+    "iast": "spand"
+  },
+  {
+    "anchor": "root-bhand",
+    "deva": "भन्द्",
+    "iast": "bhand"
+  },
+  {
+    "anchor": "root-mand",
+    "deva": "मन्द्",
+    "iast": "mand"
+  },
+  {
+    "anchor": "root-syand",
+    "deva": "स्यन्द्",
+    "iast": "syand"
+  },
+  {
+    "anchor": "root-krand",
+    "deva": "क्रन्द्",
+    "iast": "krand"
+  },
+  {
+    "anchor": "root-kland",
+    "deva": "क्लन्द्",
+    "iast": "kland"
+  },
+  {
+    "anchor": "root-vand",
+    "deva": "वन्द्",
+    "iast": "vand"
+  },
+  {
+    "anchor": "root-nind",
+    "deva": "निन्द्",
+    "iast": "nind"
+  },
+  {
+    "anchor": "root-und",
+    "deva": "उन्द्",
+    "iast": "und"
+  },
+  {
+    "anchor": "root-pibd",
+    "deva": "पिब्द्",
+    "iast": "pibd"
+  },
+  {
+    "anchor": "root-ard",
+    "deva": "अर्द्",
+    "iast": "ard"
+  },
+  {
+    "anchor": "root-gard",
+    "deva": "गर्द्",
+    "iast": "gard"
+  },
+  {
+    "anchor": "root-nard",
+    "deva": "नर्द्",
+    "iast": "nard"
+  },
+  {
+    "anchor": "root-pard",
+    "deva": "पर्द्",
+    "iast": "pard"
+  },
+  {
+    "anchor": "root-kurd",
+    "deva": "कूर्द्",
+    "iast": "kūrd"
+  },
+  {
+    "anchor": "root-gurd",
+    "deva": "गूर्द्",
+    "iast": "gūrd"
+  },
+  {
+    "anchor": "root-gadh",
+    "deva": "गध्",
+    "iast": "gadh"
+  },
+  {
+    "anchor": "root-dadh",
+    "deva": "दध्",
+    "iast": "dadh"
+  },
+  {
+    "anchor": "root-badh",
+    "deva": "बध्",
+    "iast": "badh"
+  },
+  {
+    "anchor": "root-vyadh",
+    "deva": "व्यध्",
+    "iast": "vyadh"
+  },
+  {
+    "anchor": "root-radh",
+    "deva": "रध्",
+    "iast": "radh"
+  },
+  {
+    "anchor": "root-vadh",
+    "deva": "वध्",
+    "iast": "vadh"
+  },
+  {
+    "anchor": "root-sadh",
+    "deva": "सध्",
+    "iast": "sadh"
+  },
+  {
+    "anchor": "root-nadh",
+    "deva": "नाध्",
+    "iast": "nādh"
+  },
+  {
+    "anchor": "root-badh",
+    "deva": "बाध्",
+    "iast": "bādh"
+  },
+  {
+    "anchor": "root-radh",
+    "deva": "राध्",
+    "iast": "rādh"
+  },
+  {
+    "anchor": "root-vradh",
+    "deva": "व्राध्",
+    "iast": "vrādh"
+  },
+  {
+    "anchor": "root-sadh",
+    "deva": "साध्",
+    "iast": "sādh"
+  },
+  {
+    "anchor": "root-idh",
+    "deva": "इध्",
+    "iast": "idh"
+  },
+  {
+    "anchor": "root-sridh",
+    "deva": "स्रिध्",
+    "iast": "sridh"
+  },
+  {
+    "anchor": "root-vidh-1",
+    "deva": "विध्",
+    "iast": "vidh"
+  },
+  {
+    "anchor": "root-vidh-2",
+    "deva": "विध्",
+    "iast": "vidh"
+  },
+  {
+    "anchor": "root-sidh-1",
+    "deva": "सिध्",
+    "iast": "sidh"
+  },
+  {
+    "anchor": "root-sidh-2",
+    "deva": "सिध्",
+    "iast": "sidh"
+  },
+  {
+    "anchor": "root-dudh",
+    "deva": "दुध्",
+    "iast": "dudh"
+  },
+  {
+    "anchor": "root-budh",
+    "deva": "बुध्",
+    "iast": "budh"
+  },
+  {
+    "anchor": "root-yudh",
+    "deva": "युध्",
+    "iast": "yudh"
+  },
+  {
+    "anchor": "root-rudh-1",
+    "deva": "रुध्",
+    "iast": "rudh"
+  },
+  {
+    "anchor": "root-rudh-2",
+    "deva": "रुध्",
+    "iast": "rudh"
+  },
+  {
+    "anchor": "root-krudh",
+    "deva": "क्रुध्",
+    "iast": "krudh"
+  },
+  {
+    "anchor": "root-sudh",
+    "deva": "सुध्",
+    "iast": "çudh"
+  },
+  {
+    "anchor": "root-ksudh",
+    "deva": "क्षुध्",
+    "iast": "kṣudh"
+  },
+  {
+    "anchor": "root-rdh",
+    "deva": "ऋध्",
+    "iast": "ṛdh"
+  },
+  {
+    "anchor": "root-grdh",
+    "deva": "गृध्",
+    "iast": "gṛdh"
+  },
+  {
+    "anchor": "root-sprdh",
+    "deva": "स्पृध्",
+    "iast": "spṛdh"
+  },
+  {
+    "anchor": "root-mrdh",
+    "deva": "मृध्",
+    "iast": "mṛdh"
+  },
+  {
+    "anchor": "root-vrdh",
+    "deva": "वृध्",
+    "iast": "vṛdh"
+  },
+  {
+    "anchor": "root-srdh",
+    "deva": "सृध्",
+    "iast": "çṛdh"
+  },
+  {
+    "anchor": "root-edh",
+    "deva": "एध्",
+    "iast": "edh"
+  },
+  {
+    "anchor": "root-bandh",
+    "deva": "बन्ध्",
+    "iast": "bandh"
+  },
+  {
+    "anchor": "root-randh",
+    "deva": "रन्ध्",
+    "iast": "randh"
+  },
+  {
+    "anchor": "root-indh",
+    "deva": "इन्ध्",
+    "iast": "indh"
+  },
+  {
+    "anchor": "root-vindh",
+    "deva": "विन्ध्",
+    "iast": "vindh"
+  },
+  {
+    "anchor": "root-sundh",
+    "deva": "सुन्ध्",
+    "iast": "çundh"
+  },
+  {
+    "anchor": "root-gurdh",
+    "deva": "गूर्ध्",
+    "iast": "gūrdh"
+  },
+  {
+    "anchor": "root-spurdh",
+    "deva": "स्पूर्ध्",
+    "iast": "spūrdh"
+  },
+  {
+    "anchor": "root-an",
+    "deva": "अन्",
+    "iast": "an"
+  },
+  {
+    "anchor": "root-kan",
+    "deva": "कन्",
+    "iast": "kan"
+  },
+  {
+    "anchor": "root-khan",
+    "deva": "खन्",
+    "iast": "khan"
+  },
+  {
+    "anchor": "root-can",
+    "deva": "चन्",
+    "iast": "can"
+  },
+  {
+    "anchor": "root-jan",
+    "deva": "जन्",
+    "iast": "jan"
+  },
+  {
+    "anchor": "root-tan-1",
+    "deva": "तन्",
+    "iast": "tan"
+  },
+  {
+    "anchor": "root-tan-2",
+    "deva": "तन्",
+    "iast": "tan"
+  },
+  {
+    "anchor": "root-stan",
+    "deva": "स्तन्",
+    "iast": "stan"
+  },
+  {
+    "anchor": "root-dan",
+    "deva": "दन्",
+    "iast": "dan"
+  },
+  {
+    "anchor": "root-dhan",
+    "deva": "धन्",
+    "iast": "dhan"
+  },
+  {
+    "anchor": "root-pan",
+    "deva": "पन्",
+    "iast": "pan"
+  },
+  {
+    "anchor": "root-bhan",
+    "deva": "भन्",
+    "iast": "bhan"
+  },
+  {
+    "anchor": "root-man",
+    "deva": "मन्",
+    "iast": "man"
+  },
+  {
+    "anchor": "root-ran-1",
+    "deva": "रन्",
+    "iast": "ran"
+  },
+  {
+    "anchor": "root-ran-2",
+    "deva": "रन्",
+    "iast": "ran"
+  },
+  {
+    "anchor": "root-vran",
+    "deva": "व्रन्",
+    "iast": "vran"
+  },
+  {
+    "anchor": "root-sran",
+    "deva": "स्रन्",
+    "iast": "çran"
+  },
+  {
+    "anchor": "root-van",
+    "deva": "वन्",
+    "iast": "van"
+  },
+  {
+    "anchor": "root-dhvan",
+    "deva": "ध्वन्",
+    "iast": "dhvan"
+  },
+  {
+    "anchor": "root-svan",
+    "deva": "स्वन्",
+    "iast": "svan"
+  },
+  {
+    "anchor": "root-ksan",
+    "deva": "क्षन्",
+    "iast": "kṣan"
+  },
+  {
+    "anchor": "root-san",
+    "deva": "सन्",
+    "iast": "san"
+  },
+  {
+    "anchor": "root-han",
+    "deva": "हन्",
+    "iast": "han"
+  },
+  {
+    "anchor": "root-in",
+    "deva": "इन्",
+    "iast": "in"
+  },
+  {
+    "anchor": "root-ven",
+    "deva": "वेन्",
+    "iast": "ven"
+  },
+  {
+    "anchor": "root-jap",
+    "deva": "जप्",
+    "iast": "jap"
+  },
+  {
+    "anchor": "root-tap",
+    "deva": "तप्",
+    "iast": "tap"
+  },
+  {
+    "anchor": "root-rap",
+    "deva": "रप्",
+    "iast": "rap"
+  },
+  {
+    "anchor": "root-trap",
+    "deva": "त्रप्",
+    "iast": "trap"
+  },
+  {
+    "anchor": "root-lap",
+    "deva": "लप्",
+    "iast": "lap"
+  },
+  {
+    "anchor": "root-vap-1",
+    "deva": "वप्",
+    "iast": "vap"
+  },
+  {
+    "anchor": "root-vap-2",
+    "deva": "वप्",
+    "iast": "vap"
+  },
+  {
+    "anchor": "root-svap",
+    "deva": "स्वप्",
+    "iast": "svap"
+  },
+  {
+    "anchor": "root-sap",
+    "deva": "सप्",
+    "iast": "çap"
+  },
+  {
+    "anchor": "root-ksap",
+    "deva": "क्षप्",
+    "iast": "kṣap"
+  },
+  {
+    "anchor": "root-sap",
+    "deva": "सप्",
+    "iast": "sap"
+  },
+  {
+    "anchor": "root-ap",
+    "deva": "आप्",
+    "iast": "āp"
+  },
+  {
+    "anchor": "root-rip",
+    "deva": "रिप्",
+    "iast": "rip"
+  },
+  {
+    "anchor": "root-lip",
+    "deva": "लिप्",
+    "iast": "lip"
+  },
+  {
+    "anchor": "root-vip",
+    "deva": "विप्",
+    "iast": "vip"
+  },
+  {
+    "anchor": "root-sip",
+    "deva": "सिप्",
+    "iast": "çip"
+  },
+  {
+    "anchor": "root-ksip",
+    "deva": "क्षिप्",
+    "iast": "kṣip"
+  },
+  {
+    "anchor": "root-dip",
+    "deva": "दीप्",
+    "iast": "dīp"
+  },
+  {
+    "anchor": "root-kup",
+    "deva": "कुप्",
+    "iast": "kup"
+  },
+  {
+    "anchor": "root-gup",
+    "deva": "गुप्",
+    "iast": "gup"
+  },
+  {
+    "anchor": "root-cup",
+    "deva": "चुप्",
+    "iast": "cup"
+  },
+  {
+    "anchor": "root-tup",
+    "deva": "टुप्",
+    "iast": "ṭup"
+  },
+  {
+    "anchor": "root-yup",
+    "deva": "युप्",
+    "iast": "yup"
+  },
+  {
+    "anchor": "root-rup",
+    "deva": "रुप्",
+    "iast": "rup"
+  },
+  {
+    "anchor": "root-lup",
+    "deva": "लुप्",
+    "iast": "lup"
+  },
+  {
+    "anchor": "root-mlup",
+    "deva": "म्लुप्",
+    "iast": "mlup"
+  },
+  {
+    "anchor": "root-ksup",
+    "deva": "क्षुप्",
+    "iast": "kṣup"
+  },
+  {
+    "anchor": "root-krp",
+    "deva": "कृप्",
+    "iast": "kṛp"
+  },
+  {
+    "anchor": "root-trp",
+    "deva": "तृप्",
+    "iast": "tṛp"
+  },
+  {
+    "anchor": "root-drp",
+    "deva": "दृप्",
+    "iast": "dṛp"
+  },
+  {
+    "anchor": "root-srp",
+    "deva": "सृप्",
+    "iast": "sṛp"
+  },
+  {
+    "anchor": "root-klp",
+    "deva": "कॢप्",
+    "iast": "kḷp"
+  },
+  {
+    "anchor": "root-vep",
+    "deva": "वेप्",
+    "iast": "vep"
+  },
+  {
+    "anchor": "root-kamp",
+    "deva": "कम्प्",
+    "iast": "kamp"
+  },
+  {
+    "anchor": "root-limp",
+    "deva": "लिम्प्",
+    "iast": "limp"
+  },
+  {
+    "anchor": "root-culump",
+    "deva": "चुलुम्प्",
+    "iast": "culump"
+  },
+  {
+    "anchor": "root-jalp",
+    "deva": "जल्प्",
+    "iast": "jalp"
+  },
+  {
+    "anchor": "root-raph",
+    "deva": "रफ्",
+    "iast": "raph"
+  },
+  {
+    "anchor": "root-riph",
+    "deva": "रिफ्",
+    "iast": "riph"
+  },
+  {
+    "anchor": "root-guph",
+    "deva": "गुफ्",
+    "iast": "guph"
+  },
+  {
+    "anchor": "root-gumph",
+    "deva": "गुम्फ्",
+    "iast": "gumph"
+  },
+  {
+    "anchor": "root-gulph",
+    "deva": "गुल्फ्",
+    "iast": "gulph"
+  },
+  {
+    "anchor": "root-damb",
+    "deva": "डम्ब्",
+    "iast": "ḍamb"
+  },
+  {
+    "anchor": "root-ramb",
+    "deva": "रम्ब्",
+    "iast": "ramb"
+  },
+  {
+    "anchor": "root-lamb",
+    "deva": "लम्ब्",
+    "iast": "lamb"
+  },
+  {
+    "anchor": "root-cumb",
+    "deva": "चुम्ब्",
+    "iast": "cumb"
+  },
+  {
+    "anchor": "root-skabh",
+    "deva": "स्कभ्",
+    "iast": "skabh"
+  },
+  {
+    "anchor": "root-gabh",
+    "deva": "गभ्",
+    "iast": "gabh"
+  },
+  {
+    "anchor": "root-jabh",
+    "deva": "जभ्",
+    "iast": "jabh"
+  },
+  {
+    "anchor": "root-stabh",
+    "deva": "स्तभ्",
+    "iast": "stabh"
+  },
+  {
+    "anchor": "root-dabh",
+    "deva": "दभ्",
+    "iast": "dabh"
+  },
+  {
+    "anchor": "root-nabh",
+    "deva": "नभ्",
+    "iast": "nabh"
+  },
+  {
+    "anchor": "root-yabh",
+    "deva": "यभ्",
+    "iast": "yabh"
+  },
+  {
+    "anchor": "root-rabh",
+    "deva": "रभ्",
+    "iast": "rabh"
+  },
+  {
+    "anchor": "root-grabh",
+    "deva": "ग्रभ्",
+    "iast": "grabh"
+  },
+  {
+    "anchor": "root-labh",
+    "deva": "लभ्",
+    "iast": "labh"
+  },
+  {
+    "anchor": "root-ribh",
+    "deva": "रिभ्",
+    "iast": "ribh"
+  },
+  {
+    "anchor": "root-ubh",
+    "deva": "उभ्",
+    "iast": "ubh"
+  },
+  {
+    "anchor": "root-stubh",
+    "deva": "स्तुभ्",
+    "iast": "stubh"
+  },
+  {
+    "anchor": "root-lubh",
+    "deva": "लुभ्",
+    "iast": "lubh"
+  },
+  {
+    "anchor": "root-subh",
+    "deva": "सुभ्",
+    "iast": "çubh"
+  },
+  {
+    "anchor": "root-ksubh",
+    "deva": "क्षुभ्",
+    "iast": "kṣubh"
+  },
+  {
+    "anchor": "root-subh",
+    "deva": "सुभ्",
+    "iast": "subh"
+  },
+  {
+    "anchor": "root-drbh",
+    "deva": "दृभ्",
+    "iast": "dṛbh"
+  },
+  {
+    "anchor": "root-rebh",
+    "deva": "रेभ्",
+    "iast": "rebh"
+  },
+  {
+    "anchor": "root-skambh",
+    "deva": "स्कम्भ्",
+    "iast": "skambh"
+  },
+  {
+    "anchor": "root-jambh",
+    "deva": "जम्भ्",
+    "iast": "jambh"
+  },
+  {
+    "anchor": "root-stambh",
+    "deva": "स्तम्भ्",
+    "iast": "stambh"
+  },
+  {
+    "anchor": "root-dambh",
+    "deva": "दम्भ्",
+    "iast": "dambh"
+  },
+  {
+    "anchor": "root-rambh-1",
+    "deva": "रम्भ्",
+    "iast": "rambh"
+  },
+  {
+    "anchor": "root-rambh-2",
+    "deva": "रम्भ्",
+    "iast": "rambh"
+  },
+  {
+    "anchor": "root-srambh",
+    "deva": "स्रम्भ्",
+    "iast": "çrambh"
+  },
+  {
+    "anchor": "root-umbh",
+    "deva": "उम्भ्",
+    "iast": "umbh"
+  },
+  {
+    "anchor": "root-sumbh",
+    "deva": "सुम्भ्",
+    "iast": "çumbh"
+  },
+  {
+    "anchor": "root-sumbh",
+    "deva": "सुम्भ्",
+    "iast": "sumbh"
+  },
+  {
+    "anchor": "root-jrmbh",
+    "deva": "जृम्भ्",
+    "iast": "jṛmbh"
+  },
+  {
+    "anchor": "root-galbh",
+    "deva": "गल्भ्",
+    "iast": "galbh"
+  },
+  {
+    "anchor": "root-am",
+    "deva": "अम्",
+    "iast": "am"
+  },
+  {
+    "anchor": "root-kam",
+    "deva": "कम्",
+    "iast": "kam"
+  },
+  {
+    "anchor": "root-gam",
+    "deva": "गम्",
+    "iast": "gam"
+  },
+  {
+    "anchor": "root-cam",
+    "deva": "चम्",
+    "iast": "cam"
+  },
+  {
+    "anchor": "root-scam",
+    "deva": "स्चम्",
+    "iast": "çcam"
+  },
+  {
+    "anchor": "root-jam",
+    "deva": "जम्",
+    "iast": "jam"
+  },
+  {
+    "anchor": "root-dam",
+    "deva": "डम्",
+    "iast": "ḍam"
+  },
+  {
+    "anchor": "root-tam",
+    "deva": "तम्",
+    "iast": "tam"
+  },
+  {
+    "anchor": "root-dam",
+    "deva": "दम्",
+    "iast": "dam"
+  },
+  {
+    "anchor": "root-dham",
+    "deva": "धम्",
+    "iast": "dham"
+  },
+  {
+    "anchor": "root-nam",
+    "deva": "नम्",
+    "iast": "nam"
+  },
+  {
+    "anchor": "root-yam",
+    "deva": "यम्",
+    "iast": "yam"
+  },
+  {
+    "anchor": "root-ram",
+    "deva": "रम्",
+    "iast": "ram"
+  },
+  {
+    "anchor": "root-kram",
+    "deva": "क्रम्",
+    "iast": "kram"
+  },
+  {
+    "anchor": "root-dram",
+    "deva": "द्रम्",
+    "iast": "dram"
+  },
+  {
+    "anchor": "root-bhram",
+    "deva": "भ्रम्",
+    "iast": "bhram"
+  },
+  {
+    "anchor": "root-sram",
+    "deva": "स्रम्",
+    "iast": "çram"
+  },
+  {
+    "anchor": "root-lam",
+    "deva": "लम्",
+    "iast": "lam"
+  },
+  {
+    "anchor": "root-klam",
+    "deva": "क्लम्",
+    "iast": "klam"
+  },
+  {
+    "anchor": "root-vam",
+    "deva": "वम्",
+    "iast": "vam"
+  },
+  {
+    "anchor": "root-sam-1",
+    "deva": "सम्",
+    "iast": "çam"
+  },
+  {
+    "anchor": "root-sam-2",
+    "deva": "सम्",
+    "iast": "çam"
+  },
+  {
+    "anchor": "root-sam-3",
+    "deva": "सम्",
+    "iast": "çam"
+  },
+  {
+    "anchor": "root-ksam",
+    "deva": "क्षम्",
+    "iast": "kṣam"
+  },
+  {
+    "anchor": "root-bham",
+    "deva": "भाम्",
+    "iast": "bhām"
+  },
+  {
+    "anchor": "root-tim",
+    "deva": "तिम्",
+    "iast": "tim"
+  },
+  {
+    "anchor": "root-stim",
+    "deva": "स्तिम्",
+    "iast": "stim"
+  },
+  {
+    "anchor": "root-sim",
+    "deva": "सिम्",
+    "iast": "çim"
+  },
+  {
+    "anchor": "root-ay",
+    "deva": "अय्",
+    "iast": "ay"
+  },
+  {
+    "anchor": "root-cay",
+    "deva": "चय्",
+    "iast": "cay"
+  },
+  {
+    "anchor": "root-day",
+    "deva": "दय्",
+    "iast": "day"
+  },
+  {
+    "anchor": "root-vyay",
+    "deva": "व्यय्",
+    "iast": "vyay"
+  },
+  {
+    "anchor": "root-cay",
+    "deva": "चाय्",
+    "iast": "cāy"
+  },
+  {
+    "anchor": "root-tay",
+    "deva": "ताय्",
+    "iast": "tāy"
+  },
+  {
+    "anchor": "root-pay",
+    "deva": "पाय्",
+    "iast": "pāy"
+  },
+  {
+    "anchor": "root-piy",
+    "deva": "पीय्",
+    "iast": "pīy"
+  },
+  {
+    "anchor": "root-puy",
+    "deva": "पूय्",
+    "iast": "pūy"
+  },
+  {
+    "anchor": "root-irsy",
+    "deva": "ईर्ष्य्",
+    "iast": "īrṣy"
+  },
+  {
+    "anchor": "root-ghar",
+    "deva": "घर्",
+    "iast": "ghar"
+  },
+  {
+    "anchor": "root-car",
+    "deva": "चर्",
+    "iast": "car"
+  },
+  {
+    "anchor": "root-jhar",
+    "deva": "झर्",
+    "iast": "jhar"
+  },
+  {
+    "anchor": "root-phar",
+    "deva": "फर्",
+    "iast": "phar"
+  },
+  {
+    "anchor": "root-sphar",
+    "deva": "स्फर्",
+    "iast": "sphar"
+  },
+  {
+    "anchor": "root-jvar",
+    "deva": "ज्वर्",
+    "iast": "jvar"
+  },
+  {
+    "anchor": "root-tvar",
+    "deva": "त्वर्",
+    "iast": "tvar"
+  },
+  {
+    "anchor": "root-dvar",
+    "deva": "द्वर्",
+    "iast": "dvar"
+  },
+  {
+    "anchor": "root-svar",
+    "deva": "स्वर्",
+    "iast": "svar"
+  },
+  {
+    "anchor": "root-ksar",
+    "deva": "क्षर्",
+    "iast": "kṣar"
+  },
+  {
+    "anchor": "root-tsar",
+    "deva": "त्सर्",
+    "iast": "tsar"
+  },
+  {
+    "anchor": "root-har-1",
+    "deva": "हर्",
+    "iast": "har"
+  },
+  {
+    "anchor": "root-har-2",
+    "deva": "हर्",
+    "iast": "har,"
+  },
+  {
+    "anchor": "root-ar",
+    "deva": "आर्",
+    "iast": "ār"
+  },
+  {
+    "anchor": "root-kir",
+    "deva": "किर्",
+    "iast": "kir"
+  },
+  {
+    "anchor": "root-gir",
+    "deva": "गिर्",
+    "iast": "gir"
+  },
+  {
+    "anchor": "root-tir",
+    "deva": "तिर्",
+    "iast": "tir"
+  },
+  {
+    "anchor": "root-ir",
+    "deva": "ईर्",
+    "iast": "īr"
+  },
+  {
+    "anchor": "root-gur",
+    "deva": "गुर्",
+    "iast": "gur"
+  },
+  {
+    "anchor": "root-cur",
+    "deva": "चुर्",
+    "iast": "cur"
+  },
+  {
+    "anchor": "root-chur",
+    "deva": "छुर्",
+    "iast": "chur"
+  },
+  {
+    "anchor": "root-jur",
+    "deva": "जुर्",
+    "iast": "jur"
+  },
+  {
+    "anchor": "root-tur",
+    "deva": "तुर्",
+    "iast": "tur"
+  },
+  {
+    "anchor": "root-dhur",
+    "deva": "धुर्",
+    "iast": "dhur"
+  },
+  {
+    "anchor": "root-sphur",
+    "deva": "स्फुर्",
+    "iast": "sphur"
+  },
+  {
+    "anchor": "root-bhur",
+    "deva": "भुर्",
+    "iast": "bhur"
+  },
+  {
+    "anchor": "root-hur",
+    "deva": "हुर्",
+    "iast": "hur"
+  },
+  {
+    "anchor": "root-pur",
+    "deva": "पूर्",
+    "iast": "pūr"
+  },
+  {
+    "anchor": "root-mur",
+    "deva": "मूर्",
+    "iast": "mūr"
+  },
+  {
+    "anchor": "root-kal",
+    "deva": "कल्",
+    "iast": "kal"
+  },
+  {
+    "anchor": "root-skhal",
+    "deva": "स्खल्",
+    "iast": "skhal"
+  },
+  {
+    "anchor": "root-gal",
+    "deva": "गल्",
+    "iast": "gal"
+  },
+  {
+    "anchor": "root-cal",
+    "deva": "चल्",
+    "iast": "cal"
+  },
+  {
+    "anchor": "root-tal",
+    "deva": "टल्",
+    "iast": "ṭal"
+  },
+  {
+    "anchor": "root-dal",
+    "deva": "दल्",
+    "iast": "dal"
+  },
+  {
+    "anchor": "root-phal-1",
+    "deva": "फल्",
+    "iast": "phal"
+  },
+  {
+    "anchor": "root-phal-2",
+    "deva": "फल्",
+    "iast": "phal"
+  },
+  {
+    "anchor": "root-sphal",
+    "deva": "स्फल्",
+    "iast": "sphal"
+  },
+  {
+    "anchor": "root-bal",
+    "deva": "बल्",
+    "iast": "bal"
+  },
+  {
+    "anchor": "root-bhal",
+    "deva": "भल्",
+    "iast": "bhal"
+  },
+  {
+    "anchor": "root-lal",
+    "deva": "लल्",
+    "iast": "lal"
+  },
+  {
+    "anchor": "root-val",
+    "deva": "वल्",
+    "iast": "val"
+  },
+  {
+    "anchor": "root-jval",
+    "deva": "ज्वल्",
+    "iast": "jval"
+  },
+  {
+    "anchor": "root-dval",
+    "deva": "ड्वल्",
+    "iast": "ḍval"
+  },
+  {
+    "anchor": "root-hval",
+    "deva": "ह्वल्",
+    "iast": "hval"
+  },
+  {
+    "anchor": "root-sal",
+    "deva": "सल्",
+    "iast": "çal"
+  },
+  {
+    "anchor": "root-ksal",
+    "deva": "क्षल्",
+    "iast": "kṣal"
+  },
+  {
+    "anchor": "root-il",
+    "deva": "इल्",
+    "iast": "il"
+  },
+  {
+    "anchor": "root-gil",
+    "deva": "गिल्",
+    "iast": "gil"
+  },
+  {
+    "anchor": "root-til",
+    "deva": "तिल्",
+    "iast": "til"
+  },
+  {
+    "anchor": "root-mil",
+    "deva": "मिल्",
+    "iast": "mil"
+  },
+  {
+    "anchor": "root-mil",
+    "deva": "मील्",
+    "iast": "mīl"
+  },
+  {
+    "anchor": "root-tul",
+    "deva": "तुल्",
+    "iast": "tul"
+  },
+  {
+    "anchor": "root-dul",
+    "deva": "दुल्",
+    "iast": "dul"
+  },
+  {
+    "anchor": "root-sphul",
+    "deva": "स्फुल्",
+    "iast": "sphul"
+  },
+  {
+    "anchor": "root-bul",
+    "deva": "बुल्",
+    "iast": "bul"
+  },
+  {
+    "anchor": "root-lul",
+    "deva": "लुल्",
+    "iast": "lul"
+  },
+  {
+    "anchor": "root-sul",
+    "deva": "सुल्",
+    "iast": "sul"
+  },
+  {
+    "anchor": "root-kul",
+    "deva": "कूल्",
+    "iast": "kūl"
+  },
+  {
+    "anchor": "root-khel",
+    "deva": "खेल्",
+    "iast": "khel"
+  },
+  {
+    "anchor": "root-ksvel",
+    "deva": "क्ष्वेल्",
+    "iast": "kṣvel"
+  },
+  {
+    "anchor": "root-hel",
+    "deva": "हेल्",
+    "iast": "hel"
+  },
+  {
+    "anchor": "root-khall",
+    "deva": "खल्ल्",
+    "iast": "khall"
+  },
+  {
+    "anchor": "root-vell",
+    "deva": "वेल्ल्",
+    "iast": "vell"
+  },
+  {
+    "anchor": "root-av",
+    "deva": "अव्",
+    "iast": "av"
+  },
+  {
+    "anchor": "root-dhav",
+    "deva": "धव्",
+    "iast": "dhav"
+  },
+  {
+    "anchor": "root-klav",
+    "deva": "क्लव्",
+    "iast": "klav"
+  },
+  {
+    "anchor": "root-tav",
+    "deva": "ताव्",
+    "iast": "tāv"
+  },
+  {
+    "anchor": "root-dhav-1",
+    "deva": "धाव्",
+    "iast": "dhāv"
+  },
+  {
+    "anchor": "root-dhav-2",
+    "deva": "धाव्",
+    "iast": "dhāv"
+  },
+  {
+    "anchor": "root-div",
+    "deva": "दिव्",
+    "iast": "div"
+  },
+  {
+    "anchor": "root-jiv",
+    "deva": "जीव्",
+    "iast": "jīv"
+  },
+  {
+    "anchor": "root-sthiv",
+    "deva": "ष्ठीव्",
+    "iast": "ṣṭhīv"
+  },
+  {
+    "anchor": "root-div-1",
+    "deva": "दीव्",
+    "iast": "dīv"
+  },
+  {
+    "anchor": "root-div-2",
+    "deva": "दीव्",
+    "iast": "dīv"
+  },
+  {
+    "anchor": "root-miv",
+    "deva": "मीव्",
+    "iast": "mīv"
+  },
+  {
+    "anchor": "root-sriv",
+    "deva": "स्रीव्",
+    "iast": "çrīv"
+  },
+  {
+    "anchor": "root-sriv",
+    "deva": "स्रीव्",
+    "iast": "srīv"
+  },
+  {
+    "anchor": "root-siv",
+    "deva": "सीव्",
+    "iast": "sīv"
+  },
+  {
+    "anchor": "root-dev",
+    "deva": "देव्",
+    "iast": "dev"
+  },
+  {
+    "anchor": "root-sev",
+    "deva": "सेव्",
+    "iast": "sev"
+  },
+  {
+    "anchor": "root-ranv",
+    "deva": "रण्व्",
+    "iast": "raṇv"
+  },
+  {
+    "anchor": "root-dhanv",
+    "deva": "धन्व्",
+    "iast": "dhanv"
+  },
+  {
+    "anchor": "root-inv",
+    "deva": "इन्व्",
+    "iast": "inv"
+  },
+  {
+    "anchor": "root-jinv",
+    "deva": "जिन्व्",
+    "iast": "jinv"
+  },
+  {
+    "anchor": "root-dhinv",
+    "deva": "धिन्व्",
+    "iast": "dhinv"
+  },
+  {
+    "anchor": "root-pinv",
+    "deva": "पिन्व्",
+    "iast": "pinv"
+  },
+  {
+    "anchor": "root-carv",
+    "deva": "चर्व्",
+    "iast": "carv"
+  },
+  {
+    "anchor": "root-bharv",
+    "deva": "भर्व्",
+    "iast": "bharv"
+  },
+  {
+    "anchor": "root-jurv",
+    "deva": "जूर्व्",
+    "iast": "jūrv"
+  },
+  {
+    "anchor": "root-turv",
+    "deva": "त्र्व्",
+    "iast": "tŭrv"
+  },
+  {
+    "anchor": "root-thurv",
+    "deva": "थ्र्व्",
+    "iast": "thŭrv"
+  },
+  {
+    "anchor": "root-dhurv",
+    "deva": "ध्र्व्",
+    "iast": "dhŭrv"
+  },
+  {
+    "anchor": "root-as-1",
+    "deva": "अस्",
+    "iast": "aç"
+  },
+  {
+    "anchor": "root-as-2",
+    "deva": "अस्",
+    "iast": "aç"
+  },
+  {
+    "anchor": "root-das",
+    "deva": "दस्",
+    "iast": "daç"
+  },
+  {
+    "anchor": "root-nas-1",
+    "deva": "नस्",
+    "iast": "naç"
+  },
+  {
+    "anchor": "root-nas-2",
+    "deva": "नस्",
+    "iast": "naç"
+  },
+  {
+    "anchor": "root-pas-1",
+    "deva": "पस्",
+    "iast": "paç"
+  },
+  {
+    "anchor": "root-pas-2",
+    "deva": "पस्",
+    "iast": "paç"
+  },
+  {
+    "anchor": "root-spas",
+    "deva": "स्पस्",
+    "iast": "spaç"
+  },
+  {
+    "anchor": "root-ras",
+    "deva": "रस्",
+    "iast": "raç"
+  },
+  {
+    "anchor": "root-bhras",
+    "deva": "भ्रस्",
+    "iast": "bhraç"
+  },
+  {
+    "anchor": "root-vas",
+    "deva": "वस्",
+    "iast": "vaç"
+  },
+  {
+    "anchor": "root-sas",
+    "deva": "सस्",
+    "iast": "çaç"
+  },
+  {
+    "anchor": "root-kas",
+    "deva": "कास्",
+    "iast": "kāç"
+  },
+  {
+    "anchor": "root-das",
+    "deva": "दास्",
+    "iast": "dāç"
+  },
+  {
+    "anchor": "root-vas",
+    "deva": "वास्",
+    "iast": "vāç"
+  },
+  {
+    "anchor": "root-dis",
+    "deva": "दिस्",
+    "iast": "diç"
+  },
+  {
+    "anchor": "root-pis",
+    "deva": "पिस्",
+    "iast": "piç"
+  },
+  {
+    "anchor": "root-mis",
+    "deva": "मिस्",
+    "iast": "miç"
+  },
+  {
+    "anchor": "root-ris",
+    "deva": "रिस्",
+    "iast": "riç"
+  },
+  {
+    "anchor": "root-lis",
+    "deva": "लिस्",
+    "iast": "liç"
+  },
+  {
+    "anchor": "root-klis",
+    "deva": "क्लिस्",
+    "iast": "kliç"
+  },
+  {
+    "anchor": "root-vis",
+    "deva": "विस्",
+    "iast": "viç"
+  },
+  {
+    "anchor": "root-is",
+    "deva": "ईस्",
+    "iast": "īç"
+  },
+  {
+    "anchor": "root-tus",
+    "deva": "तुस्",
+    "iast": "tuç"
+  },
+  {
+    "anchor": "root-rus",
+    "deva": "रुस्",
+    "iast": "ruç"
+  },
+  {
+    "anchor": "root-krus",
+    "deva": "क्रुस्",
+    "iast": "kruç"
+  },
+  {
+    "anchor": "root-rs",
+    "deva": "ऋस्",
+    "iast": "ṛç"
+  },
+  {
+    "anchor": "root-krs",
+    "deva": "कृस्",
+    "iast": "kṛç"
+  },
+  {
+    "anchor": "root-drs",
+    "deva": "दृस्",
+    "iast": "dṛç"
+  },
+  {
+    "anchor": "root-prs",
+    "deva": "पृस्",
+    "iast": "pṛç"
+  },
+  {
+    "anchor": "root-sprs",
+    "deva": "स्पृस्",
+    "iast": "spṛç"
+  },
+  {
+    "anchor": "root-mrs",
+    "deva": "मृस्",
+    "iast": "mṛç"
+  },
+  {
+    "anchor": "root-ans",
+    "deva": "अञ्स्",
+    "iast": "añç"
+  },
+  {
+    "anchor": "root-dans",
+    "deva": "दञ्स्",
+    "iast": "dañç"
+  },
+  {
+    "anchor": "root-nans",
+    "deva": "नञ्स्",
+    "iast": "nañç"
+  },
+  {
+    "anchor": "root-bhrans",
+    "deva": "भ्रञ्स्",
+    "iast": "bhrañç"
+  },
+  {
+    "anchor": "root-raps",
+    "deva": "रप्स्",
+    "iast": "rapç"
+  },
+  {
+    "anchor": "root-kas",
+    "deva": "कष्",
+    "iast": "kaṣ"
+  },
+  {
+    "anchor": "root-bhas",
+    "deva": "भष्",
+    "iast": "bhaṣ"
+  },
+  {
+    "anchor": "root-las",
+    "deva": "लष्",
+    "iast": "laṣ"
+  },
+  {
+    "anchor": "root-bhas",
+    "deva": "भाष्",
+    "iast": "bhāṣ"
+  },
+  {
+    "anchor": "root-is-1",
+    "deva": "इष्",
+    "iast": "iṣ"
+  },
+  {
+    "anchor": "root-is-2",
+    "deva": "इष्",
+    "iast": "iṣ"
+  },
+  {
+    "anchor": "root-pis",
+    "deva": "पिष्",
+    "iast": "piṣ"
+  },
+  {
+    "anchor": "root-mis",
+    "deva": "मिष्",
+    "iast": "miṣ"
+  },
+  {
+    "anchor": "root-ris",
+    "deva": "रिष्",
+    "iast": "riṣ"
+  },
+  {
+    "anchor": "root-sris",
+    "deva": "स्रिष्",
+    "iast": "çriṣ"
+  },
+  {
+    "anchor": "root-slis",
+    "deva": "स्लिष्",
+    "iast": "çliṣ"
+  },
+  {
+    "anchor": "root-vis",
+    "deva": "विष्",
+    "iast": "viṣ"
+  },
+  {
+    "anchor": "root-tvis",
+    "deva": "त्विष्",
+    "iast": "tviṣ"
+  },
+  {
+    "anchor": "root-dvis",
+    "deva": "द्विष्",
+    "iast": "dviṣ"
+  },
+  {
+    "anchor": "root-sis-1",
+    "deva": "सिष्",
+    "iast": "çiṣ"
+  },
+  {
+    "anchor": "root-sis-2",
+    "deva": "सिष्",
+    "iast": "çiṣ"
+  },
+  {
+    "anchor": "root-is",
+    "deva": "ईष्",
+    "iast": "īṣ"
+  },
+  {
+    "anchor": "root-bhis",
+    "deva": "भीष्",
+    "iast": "bhīṣ"
+  },
+  {
+    "anchor": "root-us-1",
+    "deva": "उष्",
+    "iast": "uṣ"
+  },
+  {
+    "anchor": "root-us-2",
+    "deva": "उष्",
+    "iast": "uṣ"
+  },
+  {
+    "anchor": "root-kus",
+    "deva": "कुष्",
+    "iast": "kuṣ"
+  },
+  {
+    "anchor": "root-ghus",
+    "deva": "घुष्",
+    "iast": "ghuṣ"
+  },
+  {
+    "anchor": "root-jus",
+    "deva": "जुष्",
+    "iast": "juṣ"
+  },
+  {
+    "anchor": "root-tus",
+    "deva": "तुष्",
+    "iast": "tuṣ"
+  },
+  {
+    "anchor": "root-dus",
+    "deva": "दुष्",
+    "iast": "duṣ"
+  },
+  {
+    "anchor": "root-pus",
+    "deva": "पुष्",
+    "iast": "puṣ"
+  },
+  {
+    "anchor": "root-mus",
+    "deva": "मुष्",
+    "iast": "muṣ"
+  },
+  {
+    "anchor": "root-rus",
+    "deva": "रुष्",
+    "iast": "ruṣ"
+  },
+  {
+    "anchor": "root-prus",
+    "deva": "प्रुष्",
+    "iast": "pruṣ"
+  },
+  {
+    "anchor": "root-srus",
+    "deva": "स्रुष्",
+    "iast": "çruṣ"
+  },
+  {
+    "anchor": "root-plus",
+    "deva": "प्लुष्",
+    "iast": "pluṣ"
+  },
+  {
+    "anchor": "root-sus-1",
+    "deva": "सुष्",
+    "iast": "çuṣ"
+  },
+  {
+    "anchor": "root-sus-2",
+    "deva": "सुष्",
+    "iast": "çuṣ"
+  },
+  {
+    "anchor": "root-cus",
+    "deva": "चूष्",
+    "iast": "cūṣ"
+  },
+  {
+    "anchor": "root-bhus",
+    "deva": "भूष्",
+    "iast": "bhūṣ"
+  },
+  {
+    "anchor": "root-rus",
+    "deva": "रूष्",
+    "iast": "rūṣ"
+  },
+  {
+    "anchor": "root-rs",
+    "deva": "ऋष्",
+    "iast": "ṛṣ"
+  },
+  {
+    "anchor": "root-krs",
+    "deva": "कृष्",
+    "iast": "kṛṣ"
+  },
+  {
+    "anchor": "root-ghrs",
+    "deva": "घृष्",
+    "iast": "ghṛṣ"
+  },
+  {
+    "anchor": "root-trs",
+    "deva": "तृष्",
+    "iast": "tṛṣ"
+  },
+  {
+    "anchor": "root-dhrs",
+    "deva": "धृष्",
+    "iast": "dhṛṣ"
+  },
+  {
+    "anchor": "root-prs",
+    "deva": "पृष्",
+    "iast": "pṛṣ"
+  },
+  {
+    "anchor": "root-mrs",
+    "deva": "मृष्",
+    "iast": "mṛṣ"
+  },
+  {
+    "anchor": "root-vrs",
+    "deva": "वृष्",
+    "iast": "vṛṣ"
+  },
+  {
+    "anchor": "root-hrs",
+    "deva": "हृष्",
+    "iast": "hṛṣ"
+  },
+  {
+    "anchor": "root-es",
+    "deva": "एष्",
+    "iast": "eṣ"
+  },
+  {
+    "anchor": "root-yes",
+    "deva": "येष्",
+    "iast": "yeṣ"
+  },
+  {
+    "anchor": "root-bhres",
+    "deva": "भ्रेष्",
+    "iast": "bhreṣ"
+  },
+  {
+    "anchor": "root-hres",
+    "deva": "ह्रेष्",
+    "iast": "hreṣ"
+  },
+  {
+    "anchor": "root-hes",
+    "deva": "हेष्",
+    "iast": "heṣ"
+  },
+  {
+    "anchor": "root-aks-1",
+    "deva": "अक्ष्",
+    "iast": "akṣ"
+  },
+  {
+    "anchor": "root-aks-2",
+    "deva": "अक्ष्",
+    "iast": "akṣ"
+  },
+  {
+    "anchor": "root-caks",
+    "deva": "चक्ष्",
+    "iast": "cakṣ"
+  },
+  {
+    "anchor": "root-jaks-1",
+    "deva": "जक्ष्",
+    "iast": "jakṣ"
+  },
+  {
+    "anchor": "root-jaks-2",
+    "deva": "जक्ष्",
+    "iast": "jakṣ"
+  },
+  {
+    "anchor": "root-taks",
+    "deva": "तक्ष्",
+    "iast": "takṣ"
+  },
+  {
+    "anchor": "root-daks",
+    "deva": "दक्ष्",
+    "iast": "dakṣ"
+  },
+  {
+    "anchor": "root-naks",
+    "deva": "नक्ष्",
+    "iast": "nakṣ"
+  },
+  {
+    "anchor": "root-bhaks",
+    "deva": "भक्ष्",
+    "iast": "bhakṣ"
+  },
+  {
+    "anchor": "root-yaks",
+    "deva": "यक्ष्",
+    "iast": "yakṣ"
+  },
+  {
+    "anchor": "root-myaks",
+    "deva": "म्यक्ष्",
+    "iast": "myakṣ"
+  },
+  {
+    "anchor": "root-raks",
+    "deva": "रक्ष्",
+    "iast": "rakṣ"
+  },
+  {
+    "anchor": "root-kraks",
+    "deva": "क्रक्ष्",
+    "iast": "krakṣ"
+  },
+  {
+    "anchor": "root-laks",
+    "deva": "लक्ष्",
+    "iast": "lakṣ"
+  },
+  {
+    "anchor": "root-vaks",
+    "deva": "वक्ष्",
+    "iast": "vakṣ"
+  },
+  {
+    "anchor": "root-tvaks",
+    "deva": "त्वक्ष्",
+    "iast": "tvakṣ"
+  },
+  {
+    "anchor": "root-saks",
+    "deva": "सक्ष्",
+    "iast": "sakṣ"
+  },
+  {
+    "anchor": "root-niks",
+    "deva": "निक्ष्",
+    "iast": "nikṣ"
+  },
+  {
+    "anchor": "root-bhiks",
+    "deva": "भिक्ष्",
+    "iast": "bhikṣ"
+  },
+  {
+    "anchor": "root-miks",
+    "deva": "मिक्ष्",
+    "iast": "mikṣ"
+  },
+  {
+    "anchor": "root-siks",
+    "deva": "सिक्ष्",
+    "iast": "çikṣ"
+  },
+  {
+    "anchor": "root-iks",
+    "deva": "ईक्ष्",
+    "iast": "īkṣ"
+  },
+  {
+    "anchor": "root-diks",
+    "deva": "दीक्ष्",
+    "iast": "dīkṣ"
+  },
+  {
+    "anchor": "root-uks-1",
+    "deva": "उक्ष्",
+    "iast": "ukṣ"
+  },
+  {
+    "anchor": "root-uks-2",
+    "deva": "उक्ष्",
+    "iast": "ukṣ"
+  },
+  {
+    "anchor": "root-dhuks",
+    "deva": "धुक्ष्",
+    "iast": "dhukṣ"
+  },
+  {
+    "anchor": "root-mrks",
+    "deva": "मृक्ष्",
+    "iast": "mṛkṣ"
+  },
+  {
+    "anchor": "root-moks",
+    "deva": "मोक्ष्",
+    "iast": "mokṣ"
+  },
+  {
+    "anchor": "root-kanks",
+    "deva": "काङ्क्ष्",
+    "iast": "kāṅkṣ"
+  },
+  {
+    "anchor": "root-surks",
+    "deva": "सूर्क्ष्",
+    "iast": "sūrkṣ"
+  },
+  {
+    "anchor": "root-as-1",
+    "deva": "अस्",
+    "iast": "as"
+  },
+  {
+    "anchor": "root-as-2",
+    "deva": "अस्",
+    "iast": "as"
+  },
+  {
+    "anchor": "root-kas",
+    "deva": "कस्",
+    "iast": "kas"
+  },
+  {
+    "anchor": "root-ghas",
+    "deva": "घस्",
+    "iast": "ghas"
+  },
+  {
+    "anchor": "root-jas",
+    "deva": "जस्",
+    "iast": "jas"
+  },
+  {
+    "anchor": "root-tas",
+    "deva": "तस्",
+    "iast": "tas"
+  },
+  {
+    "anchor": "root-das",
+    "deva": "दस्",
+    "iast": "das"
+  },
+  {
+    "anchor": "root-nas",
+    "deva": "नस्",
+    "iast": "nas"
+  },
+  {
+    "anchor": "root-bhas",
+    "deva": "भस्",
+    "iast": "bhas"
+  },
+  {
+    "anchor": "root-yas",
+    "deva": "यस्",
+    "iast": "yas"
+  },
+  {
+    "anchor": "root-bhyas",
+    "deva": "भ्यस्",
+    "iast": "bhyas"
+  },
+  {
+    "anchor": "root-ras",
+    "deva": "रस्",
+    "iast": "ras"
+  },
+  {
+    "anchor": "root-gras",
+    "deva": "ग्रस्",
+    "iast": "gras"
+  },
+  {
+    "anchor": "root-tras",
+    "deva": "त्रस्",
+    "iast": "tras"
+  },
+  {
+    "anchor": "root-sras",
+    "deva": "स्रस्",
+    "iast": "sras"
+  },
+  {
+    "anchor": "root-hras",
+    "deva": "ह्रस्",
+    "iast": "hras"
+  },
+  {
+    "anchor": "root-las",
+    "deva": "लस्",
+    "iast": "las"
+  },
+  {
+    "anchor": "root-vas-1",
+    "deva": "वस्",
+    "iast": "vas"
+  },
+  {
+    "anchor": "root-vas-2",
+    "deva": "वस्",
+    "iast": "vas"
+  },
+  {
+    "anchor": "root-vas-3",
+    "deva": "वस्",
+    "iast": "vas"
+  },
+  {
+    "anchor": "root-dhvas",
+    "deva": "ध्वस्",
+    "iast": "dhvas"
+  },
+  {
+    "anchor": "root-svas",
+    "deva": "स्वस्",
+    "iast": "çvas"
+  },
+  {
+    "anchor": "root-cas",
+    "deva": "चस्",
+    "iast": "cas"
+  },
+  {
+    "anchor": "root-sas",
+    "deva": "सस्",
+    "iast": "sas"
+  },
+  {
+    "anchor": "root-has",
+    "deva": "हस्",
+    "iast": "has"
+  },
+  {
+    "anchor": "root-as",
+    "deva": "आस्",
+    "iast": "ās"
+  },
+  {
+    "anchor": "root-kas",
+    "deva": "कास्",
+    "iast": "kās"
+  },
+  {
+    "anchor": "root-cakas",
+    "deva": "चकास्",
+    "iast": "cakās"
+  },
+  {
+    "anchor": "root-das",
+    "deva": "दास्",
+    "iast": "dās"
+  },
+  {
+    "anchor": "root-bhas",
+    "deva": "भास्",
+    "iast": "bhās"
+  },
+  {
+    "anchor": "root-ras-1",
+    "deva": "रास्",
+    "iast": "rās"
+  },
+  {
+    "anchor": "root-ras-2",
+    "deva": "रास्",
+    "iast": "rās"
+  },
+  {
+    "anchor": "root-sas-1",
+    "deva": "सास्",
+    "iast": "çās"
+  },
+  {
+    "anchor": "root-sas-2",
+    "deva": "सास्",
+    "iast": "çās"
+  },
+  {
+    "anchor": "root-has",
+    "deva": "हास्",
+    "iast": "hās"
+  },
+  {
+    "anchor": "root-pis",
+    "deva": "पिस्",
+    "iast": "pis"
+  },
+  {
+    "anchor": "root-tans",
+    "deva": "तङ्स्",
+    "iast": "taṅs"
+  },
+  {
+    "anchor": "root-dans",
+    "deva": "दङ्स्",
+    "iast": "daṅs"
+  },
+  {
+    "anchor": "root-srans",
+    "deva": "स्रङ्स्",
+    "iast": "sraṅs"
+  },
+  {
+    "anchor": "root-dhvans",
+    "deva": "ध्वङ्स्",
+    "iast": "dhvaṅs"
+  },
+  {
+    "anchor": "root-cans",
+    "deva": "चङ्स्",
+    "iast": "caṅs"
+  },
+  {
+    "anchor": "root-nins",
+    "deva": "निङ्स्",
+    "iast": "niṅs"
+  },
+  {
+    "anchor": "root-hins",
+    "deva": "हिङ्स्",
+    "iast": "hiṅs"
+  },
+  {
+    "anchor": "root-bharts",
+    "deva": "भर्त्स्",
+    "iast": "bharts"
+  },
+  {
+    "anchor": "root-ah",
+    "deva": "अह्",
+    "iast": "ah"
+  },
+  {
+    "anchor": "root-jah",
+    "deva": "जह्",
+    "iast": "jah"
+  },
+  {
+    "anchor": "root-dah",
+    "deva": "दह्",
+    "iast": "dah"
+  },
+  {
+    "anchor": "root-nah",
+    "deva": "नह्",
+    "iast": "nah"
+  },
+  {
+    "anchor": "root-mah",
+    "deva": "मह्",
+    "iast": "mah"
+  },
+  {
+    "anchor": "root-yah",
+    "deva": "यह्",
+    "iast": "yah"
+  },
+  {
+    "anchor": "root-rah",
+    "deva": "रह्",
+    "iast": "rah"
+  },
+  {
+    "anchor": "root-grah",
+    "deva": "ग्रह्",
+    "iast": "grah"
+  },
+  {
+    "anchor": "root-glah",
+    "deva": "ग्लह्",
+    "iast": "glah"
+  },
+  {
+    "anchor": "root-vah",
+    "deva": "वह्",
+    "iast": "vah"
+  },
+  {
+    "anchor": "root-sah",
+    "deva": "सह्",
+    "iast": "sah"
+  },
+  {
+    "anchor": "root-gah",
+    "deva": "गाह्",
+    "iast": "gāh"
+  },
+  {
+    "anchor": "root-vah",
+    "deva": "वाह्",
+    "iast": "vāh"
+  },
+  {
+    "anchor": "root-dih",
+    "deva": "दिह्",
+    "iast": "dih"
+  },
+  {
+    "anchor": "root-snih",
+    "deva": "स्निह्",
+    "iast": "snih"
+  },
+  {
+    "anchor": "root-mih",
+    "deva": "मिह्",
+    "iast": "mih"
+  },
+  {
+    "anchor": "root-rih",
+    "deva": "रिह्",
+    "iast": "rih"
+  },
+  {
+    "anchor": "root-lih",
+    "deva": "लिह्",
+    "iast": "lih"
+  },
+  {
+    "anchor": "root-ih",
+    "deva": "ईह्",
+    "iast": "īh"
+  },
+  {
+    "anchor": "root-guh",
+    "deva": "गुह्",
+    "iast": "guh"
+  },
+  {
+    "anchor": "root-duh",
+    "deva": "दुह्",
+    "iast": "duh"
+  },
+  {
+    "anchor": "root-muh",
+    "deva": "मुह्",
+    "iast": "muh"
+  },
+  {
+    "anchor": "root-ruh",
+    "deva": "रुह्",
+    "iast": "ruh"
+  },
+  {
+    "anchor": "root-druh",
+    "deva": "द्रुह्",
+    "iast": "druh"
+  },
+  {
+    "anchor": "root-uh-1",
+    "deva": "ऊह्",
+    "iast": "ūh"
+  },
+  {
+    "anchor": "root-uh-2",
+    "deva": "ऊह्",
+    "iast": "ūh"
+  },
+  {
+    "anchor": "root-trh",
+    "deva": "तृह्",
+    "iast": "tṛh"
+  },
+  {
+    "anchor": "root-strh",
+    "deva": "स्तृह्",
+    "iast": "stṛh"
+  },
+  {
+    "anchor": "root-drh",
+    "deva": "दृह्",
+    "iast": "dṛh"
+  },
+  {
+    "anchor": "root-sprh",
+    "deva": "स्पृह्",
+    "iast": "spṛh"
+  },
+  {
+    "anchor": "root-brh-1",
+    "deva": "बृह्",
+    "iast": "bṛh"
+  },
+  {
+    "anchor": "root-brh-2",
+    "deva": "बृह्",
+    "iast": "bṛh"
+  },
+  {
+    "anchor": "root-vrh",
+    "deva": "वृह्",
+    "iast": "vṛh"
+  },
+  {
+    "anchor": "root-jeh",
+    "deva": "जेह्",
+    "iast": "jeh"
+  },
+  {
+    "anchor": "root-anh",
+    "deva": "अङ्ह्",
+    "iast": "aṅh"
+  },
+  {
+    "anchor": "root-banh",
+    "deva": "बङ्ह्",
+    "iast": "baṅh"
+  },
+  {
+    "anchor": "root-manh",
+    "deva": "मङ्ह्",
+    "iast": "maṅh"
+  },
+  {
+    "anchor": "root-ranh",
+    "deva": "रङ्ह्",
+    "iast": "raṅh"
+  },
+  {
+    "anchor": "root-drnh",
+    "deva": "दृङ्ह्",
+    "iast": "dṛṅh"
+  },
+  {
+    "anchor": "root-brnh",
+    "deva": "बृङ्ह्",
+    "iast": "bṛṅh"
+  },
+  {
+    "anchor": "root-vrnh",
+    "deva": "वृङ्ह्",
+    "iast": "vṛṅh"
+  },
+  {
+    "anchor": "root-arh",
+    "deva": "अर्ह्",
+    "iast": "arh"
+  },
+  {
+    "anchor": "root-garh",
+    "deva": "गर्ह्",
+    "iast": "garh"
+  },
+  {
+    "anchor": "root-valh",
+    "deva": "वल्ह्",
+    "iast": "valh"
+  }
+]
